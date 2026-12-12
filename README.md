@@ -1,3 +1,5 @@
+<a name="dsh-oasis--绿洲慧写专业作业入口"></a>
+
 # DSH-Oasis · 绿洲慧写桌面工作台
 
 把交底材料带到桌面，在同一处查看初稿、标出问题，再决定保存哪一版。这里提供 **DSH 插件源码与预览说明**。
@@ -16,17 +18,19 @@
 ## 该看哪个版本？
 
 - **只想读规则或单独试用**　可免费下载 [15 个专利 Skills 候选包](https://github.com/Tina-patentpro/oasis-patent-skills/releases/tag/2026.11.07-rc1)，按[安装说明](https://github.com/Tina-patentpro/oasis-patent-skills/blob/main/docs/installation.md)选用一个。实际用到的模型和外部工具可能另行收费。
-- **想研究桌面集成**　查看[主开发插件](packages/oasis-professional-service/)或 [DSH NEXT 预览包](packages/oasis-dsh-next-preview/)。二者的依赖和验证记录各自独立。
+- **想研究桌面集成**　查看[主开发插件](packages/oasis-professional-service/)或 [DSH NEXT 当前源码 next.10](packages/oasis-dsh-next-preview/)。查看[当前包版本](packages/oasis-dsh-next-preview/package.json)或[历史演示 next.6](https://github.com/Tina-patentpro/DSH-Oasis/blob/04c2f07ecf8a3b3166784e4106550ecd06d45d83/README.md)。
 - **想了解在线流程**　[12 份 Dify 设计源](https://github.com/Tina-patentpro/oasis-dify-workflows)用于阅读和研究。服务是否可用、数据去向和费用以相应服务的实际说明为准。
 
 以上链接提供源码、规则或预览资料，均不含完整桌面安装包。完整桌面版的功能、签名和分发范围需另行确认。
 
+<a name="2026-11-11--dsh-next-双-skill-更新"></a>
+
 <details>
-<summary><strong>查看 DSH NEXT 双 Skill 预览的版本和复现步骤</strong></summary>
+<summary><strong>历史演示 next.6 · 当时的两套 Skill 和复现步骤</strong></summary>
 
 ### 2026-11-11 · 当时的验证范围
 
-插件版本为 `0.1.0-rc.5.next.6`。当时验证的组合为 DSH NEXT `2.0.22-next`、DeepSeek Harness `0.2.2-rc.1` 和 Better Sidebar `0.30.1`。
+演示使用 [`0.1.0-rc.5.next.6`](https://github.com/Tina-patentpro/DSH-Oasis/blob/04c2f07ecf8a3b3166784e4106550ecd06d45d83/package.json)。以下结果不覆盖当前 next.10。当时验证的组合为 DSH NEXT `2.0.22-next`、DeepSeek Harness `0.2.2-rc.1` 和 Better Sidebar `0.30.1`。
 
 1. 打开 DSH NEXT 的 **设置 → 绿洲工作台 → 本地 Skills 套件**。
 2. 选择 **绿洲慧写**或**中国专利 Skill（第三方）**。默认使用绿洲慧写，选择对后续本地生成生效。
@@ -34,20 +38,25 @@
 
 原归档中的两套 Skill 曾使用同一份公开校准材料分别完成一次真实生成，并保存了各自的初稿和运行记录。离线联调使用合成数据验证了生成、保存和预览。两份产物属于待专业审核的初稿。
 
-[双 Skill 源码预览（固定提交）](https://github.com/Tina-patentpro/DSH-Oasis/tree/04c2f07ecf8a3b3166784e4106550ecd06d45d83) · [版本与归档校验清单](https://github.com/Tina-patentpro/DSH-Oasis/blob/04c2f07ecf8a3b3166784e4106550ecd06d45d83/SOURCE-PREVIEW.json)
+[历史演示 next.6（固定提交）](https://github.com/Tina-patentpro/DSH-Oasis/tree/04c2f07ecf8a3b3166784e4106550ecd06d45d83) · [版本与归档校验清单](https://github.com/Tina-patentpro/DSH-Oasis/blob/04c2f07ecf8a3b3166784e4106550ecd06d45d83/SOURCE-PREVIEW.json)
 
 固定预览省略了一个本机环境路径，并关闭了对应的旧测试选项。原归档的生成记录仅对应当时的组合。
 
 </details>
 
+<a name="合并后的源码布局"></a>
+
 <details>
 <summary><strong>开发者入口与版本边界</strong></summary>
 
-[项目说明](项目说明.md) · [开发目录](docs/development-layout.md) · [开发状态](docs/project-current-state.md)
+先确定你要查看的插件，再核对该目录的依赖和版本。
+
+- [主开发插件](packages/oasis-professional-service/)用于研究工作台集成。
+- [NEXT 源码目录](packages/oasis-dsh-next-preview/)提供独立预览。请从[版本说明](packages/oasis-dsh-next-preview/README.md)区分当前包与历史演示。
 
 早期主插件的组合为 Desktop `2.0.17`、DSH `0.2.0-rc.2`、Cordis `4.0.4`、Sidebar `0.24.1` 及对应补丁。请按各自项目说明查看环境，不要将这组版本套用到 NEXT。`--check` 仅作前置检查，不能证明图形界面或服务已运行。
 
-第三方组件请按各自的许可文件使用。
+NEXT 预览另附[许可](packages/oasis-dsh-next-preview/LICENSE)与[第三方通知](packages/oasis-dsh-next-preview/THIRD-PARTY-NOTICES.md)。复用前请按实际目录核对。
 
 </details>
 

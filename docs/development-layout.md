@@ -1,6 +1,8 @@
 # 开发根目录、归档和恢复映射
 
-当前开发与 Git 根目录：`/Users/tinadong7036/Documents/开发项目/dsh-lab`。当前分支 `mac/continuity-v2`，保留原HEAD及所有既有未提交内容。
+> 历史记录的公开副本。个人主目录以变量表示。原日期、版本及验证结论仅适用于当时的环境。
+
+当前开发与 Git 根目录：`$HOME/Documents/开发项目/dsh-lab`。当前分支 `mac/continuity-v2`，保留原HEAD及所有既有未提交内容。
 
 ## 活跃目录
 
@@ -25,7 +27,7 @@
 
 历史记录保留旧绝对路径与哈希，阅读时按此表定位。原交接包和原样恢复内容不改写。本地Git origin仅由原mirror位置重定位到归档中的同一mirror；没有推送到任何远端。
 
-`/Users/tinadong7036/Documents/Codex/dsh-lab` 既有兼容链接仍指向当前根目录。旧候选source路径已退出使用，不建立指回根目录的递归链接。
+`$HOME/Documents/Codex/dsh-lab` 既有兼容链接仍指向当前根目录。旧候选source路径已退出使用，不建立指回根目录的递归链接。
 
 ## 保全与回退
 
