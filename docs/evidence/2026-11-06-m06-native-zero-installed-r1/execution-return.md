@@ -2,7 +2,7 @@
 
 2026-11-06，Asia/Shanghai。项目 R2/P1—P2 的本轮限定离线出口完成；没有启动应用、真实调用或发布。
 
-新隔离安装根为 `/Users/tinadong7036/Documents/开发项目/DSH-Oasis/.dsh-test/m06-native-zero-installed-20261106-r1`。沿原 F controller 实际完成固定签名 App 校验、程序复制、固定 pnpm 离线先锁后冻结物化及状态/快照/回执生成。新 bundle SHA256 为 `db673f66ad8a0a84b93f421faf923dce4d0fbfa823d5317e2d8c51691c2989d3`，不是对旧 bundle 改 hash；Desktop2.0.17、DSH0.2.0-rc.2、Cordis4.0.4、Sidebar0.24.1及 checkpoint3 保持。
+新隔离安装根为 `$HOME/Documents/开发项目/DSH-Oasis/.dsh-test/m06-native-zero-installed-20261106-r1`。沿原 F controller 实际完成固定签名 App 校验、程序复制、固定 pnpm 离线先锁后冻结物化及状态/快照/回执生成。新 bundle SHA256 为 `db673f66ad8a0a84b93f421faf923dce4d0fbfa823d5317e2d8c51691c2989d3`，不是对旧 bundle 改 hash；Desktop2.0.17、DSH0.2.0-rc.2、Cordis4.0.4、Sidebar0.24.1及 checkpoint3 保持。
 
 业务包仍为 c07f2120a42e1a9d8110901eb35ed314eb5dd7225b1b35234c5b8d770fb03494，安装组件134成员与该实际归档逐字节匹配。604项链接均落在本次 release，App/Profile 两个解析锚点、Host/客户端及业务 bundle 命中同一组件。实际 Desktop 配置准备得唯一 M06受控 Host、普通入口禁用、57619/loopback、无需依赖迁移、warnings为空；再次准备不改变五项 Profile 配置及锁。没有实际监听或保留端口。
 

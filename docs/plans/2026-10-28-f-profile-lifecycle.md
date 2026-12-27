@@ -9,7 +9,7 @@
 
 ## 整体与范围核对
 
-2026-10-28重新读取整体 `/Users/tinadong7036/Documents/开发项目/docs/superpowers/plans/2026-10-25-independent-projects-and-compatibility.md` 1.3.1/NS1-R1/P28、根/项目AGENTS、协同1.2.1、登记/独立索引、兼容矩阵/合同及本项目当前入口。15份准确路径/SHA/原字节见 `.local/f-profile-lifecycle-20261028/planning-inputs.json`。登记master_plan与索引一致，当前P28只选未验F场景、不重做已接受GUI；本批作为一个Profile生命周期场景联验。IC-ARTIFACT的准确版本/归属/保存边界继续，不改业务资源/API合同、U1/D1或G/H。
+2026-10-28重新读取整体 `$HOME/Documents/开发项目/docs/superpowers/plans/2026-10-25-independent-projects-and-compatibility.md` 1.3.1/NS1-R1/P28、根/项目AGENTS、协同1.2.1、登记/独立索引、兼容矩阵/合同及本项目当前入口。15份准确路径/SHA/原字节见 `.local/f-profile-lifecycle-20261028/planning-inputs.json`。登记master_plan与索引一致，当前P28只选未验F场景、不重做已接受GUI；本批作为一个Profile生命周期场景联验。IC-ARTIFACT的准确版本/归属/保存边界继续，不改业务资源/API合同、U1/D1或G/H。
 
 基底41d22c4；预存总计划P28修改保持原字节并排除本轮提交。复用195pin装配及已审v3/v4，不重跑111秒附件观察或旧GUI审计。缺件：签名发行/所有旧写入方强制遵循、安装器/跨平台与上游版本兼容仍未取得；不影响私有Profile验证。
 

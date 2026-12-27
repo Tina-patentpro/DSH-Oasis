@@ -1,6 +1,6 @@
 # 阶段5 openPanel建页P2修复全面复审
 
-日期：2026-10-23，Asia/Shanghai。绑定项目 `/Users/tinadong7036/Documents/开发项目/dsh-lab`，分支 `mac/continuity-v2`，HEAD `84c0cc5bd103a1860e2490494f3f50a1be8404d1`。
+日期：2026-10-23，Asia/Shanghai。绑定项目 `$HOME/Documents/开发项目/dsh-lab`，分支 `mac/continuity-v2`，HEAD `84c0cc5bd103a1860e2490494f3f50a1be8404d1`。
 
 **结论：RW-A1的首次建页效果与依赖改名修复保持，未确认该两处修改引入新回归；本轮全面复审另确认1项原有P2（OP-A1）：创建初始状态发布先于队列登记，导致同步关闭漏排空，以及同步移出后重新加入一直busy。** 当前候选不能就相关同步重入、关闭及移出范围声明“无P2”。新增16项与正式全量1073项均通过，但没有覆盖该初始通知窗口。
 

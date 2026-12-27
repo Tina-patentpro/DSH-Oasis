@@ -13,7 +13,7 @@
 
 首次R1复用原F安装路径的App时，包解析误选原安装租约provider，Host拒绝“installed writer lease required”；原stderr和失败Profile完整保留，正常关闭exit0，未绕过原F租约或修改其no-model政策。只做一次最小修正：新R2单独APFS写时复制同字节、同签名Desktop2.0.17 App，并使用该私有Profile自己的正常JSON根单写provider。没有修改原App或其Profile，也没有新增运行栈。
 
-R2位于`/Users/tinadong7036/Documents/开发项目/DSH-Oasis/.dsh-test/m06-live-20261030-r2`，原生页面实际显示Desktop2.0.17／DSH0.2.0-rc.2，端口57607；Sidebar0.24.1/Cordis4.0.4沿固定来源。依赖只用pnpm11.8.0离线、忽略生命周期、冻结锁物化；两个命令均exit0。前端构建exit0，更新现有lib/client.js和map，修改前编译物保存在本轮私有目录，不把重建差异算新业务能力。
+R2位于`$HOME/Documents/开发项目/DSH-Oasis/.dsh-test/m06-live-20261030-r2`，原生页面实际显示Desktop2.0.17／DSH0.2.0-rc.2，端口57607；Sidebar0.24.1/Cordis4.0.4沿固定来源。依赖只用pnpm11.8.0离线、忽略生命周期、冻结锁物化；两个命令均exit0。前端构建exit0，更新现有lib/client.js和map，修改前编译物保存在本轮私有目录，不把重建差异算新业务能力。
 
 通过Computer Use实际完成新Profile初始化、添加公开Workspace、进入新版权利要求初稿，并填入三个明确MD路径与四项文本。“核对模型与材料”返回实际模型deepseek-official/deepseek-flash及一次调用确认界面，未点击确认生成。随后打开原生模型设置，API密钥为空；没有读取、复制或记录密钥。原生设置中的Session Log上传开关已在该新Profile点击关闭，日常设置不变。
 

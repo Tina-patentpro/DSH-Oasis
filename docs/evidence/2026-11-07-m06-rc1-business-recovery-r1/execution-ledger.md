@@ -1,4 +1,4 @@
-# SDD ledger — plan: /Users/tinadong7036/Documents/开发项目/DSH-Oasis/docs/business-baseline/m06-rc1-business-recovery-scope-r1.md
+# SDD ledger — plan: $HOME/Documents/开发项目/DSH-Oasis/docs/business-baseline/m06-rc1-business-recovery-scope-r1.md
 
 - Scope: exact one-case offline installed SDK recovery; no App/Host boot or real calls/publication.
 - Ruling: Reuse current named checkout, fixed candidate and project evidence ledger; no code feature, branch, commit, new worktree or subagent. Only a bounded evidence runner, not a product test framework.

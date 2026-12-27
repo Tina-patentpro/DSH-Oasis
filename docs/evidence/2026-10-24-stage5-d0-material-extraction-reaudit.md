@@ -1,6 +1,6 @@
 # 阶段5 D0执行成果全面复审
 
-日期：2026-10-24，Asia/Shanghai。仓库`/Users/tinadong7036/Documents/开发项目/dsh-lab`，分支`mac/continuity-v2`，HEAD`68a3264ff917afd1194259e96aa02699329b6d00`。按项目规则单代理复审，没有独立新上下文背书。
+日期：2026-10-24，Asia/Shanghai。仓库`$HOME/Documents/开发项目/dsh-lab`，分支`mac/continuity-v2`，HEAD`68a3264ff917afd1194259e96aa02699329b6d00`。按项目规则单代理复审，没有独立新上下文背书。
 
 ## 结论
 

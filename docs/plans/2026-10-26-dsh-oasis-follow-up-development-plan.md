@@ -15,7 +15,7 @@
 
 ## 1. 本次范围、绑定及现态
 
-本计划仅覆盖项目 `dsh-oasis`，实际根为 `/Users/tinadong7036/Documents/开发项目/DSH-Oasis`；`dsh-lab`为同一目录的兼容链接。编制时分支 `mac/continuity-v2`，HEAD `035fe82b3f97b983bb561fbefff9ae1ea9d42862`，已有未提交及未跟踪成果。HEAD不代表这些成果已经提交；后续执行须重绑相关文件字节，不以HEAD独自复用证据。
+本计划仅覆盖项目 `dsh-oasis`，实际根为 `$HOME/Documents/开发项目/DSH-Oasis`；`dsh-lab`为同一目录的兼容链接。编制时分支 `mac/continuity-v2`，HEAD `035fe82b3f97b983bb561fbefff9ae1ea9d42862`，已有未提交及未跟踪成果。HEAD不代表这些成果已经提交；后续执行须重绑相关文件字节，不以HEAD独自复用证据。
 
 协同约定1.2.1、总规划1.3.1／NS1-R1继续适用。本文件是本项目的接续计划，不变更中心版本、项目登记、其他九个单元的计划或实际进度。
 
@@ -161,7 +161,7 @@ P2显式网站记录快照导入、P3异步、P4流式/结构化引用、150000�
 **实施时定向验证：** 从实际根目录以zsh使用固定工具；仅在对应文件变化时运行适用项，并记录命令/退出码/失败与未验范围。以下为既有命令入口，不是本轮已执行结果：
 
 ```zsh
-cd /Users/tinadong7036/Documents/开发项目/DSH-Oasis
+cd $HOME/Documents/开发项目/DSH-Oasis
 tools/bin/node scripts/check-v340-source-mapping.mjs --manifest docs/business-baseline/v340-source-mapping.json
 tools/bin/node --test packages/oasis-professional-service/test/oasis-api-contract.test.mjs packages/oasis-professional-service/test/oasis-workspace-binding.test.mjs
 tools/bin/node --test packages/oasis-professional-service/test/v340-preparation.test.mjs packages/oasis-professional-service/test/v340-snapshot-admission.test.mjs packages/oasis-professional-service/test/v340-legacy-upstream.test.mjs

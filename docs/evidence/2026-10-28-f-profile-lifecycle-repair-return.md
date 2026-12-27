@@ -12,7 +12,7 @@
 
 ## 新私有根的实际复验
 
-根 `/Users/tinadong7036/Documents/开发项目/DSH-Oasis/.dsh-test/f-profile-lifecycle-20261028-r2`，不复制原根userdata/认证。固定底层组合不升级，仍是自有checkpoint兼容验证：
+根 `$HOME/Documents/开发项目/DSH-Oasis/.dsh-test/f-profile-lifecycle-20261028-r2`，不复制原根userdata/认证。固定底层组合不升级，仍是自有checkpoint兼容验证：
 
 | 实际步骤 | 精确身份 | 观察 |
 |---|---|---|

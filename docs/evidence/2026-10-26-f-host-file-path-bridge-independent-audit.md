@@ -6,7 +6,7 @@
 
 ## 1. 范围与读取绑定
 
-根目录为`/Users/tinadong7036/Documents/开发项目/DSH-Oasis`。本批依据[桥接设计](../superpowers/specs/2026-10-26-desktop-host-file-path-bridge-design.md)、[局部计划](../plans/2026-10-26-f-host-file-path-bridge-repair.md)、[作者返回](2026-10-26-f-host-file-path-bridge-return.md)及[执行清单](2026-10-26-f-host-file-path-bridge-execution.json)，只审F范围的公开能力名称适配，不重审完整后续计划或新剩余出口表。
+根目录为`$HOME/Documents/开发项目/DSH-Oasis`。本批依据[桥接设计](../superpowers/specs/2026-10-26-desktop-host-file-path-bridge-design.md)、[局部计划](../plans/2026-10-26-f-host-file-path-bridge-repair.md)、[作者返回](2026-10-26-f-host-file-path-bridge-return.md)及[执行清单](2026-10-26-f-host-file-path-bridge-execution.json)，只审F范围的公开能力名称适配，不重审完整后续计划或新剩余出口表。
 
 首读为`2026-10-26T14:25:05.859160Z`；执行清单/pin独立比对为`14:26:23.791523Z`，3471文件保全比对为`14:28:00.586644Z`，最终主输入重读为`14:33:47.652465Z`。四份主文稿及测试在本次读取期间未变。SHA均为SHA-256：
 

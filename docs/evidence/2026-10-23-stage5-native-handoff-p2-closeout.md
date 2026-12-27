@@ -1,6 +1,6 @@
 # 阶段5原生接续两项P2修复及复审
 
-日期：2026-10-23，Asia/Shanghai。根目录 `/Users/tinadong7036/Documents/开发项目/dsh-lab`，分支 `mac/continuity-v2`，HEAD保持`84c0cc5bd103a1860e2490494f3f50a1be8404d1`。
+日期：2026-10-23，Asia/Shanghai。根目录 `$HOME/Documents/开发项目/dsh-lab`，分支 `mac/continuity-v2`，HEAD保持`84c0cc5bd103a1860e2490494f3f50a1be8404d1`。
 
 **结论：NH-R1项目根目录往返导致的路径/hash错配、NH-R2交接等待保存时关闭期限失效已修复；新上下文复审发现的关联迟到编辑续写也已补正式红绿回归并修复。最终新增14项正式回归，主包1012/1012、Mac26/26、配对候选合同9/9及组件3/3通过。最终作者复核未遗留本范围已确认P1/P2。** 这仅是代码及本地合成范围收口，不代表真实Desktop验收或阶段5整体完成。
 

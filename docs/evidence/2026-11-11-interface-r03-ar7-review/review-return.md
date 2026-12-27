@@ -8,7 +8,7 @@
 
 - [IC-ARTIFACT V0.3-draft][standard] 原字节 SHA256：`35382445972163d35541920dbce6df6037a3948b22516a7c783da2d2e23a8b29`；[原试填 AR-T01—10][trials]：`720b56b8068c7557215748982582cb985767616150f4794c8cdeebcd3f36f0a5`；[逐边映射 ARTIFACT-7][matrix]：`238949e82c2021df1bbd952886bfaef59b76196063b659a05d9e091ee42b8cea`。[当前原合同 §3][contracts] 采用协同 1.2.2，SHA256 `12193ba8eb42f54c1f6146c82ed7c500aa87ce046e81e815650712725666c6f3`；R01/旧映射仍绑定其成文时合同。
 - [R02 用途包][handoff] 原字节 SHA256：`ba30bf4d5f6d4a7d1338e8de8c18954e4be73c62cc8c39c902ffdf9d70b1bea7`；[R02 机器绑定 AR7-M06][binding]：`d6195c1a2a27a66d245fb9ec733409eb7dc3ab0eaa5c47a173afe5feeac5a108`。选定原 B 的 M06／Flow-2-6 本地 Skills 正文。[R01 结项][r01]只复用 RAF-0306-01/02 的原限定文档意见。
-- 实读项目 Git 根 `/Users/tinadong7036/Documents/开发项目/DSH-Oasis`、分支 `codex/pdf-m06-minimal-20261029`、HEAD `30031b589d4ff7108ed5df16b698351ad4a45f37`。项目总计划（局部 P1108）SHA256 `566f665829e04c675c7bb4334d0ea0e1b52f92231009de88b51631e8fb5a560d`；[R7-03 原计划][r7] SHA256 `107a0ab769751fce16c0d5412fd0c9740190ff78f1b477e6b13e8ee7721db368`。整体 P1110、接口专项 R1 和后发具名 R7-02 接续局部旧起点；BM1-R1/S1 的角色和材料隔离适用。工作区的既有未提交身份逐条列于 EXEC-R2，不用 Git HEAD 代替装机身份。
+- 实读项目 Git 根 `$HOME/Documents/开发项目/DSH-Oasis`、分支 `codex/pdf-m06-minimal-20261029`、HEAD `30031b589d4ff7108ed5df16b698351ad4a45f37`。项目总计划（局部 P1108）SHA256 `566f665829e04c675c7bb4334d0ea0e1b52f92231009de88b51631e8fb5a560d`；[R7-03 原计划][r7] SHA256 `107a0ab769751fce16c0d5412fd0c9740190ff78f1b477e6b13e8ee7721db368`。整体 P1110、接口专项 R1 和后发具名 R7-02 接续局部旧起点；BM1-R1/S1 的角色和材料隔离适用。工作区的既有未提交身份逐条列于 EXEC-R2，不用 Git HEAD 代替装机身份。
 - **历史提供版本已识别。** R7-02 原 B Workspace `11e1a348-0248-42a1-8141-bcb6306caccc`、任务 `d8d762fe-36ae-49dd-b275-b7ffff04fda7`、会话 `session-be573ee0-ae7a-4d40-99d5-d607f6106786`、run `v340-89dd69c1-be05-4fca-bea0-a63dd2c5908d`；运行后 revision 86，区别于原候选 84 和派发 85。rc.5 历史 bundle `a25f1a190803aaccc3f614b607b2d1502458999d41221f5751969e93b3a62e2b`，控制器 `8338fec253a916eb780a8fc739f6d973ba22475772db98698543758a408ad405`，输入快照 `b563a98036bbb94e3ff835944f5c36a7c69f20b4b6d35f0a6bd8ba8c366895b5`，资源 `e06aa1523338af87b255cbdcb428ae7e693765791820dedc94f69a26ddc37f1d`。其他原输入和安装摘要由 R02 绑定保留。
 - **生成已有证据。** [原回执][live]、[派发字段][dispatchrun]和[原收尾核验][liveverify]确认 `completed / stop`。原结果核验记录正文 UTF-8 SHA256 `76edc895aa38614942860c5cf8fda861a542e3cb377f462b06dcbde206a00442`、57,201 字节，V3.4.0 结果合同通过，`reviewStatus=not-reviewed`。本轮仅核回执字段，未打开业务存储或重算正文。历史 `resultFileName=claims_20261110114450_89dd69c1.md` 是运行记录字段，原回执不证明曾单独保存，本轮也未检查现时磁盘目标。
 - **拟消费版本及实际采用组合：UNBOUND。** 当前 Host、Workspace、revision、拟保存目标和权限确认尚未重核。R7-03 对这份正文的工程、专业和用户证据未在已核入口取得；限定源码预览、旧受控 F 和旧稿接受不移授。实际扣费沿原未知，原真实调用剩余 0。
@@ -65,19 +65,19 @@
 
 本轮只新增回执文件。未修改标准、计划、状态入口或原回执，未运行产品测试或实际保存、引用、重启，未发起业务调用、WorkBuddy 投递、联调或 Git 写入。
 
-[dispatch]: </Users/tinadong7036/Documents/开发项目/docs/coordination/execution/2026-11-11-interface-r03-ar7-review/dispatch-preflight.json>
-[request]: </Users/tinadong7036/Documents/开发项目/docs/coordination/execution/2026-11-11-interface-r03-ar7-review/request.md>
-[standard]: </Users/tinadong7036/Documents/开发项目/docs/coordination/interfaces/IC-ARTIFACT-v0.3.md>
-[trials]: </Users/tinadong7036/Documents/开发项目/docs/coordination/interfaces/examples/IC-ARTIFACT/repair-trials-v0.3.md>
-[matrix]: </Users/tinadong7036/Documents/开发项目/docs/coordination/interfaces/2026-10-28-interface-static-review-v0.3.json>
-[contracts]: </Users/tinadong7036/Documents/开发项目/docs/coordination/CONTRACTS.md>
-[compat]: </Users/tinadong7036/Documents/开发项目/docs/coordination/compatibility/2026-10-25-project-compatibility.md>
+[dispatch]: <$HOME/Documents/开发项目/docs/coordination/execution/2026-11-11-interface-r03-ar7-review/dispatch-preflight.json>
+[request]: <$HOME/Documents/开发项目/docs/coordination/execution/2026-11-11-interface-r03-ar7-review/request.md>
+[standard]: <$HOME/Documents/开发项目/docs/coordination/interfaces/IC-ARTIFACT-v0.3.md>
+[trials]: <$HOME/Documents/开发项目/docs/coordination/interfaces/examples/IC-ARTIFACT/repair-trials-v0.3.md>
+[matrix]: <$HOME/Documents/开发项目/docs/coordination/interfaces/2026-10-28-interface-static-review-v0.3.json>
+[contracts]: <$HOME/Documents/开发项目/docs/coordination/CONTRACTS.md>
+[compat]: <$HOME/Documents/开发项目/docs/coordination/compatibility/2026-10-25-project-compatibility.md>
 [handoff]: ../2026-11-11-interface-r02-ar7/handoff.md
-[binding]: </Users/tinadong7036/Documents/开发项目/docs/coordination/execution/2026-11-11-interface-r02-first-batch/bindings.json>
-[r01]: </Users/tinadong7036/Documents/开发项目/docs/coordination/execution/2026-10-30-interface-stage1-closeout/closeout.md>
+[binding]: <$HOME/Documents/开发项目/docs/coordination/execution/2026-11-11-interface-r02-first-batch/bindings.json>
+[r01]: <$HOME/Documents/开发项目/docs/coordination/execution/2026-10-30-interface-stage1-closeout/closeout.md>
 [r7]: ../../plans/2026-11-08-project-summary-and-next-plan-r7.md
 [live]: ../2026-11-10-r7-02-live-16384-r1/execution-return.md
 [dispatchrun]: ../2026-11-10-r7-02-live-16384-r1/dispatch-receipt.json
 [liveverify]: ../2026-11-10-r7-02-live-16384-r1/verification.json
 [result]: ../2026-11-10-r7-02-live-16384-r1/result-contract-verification.json
-[naming]: </Users/tinadong7036/Documents/开发项目/docs/coordination/interfaces/examples/IC-ARTIFACT/repair-v0.3/naming-cases.json>
+[naming]: <$HOME/Documents/开发项目/docs/coordination/interfaces/examples/IC-ARTIFACT/repair-v0.3/naming-cases.json>

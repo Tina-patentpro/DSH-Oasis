@@ -13,10 +13,10 @@
 `tools/bin/node scripts/macos-development-launch.mjs --check --real-acceptance` 本轮退出1，错误为：
 
 ```text
-Pinned file drift: /Users/tinadong7036/Applications/DSH Desktop.app/Contents/MacOS/DSH Desktop
+Pinned file drift: $HOME/Applications/DSH Desktop.app/Contents/MacOS/DSH Desktop
 ```
 
-当前准入引用的应用路径仍是 `/Users/tinadong7036/Applications/DSH Desktop.app`；其Info.plist实际版本为 **2.0.18**，阶段1–3验收的固定Desktop为 **2.0.17**。逐项检查32项pin，26项匹配，6项不匹配或缺失：可执行文件、Info.plist、应用package.json、main.js、原profile-hhId3Pkk.js、内置dsh-base的cordis.patch.yml。其中原profile脚本已不存在。
+当前准入引用的应用路径仍是 `$HOME/Applications/DSH Desktop.app`；其Info.plist实际版本为 **2.0.18**，阶段1–3验收的固定Desktop为 **2.0.17**。逐项检查32项pin，26项匹配，6项不匹配或缺失：可执行文件、Info.plist、应用package.json、main.js、原profile-hhId3Pkk.js、内置dsh-base的cordis.patch.yml。其中原profile脚本已不存在。
 
 可执行文件原pin为 `9e580f6963b278693275e84b47215396e66b063c8fa2a404d8e6927540d5ee18`，现值为 `145807fd70ef0457742b4f4a1821f9a22500b8064987e56c401065ea731c1408`。完整差异见 `.local/audit-20261021/pin-drift.json`。
 

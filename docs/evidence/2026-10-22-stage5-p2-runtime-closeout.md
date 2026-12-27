@@ -1,16 +1,16 @@
 # 阶段5三项P2修复、全量回归及复审
 
-日期：2026-10-22（Asia/Shanghai）。根目录 `/Users/tinadong7036/Documents/开发项目/dsh-lab`；分支 `mac/continuity-v2`；HEAD保持 `84c0cc5bd103a1860e2490494f3f50a1be8404d1`。
+日期：2026-10-22（Asia/Shanghai）。根目录 `$HOME/Documents/开发项目/dsh-lab`；分支 `mac/continuity-v2`；HEAD保持 `84c0cc5bd103a1860e2490494f3f50a1be8404d1`。
 
-**裁定：[上一轮审计](/Users/tinadong7036/Documents/开发项目/dsh-lab/docs/evidence/2026-10-22-stage5-runtime-reaudit.md)的A1、A2、A3三项P2已在代码、合同及合成持久化范围修复并复审。新增11项正式回归，主包935/935、Mac26/26、复跑审计探针7/7通过，均0失败、0跳过。当前修复范围未遗留已知P1/P2；阶段5整体、真实Desktop及安装包/真实生成验收仍未完成。**
+**裁定：[上一轮审计](2026-10-22-stage5-runtime-reaudit.md)的A1、A2、A3三项P2已在代码、合同及合成持久化范围修复并复审。新增11项正式回归，主包935/935、Mac26/26、复跑审计探针7/7通过，均0失败、0跳过。当前修复范围未遗留已知P1/P2；阶段5整体、真实Desktop及安装包/真实生成验收仍未完成。**
 
-按用户明确修复指令和[本批计划](/Users/tinadong7036/Documents/开发项目/dsh-lab/docs/plans/2026-10-22-stage5-p2-runtime-repair.md)单代理实施及作者复审，未派发独立审阅代理，不称第三方独立审计。原审计、计划、失败证据及旧状态完整后缀保留。原始账本与命令/退出码位于 `.local/stage5-p2-repair-20261022/`。
+按用户明确修复指令和[本批计划](../plans/2026-10-22-stage5-p2-runtime-repair.md)单代理实施及作者复审，未派发独立审阅代理，不称第三方独立审计。原审计、计划、失败证据及旧状态完整后缀保留。原始账本与命令/退出码位于 `.local/stage5-p2-repair-20261022/`。
 
 ## 一 修复结果
 
 ### A1：准入、观察、停止与关闭
 
-[运行服务](/Users/tinadong7036/Documents/开发项目/dsh-lab/packages/oasis-professional-service/src/v340-runtime-service.js)在异步准入开始前记录在途准入，在成功、revision冲突及失败路径通过finally释放。观察同时核对当前Workspace的在途准入与实际运行所有者；真正提交孤儿unknown的repository mutation内再次复核所有权，不能用排队前的旧判断覆盖活跃运行。
+[运行服务](../../packages/oasis-professional-service/src/v340-runtime-service.js)在异步准入开始前记录在途准入，在成功、revision冲突及失败路径通过finally释放。观察同时核对当前Workspace的在途准入与实际运行所有者；真正提交孤儿unknown的repository mutation内再次复核所有权，不能用排队前的旧判断覆盖活跃运行。
 
 prepared落盘而create尚未返回时，三个并发观察不会误标INTERRUPTED，运行只派发一次，正常结果完成、持久化并重开一致。真正重开无所有者的prepared仍转unknown且不重放；异常准入写入结果未知时，所有权标记释放，观察可恢复unknown，新请求仍被未决保护拒绝。
 
@@ -18,7 +18,7 @@ prepared落盘而create尚未返回时，三个并发观察不会误标INTERRUPT
 
 ### A2：长文稿组装、校验、持久化与下游读取
 
-[浏览器安全合同](/Users/tinadong7036/Documents/开发项目/dsh-lab/packages/oasis-professional-service/src/v340-runtime-contract.js)新增唯一 `documentBytes=1048576` 和共享 `v340DocumentBodySchema`，按UTF-8实际字节检查。[累计文稿模块](/Users/tinadong7036/Documents/开发项目/dsh-lab/packages/oasis-professional-service/src/v340-document.js)的组装、inspect及upstream文稿读取共用该合同，消除原300000字符与1MiB字节上限冲突。
+[浏览器安全合同](../../packages/oasis-professional-service/src/v340-runtime-contract.js)新增唯一 `documentBytes=1048576` 和共享 `v340DocumentBodySchema`，按UTF-8实际字节检查。[累计文稿模块](../../packages/oasis-professional-service/src/v340-document.js)的组装、inspect及upstream文稿读取共用该合同，消除原300000字符与1MiB字节上限冲突。
 
 299000字符合法输入产生的305294字符、306328字节文稿现在正常completed，正文/hash落盘并重开不变，不再因读取schema误拒绝而停prepared/unknown。恰好1MiB的真实多字节累计文稿也可完成并保存；同一输入增加1字节导致组装超限时，明确完成响应被标记failed/INVALID_OUTPUT，旧完成结果和草稿不变，不伪装为可自动重发。
 
@@ -58,7 +58,7 @@ prepared落盘而create尚未返回时，三个并发观察不会误标INTERRUPT
 
 ## 三 新鲜命令与结果
 
-zsh执行包装器显式使用固定Node24.21.0、tsdown0.22.14和固定npm；私有HOME/cache、空npm配置、业务外网阻断环境，无依赖安装/升级。完整argv、cwd、UTC时间及退出码见[commands.jsonl](/Users/tinadong7036/Documents/开发项目/dsh-lab/.local/stage5-p2-repair-20261022/commands.jsonl)。
+zsh执行包装器显式使用固定Node24.21.0、tsdown0.22.14和固定npm；私有HOME/cache、空npm配置、业务外网阻断环境，无依赖安装/升级。完整argv、cwd、UTC时间及退出码见commands.jsonl（原本机文件 `$HOME/Documents/开发项目/dsh-lab/.local/stage5-p2-repair-20261022/commands.jsonl`）。
 
 | 检查 | 最终结果 | 证据文件 |
 | --- | --- | --- |

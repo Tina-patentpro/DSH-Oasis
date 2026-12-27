@@ -2,7 +2,7 @@
 
 用户本轮授权：无人工重试的重启恢复、无真实调用的F装配、GPT6.1 Max独立审计后分批本地提交。零新增真实模型/专业API/费用、不推送，历史FAIL及有人工干预的R2不重签。
 
-2026-10-27重新读取根/项目AGENTS、协同README/登记、整体计划1.3.1 NS1/R1及本项目DS-04/F入口；准确绝对路径、SHA256与14份原字节快照见 `.local/f-r2-unattended-20261027/planning-inputs.json`。整体入口为 `/Users/tinadong7036/Documents/开发项目/docs/superpowers/plans/2026-10-25-independent-projects-and-compatibility.md`；协同1.2.1。兼容矩阵与合同按该清单绑定，新增接口草案不作实际接入/技术签收证据。符合IC-ARTIFACT的项目/原件/版本/审核分层；本轮不改IC-SKILL/API、资金、U1/D1或G/H。无实质冲突；完整F的真实传输/模型消费、多实际Renderer、双存储与升级发行缺件继续保留。
+2026-10-27重新读取根/项目AGENTS、协同README/登记、整体计划1.3.1 NS1/R1及本项目DS-04/F入口；准确绝对路径、SHA256与14份原字节快照见 `.local/f-r2-unattended-20261027/planning-inputs.json`。整体入口为 `$HOME/Documents/开发项目/docs/superpowers/plans/2026-10-25-independent-projects-and-compatibility.md`；协同1.2.1。兼容矩阵与合同按该清单绑定，新增接口草案不作实际接入/技术签收证据。符合IC-ARTIFACT的项目/原件/版本/审核分层；本轮不改IC-SKILL/API、资金、U1/D1或G/H。无实质冲突；完整F的真实传输/模型消费、多实际Renderer、双存储与升级发行缺件继续保留。
 
 同配对复验使用现有v4 artifact、固定Desktop2.0.17/DSH0.2.0-rc.2/Cordis4.0.4/Sidebar0.24.1以及原两份公开文件/Workspace/Session，在新空Profile显式seed。不是旧R2 Profile迁移或历史请求取证，不复制认证/userdata，不改旧准入。保留当前分支及根目录，私有HOME/cache、固定pnpm离线/冻结锁/忽略脚本，不升级依赖。
 

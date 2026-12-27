@@ -8,10 +8,10 @@
 
 | 项目 | 本轮固定位置／状态 |
 | --- | --- |
-| 隔离目录 | `/Users/tinadong7036/Documents/开发项目/绿洲慧写-后台4.0/.local/fast39-shared-api-task0-20261105` |
+| 隔离目录 | `$HOME/Documents/开发项目/绿洲慧写-后台4.0/.local/fast39-shared-api-task0-20261105` |
 | 原样源切片 | 上述目录的 `source/`；7份源文件复制自Task0原件，与本轮只读SSH核对的线上7份文件哈希一致 |
 | 测试目录 | 上述目录的 `tests/`，已建立 |
-| 预留准确测试路径 | `/Users/tinadong7036/Documents/开发项目/绿洲慧写-后台4.0/.local/fast39-shared-api-task0-20261105/tests/test_fast39_result_contract.py`；文件未编写／执行 |
+| 预留准确测试路径 | `$HOME/Documents/开发项目/绿洲慧写-后台4.0/.local/fast39-shared-api-task0-20261105/tests/test_fast39_result_contract.py`；文件未编写／执行 |
 | 未来增强helper位置 | `source/app/services/fast39_result_contract.py`；尚未创建 |
 | 原函数位置 | `source/app/api/v1/apiconfig.py` 的 `create_category`；`source/app/services/apiconfig_services.py` 的 `get_api_name_detail` |
 
@@ -19,7 +19,7 @@
 
 未来离线测试提取真实handler函数体AST，仅在测试侧去装饰器／默认依赖／注解并注入fake；不导入真实app／main、HTTP或DB。必须验证旧answer_text/file_url逐值兼容、六输出不重复拼正文、Dify请求与原保存扣费排队次数不增加、其他服务保持旧行为。不能另抄投影实现后只测复制品。实际业务测试仍待实施授权后编写。
 
-当前系统Python3.9.6、DSH固定工具Python3.14.8均已核；线上Python3.10.20，本地同版运行时未具备。预留命令使用系统Python作纯mock单元验证，不能代替目标运行时／部署验证；本轮未安装3.10或依赖。准确路径、hash及隔离约束见[后台副本记录](/Users/tinadong7036/Documents/开发项目/DSH-Oasis/docs/evidence/2026-11-05-fast39-task0-r2-backend-copy.json)。
+当前系统Python3.9.6、DSH固定工具Python3.14.8均已核；线上Python3.10.20，本地同版运行时未具备。预留命令使用系统Python作纯mock单元验证，不能代替目标运行时／部署验证；本轮未安装3.10或依赖。准确路径、hash及隔离约束见[后台副本记录](2026-11-05-fast39-task0-r2-backend-copy.json)。
 
 ## 2. 规则／Skill采用核对已固定，未补认历史采用
 
@@ -32,7 +32,7 @@
 | 本地设计 | 根登记册revision483；Flow-2-6 `current_candidate_yml=undesignated` | 不按最高版本／同名文件选候选，不扫描5、存档；本轮不修改该项目，无制作事务 |
 | 当前Fast39实例 | 前轮已固定完整DSL、14代码及10LLM定义 | 可做节点差异核对；未取得该应用与上述Skill／规则的具名采用回执，提示相似或来源描述不代证明 |
 
-本轮7条映射逐项给出规则路径／hash／条款、Skill落点、当前节点、差异、拟适配机制及验证项，见[采用核对矩阵](/Users/tinadong7036/Documents/开发项目/DSH-Oasis/docs/evidence/2026-11-05-fast39-task0-r2-adoption-map.json)。核心包括：
+本轮7条映射逐项给出规则路径／hash／条款、Skill落点、当前节点、差异、拟适配机制及验证项，见[采用核对矩阵](2026-11-05-fast39-task0-r2-adoption-map.json)。核心包括：
 
 - R03／R06与ref05 §3.7：来源ID和稳定特征身份保全；来源旁路与UTF-16短引定位；缺T2登记，不伪造完整链。
 - R04a及禁止无说明改变实质限定：终版移出核心关系须明确处置；资料不足可受限草稿，不能“补造／删到骨架”后报完整。
@@ -43,7 +43,7 @@
 
 ## 3. 新结果合同候选1已细化并固定
 
-见[合同正文](/Users/tinadong7036/Documents/开发项目/DSH-Oasis/docs/business-baseline/fast39-result-contract-candidate-1/CONTRACT.md)及[冻结清单](/Users/tinadong7036/Documents/开发项目/DSH-Oasis/docs/business-baseline/fast39-result-contract-candidate-1/FREEZE.json)。本包包含9个schema定义、纯合成定位示例、16项未来验证规格及disabled交付绑定候选；不是部署包或实际API响应。
+见[合同正文](../business-baseline/fast39-result-contract-candidate-1/CONTRACT.md)及[冻结清单](../business-baseline/fast39-result-contract-candidate-1/FREEZE.json)。本包包含9个schema定义、纯合成定位示例、16项未来验证规格及disabled交付绑定候选；不是部署包或实际API响应。
 
 相对原R1提案，已明确：
 
@@ -69,6 +69,6 @@
 
 后续可继续审阅这份具体静态包；不因它存在启动F1/F2/B1/S1。本轮保留原三次运行的FAIL／partial、正式M06派发门、共同界面及G0／专业／用户接受状态；不修改中心计划、项目状态入口、旧计划勾选或任何源项目接受记录。
 
-[本轮EXEC-R2](/Users/tinadong7036/Documents/开发项目/DSH-Oasis/docs/evidence/2026-11-05-fast39-task0-r2-preflight.json)记录16项初始输入、BM1→BM1-R1差异及两仓既存文件身份；[最终校验记录](/Users/tinadong7036/Documents/开发项目/DSH-Oasis/docs/evidence/2026-11-05-fast39-task0-r2-verification.json)记录合同冻结、源码字节保全、静态检查和未执行项目。
+[本轮EXEC-R2](2026-11-05-fast39-task0-r2-preflight.json)记录16项初始输入、BM1→BM1-R1差异及两仓既存文件身份；[最终校验记录](2026-11-05-fast39-task0-r2-verification.json)记录合同冻结、源码字节保全、静态检查和未执行项目。
 
 本轮业务代码内容修改0、部署0、上传0、新增生成0、付费调用0、Git提交／推送0；有一次只读SSH七文件复核和本地静态准备，不称网络0。

@@ -6,7 +6,7 @@
 
 ## 1. 范围、读取与输入身份
 
-工作根为`/Users/tinadong7036/Documents/开发项目/DSH-Oasis`。依据[本轮计划](../plans/2026-10-27-f-storage-process-recovery.md)、[设计](../superpowers/specs/2026-10-27-storage-json-single-owner-design.md)、[返回](2026-10-27-f-storage-process-recovery-return.md)及[执行清单](2026-10-27-f-storage-process-recovery-execution.json)，本次只审新增四个旁置包成员、定向测试/子进程夹具、R3配对与相应进程/GUI证据；具名R31—R47只接续交付进展，不重审其他项目全量。
+工作根为`$HOME/Documents/开发项目/DSH-Oasis`。依据[本轮计划](../plans/2026-10-27-f-storage-process-recovery.md)、[设计](../superpowers/specs/2026-10-27-storage-json-single-owner-design.md)、[返回](2026-10-27-f-storage-process-recovery-return.md)及[执行清单](2026-10-27-f-storage-process-recovery-execution.json)，本次只审新增四个旁置包成员、定向测试/子进程夹具、R3配对与相应进程/GUI证据；具名R31—R47只接续交付进展，不重审其他项目全量。
 
 首读时间为`2026-10-26T23:59:46.055364Z`；97项/174pin/3529基线比对为`2026-10-27T00:01:46.975741Z`；主文稿最终重读为`00:07:14.764129Z`，身份未变。以下SHA均为SHA-256：
 

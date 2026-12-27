@@ -2,7 +2,7 @@
 
 文稿修订：`fast39-result-contract-candidate-1 / R1`，2026-11-05，Asia/Shanghai。状态：**静态候选冻结，未实施、未部署、未获专业／用户接受**。冻结清单另列文稿、schema、合成示例和验证规格的原始字节哈希；清单不包含自身哈希。
 
-本文细化[最小修复计划R1](/Users/tinadong7036/Documents/开发项目/DSH-Oasis/docs/plans/2026-11-05-fast39-minimal-repair-plan.md)的同一范围。合同版本是拟议值：`flow26-source-trace-1`、`flow26-quality-1`、`flow26-fast-result-1`，当前线上尚不支持。新对象严格形状见 [schemas.json](/Users/tinadong7036/Documents/开发项目/DSH-Oasis/docs/business-baseline/fast39-result-contract-candidate-1/schemas.json)。规范字段名、条件和错误行为以本文与schema共同约束；若冲突，停止采用并另版，不静默择一。
+本文细化[最小修复计划R1](../../plans/2026-11-05-fast39-minimal-repair-plan.md)的同一范围。合同版本是拟议值：`flow26-source-trace-1`、`flow26-quality-1`、`flow26-fast-result-1`，当前线上尚不支持。新对象严格形状见 [schemas.json](schemas.json)。规范字段名、条件和错误行为以本文与schema共同约束；若冲突，停止采用并另版，不静默择一。
 
 ## 1. 适用范围和权威
 
@@ -123,21 +123,21 @@ DSH归一化的两个返回层都须保留命名结果；新专用adapter只在�
 
 ## 9. 后台副本、测试路径和未来验证
 
-原样隔离源码位置：`/Users/tinadong7036/Documents/开发项目/绿洲慧写-后台4.0/.local/fast39-shared-api-task0-20261105/source`。这是为本次handler／投影离线测试准备的7文件切片，非完整可启动服务，也非自制candidate-r2；没有.env、凭据、数据库、依赖或生产配置。
+原样隔离源码位置：`$HOME/Documents/开发项目/绿洲慧写-后台4.0/.local/fast39-shared-api-task0-20261105/source`。这是为本次handler／投影离线测试准备的7文件切片，非完整可启动服务，也非自制candidate-r2；没有.env、凭据、数据库、依赖或生产配置。
 
-预留测试文件：`/Users/tinadong7036/Documents/开发项目/绿洲慧写-后台4.0/.local/fast39-shared-api-task0-20261105/tests/test_fast39_result_contract.py`。**目录已存在，文件未创建、测试未编写／执行。** 未来新helper拟位于source下 `app/services/fast39_result_contract.py`，本轮未创建。
+预留测试文件：`$HOME/Documents/开发项目/绿洲慧写-后台4.0/.local/fast39-shared-api-task0-20261105/tests/test_fast39_result_contract.py`。**目录已存在，文件未创建、测试未编写／执行。** 未来新helper拟位于source下 `app/services/fast39_result_contract.py`，本轮未创建。
 
 未来测试直接提取原 `create_category/get_api_name_detail` 的AST函数体，测试侧去装饰器、默认依赖及注解，只注入本地fake。函数体必须与固定源码AST相符，不另抄一套投影算法当受测实现。替身覆盖get_api_service、run_dify_workflow、handle_file_outputnew、BackgroundTasks和保存扣费入口；禁止导入main／真实app模块，禁止真实HTTP／DB及执行真实后台任务。
 
 未来命令（当前不得作为已通过测试）：
 
 ```zsh
-/Library/Developer/CommandLineTools/usr/bin/python3 -B -m unittest discover -s '/Users/tinadong7036/Documents/开发项目/绿洲慧写-后台4.0/.local/fast39-shared-api-task0-20261105/tests' -p 'test_fast39_result_contract.py' -v
+/Library/Developer/CommandLineTools/usr/bin/python3 -B -m unittest discover -s '$HOME/Documents/开发项目/绿洲慧写-后台4.0/.local/fast39-shared-api-task0-20261105/tests' -p 'test_fast39_result_contract.py' -v
 ```
 
 当前核得系统Python3.9.6及DSH固定工具Python3.14.8，均不是线上3.10.20；尚未获得本地3.10同版验证，不安装依赖或冒充运行时一致。上述命令预留系统Python作纯mock单元验证，目标运行时兼容／部署验收分别给证据。
 
-验证规格见 [validation-cases.json](/Users/tinadong7036/Documents/开发项目/DSH-Oasis/docs/business-baseline/fast39-result-contract-candidate-1/validation-cases.json) 的16项C01–C16，及原计划V1–V8。只有合成合同结构／定位示例，不含测试集答案或真实专利样稿；示例的“改写”不证明等义。文档检查、未来离线实现、同版真实运行、专业／用户接受与发布分别成立。
+验证规格见 [validation-cases.json](validation-cases.json) 的16项C01–C16，及原计划V1–V8。只有合成合同结构／定位示例，不含测试集答案或真实专利样稿；示例的“改写”不证明等义。文档检查、未来离线实现、同版真实运行、专业／用户接受与发布分别成立。
 
 ## 10. 冻结与变更
 

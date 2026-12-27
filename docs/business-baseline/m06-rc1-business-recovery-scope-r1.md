@@ -4,7 +4,7 @@
 
 ## 1. 对象和准备结论
 
-目标业务包为`oasis-professional-service/0.1.0-rc.1`，123成员归档SHA256 `a7cf9a5dd59db1da2c7fe34fb4eac413c3dbb0d2baad7ab88147c7bfaab63bc3`。现有已验bundle为`061d3e6eb6dafb6183f0f1b3e85255010ddc741360913db997f93b17df701c9c`，安装根为`/Users/tinadong7036/Documents/开发项目/DSH-Oasis/.dsh-test/m06-public-installed-20261107-r1`，本方案不写入该根。固定Desktop2.0.17、DSH0.2.0-rc.2、Sidebar0.24.1、Cordis4.0.4、Node24.21.0、pnpm11.8.0及checkpoint3。
+目标业务包为`oasis-professional-service/0.1.0-rc.1`，123成员归档SHA256 `a7cf9a5dd59db1da2c7fe34fb4eac413c3dbb0d2baad7ab88147c7bfaab63bc3`。现有已验bundle为`061d3e6eb6dafb6183f0f1b3e85255010ddc741360913db997f93b17df701c9c`，安装根为`$HOME/Documents/开发项目/DSH-Oasis/.dsh-test/m06-public-installed-20261107-r1`，本方案不写入该根。固定Desktop2.0.17、DSH0.2.0-rc.2、Sidebar0.24.1、Cordis4.0.4、Node24.21.0、pnpm11.8.0及checkpoint3。
 
 最小可实施切片是：**同一归档的公共业务服务→真实固定DomainFacility/JSON后端→审核/修订/保存→关闭进程→独立进程冷重读**。一次新合成执行器返回固定七字段样例，用于建立业务记录；它不是模型生成、真实Host运行或原生UI接受。全程不需要模型凭据、网站账户、HTTP、DSH boot或App。
 
@@ -12,7 +12,7 @@
 
 ## 2. 准确隔离范围和样例
 
-拟用新根：`/Users/tinadong7036/Documents/开发项目/DSH-Oasis/.dsh-test/m06-rc1-business-recovery-offline-20261107-r1`。**本轮未创建，未来须先确认不存在、非符号链接且不与任何现用根共用可写数据。** 若已经存在，先只读核对原回执，不清空或自动另换名字重试。
+拟用新根：`$HOME/Documents/开发项目/DSH-Oasis/.dsh-test/m06-rc1-business-recovery-offline-20261107-r1`。**本轮未创建，未来须先确认不存在、非符号链接且不与任何现用根共用可写数据。** 若已经存在，先只读核对原回执，不清空或自动另换名字重试。
 
 未来如执行该切片，复用现有本地061d bundle与其rc1冻结控制器，经原`installFBundle`官方流程将同版候选旁置到这个新根；只物化这一个被选场景，不重建或重包业务/宿主，不复制旧Profile/认证/存储。依赖仍按固定pnpm离线、冻结锁、忽略生命周期脚本物化；不手写安装JSON、nonce、link元数据或降低guard。
 

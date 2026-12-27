@@ -32,7 +32,7 @@
 
 ## 1. 依据、冻结与保全
 
-根目录`/Users/tinadong7036/Documents/开发项目/DSH-Oasis`，分支`mac/continuity-v2`，HEAD `035fe82b3f97b983bb561fbefff9ae1ea9d42862`，有未提交内容。项目/根AGENTS、协同1.2.1、当前状态及本批准备交付已读。范围1设计已经确认，本次工程授权由当前任务承接；提供方旧交接中的“只编文档”不被误当本次实施禁令。
+根目录`$HOME/Documents/开发项目/DSH-Oasis`，分支`mac/continuity-v2`，HEAD `035fe82b3f97b983bb561fbefff9ae1ea9d42862`，有未提交内容。项目/根AGENTS、协同1.2.1、当前状态及本批准备交付已读。范围1设计已经确认，本次工程授权由当前任务承接；提供方旧交接中的“只编文档”不被误当本次实施禁令。
 
 审计依据均为准确v0.2.0原件，不按文件名或mtime选版：
 

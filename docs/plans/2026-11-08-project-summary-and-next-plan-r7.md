@@ -27,7 +27,7 @@
 
 | 对象 | 身份 |
 |---|---|
-| 既有开发安装 | `/Users/tinadong7036/Documents/开发项目/DSH-Oasis/.dsh-test/m06-native-business-recovery-20261108-r1` |
+| 既有开发安装 | `$HOME/Documents/开发项目/DSH-Oasis/.dsh-test/m06-native-business-recovery-20261108-r1` |
 | 私有业务包 | `0.1.0-rc.4`，125成员；工作区package版本与发行投影分开，不为本计划改版本 |
 | 归档SHA256 | `1f992c4273de2feee4f49fb928935c0f069a051f3d2f80c2c84c1f77fdf9f802` |
 | bundle／控制器SHA256 | `d98eabee9d66179ce4c86493209ea8b194184c061beb4eac4dc3c4b03a4e3532`／`2b8c3f4aa202b17bdae3ce50184ac60674b22d59cabed05d43a5441a018bb55c` |
@@ -136,10 +136,10 @@ R6步骤接续：R6-01已通过；R6-02组合、固定输入及发行差异已�
 
 | 整体输入绝对路径 | 版本／完整原始SHA256 |
 |---|---|
-| `/Users/tinadong7036/Documents/开发项目/docs/superpowers/plans/2026-10-25-independent-projects-and-compatibility.md` | 1.3.1／NS1-R1及适用补充；`b0cbc2b3dda66b89e9b21a4502b623b6d79ac7d390d2afed393e6da8063dff1c` |
-| `/Users/tinadong7036/Documents/开发项目/docs/coordination/plans/2026-11-05-open-source-business-mode-bm1.md` | BM1-R1/S1/S2-R1/P1108；`ff06b4699351b798c27482bbef3c1ac886fda7def80ed1def4e7470576e9ba2b` |
-| `/Users/tinadong7036/Documents/开发项目/docs/coordination/compatibility/2026-10-25-project-compatibility.md` | 1.3.1及适用补充；`a136e61999cdd6f0b196e07ca95cbdf7e591204562c32fc588816d50cf13751c` |
-| `/Users/tinadong7036/Documents/开发项目/docs/coordination/CONTRACTS.md` | 协同1.2.2；`12193ba8eb42f54c1f6146c82ed7c500aa87ce046e81e815650712725666c6f3` |
+| `$HOME/Documents/开发项目/docs/superpowers/plans/2026-10-25-independent-projects-and-compatibility.md` | 1.3.1／NS1-R1及适用补充；`b0cbc2b3dda66b89e9b21a4502b623b6d79ac7d390d2afed393e6da8063dff1c` |
+| `$HOME/Documents/开发项目/docs/coordination/plans/2026-11-05-open-source-business-mode-bm1.md` | BM1-R1/S1/S2-R1/P1108；`ff06b4699351b798c27482bbef3c1ac886fda7def80ed1def4e7470576e9ba2b` |
+| `$HOME/Documents/开发项目/docs/coordination/compatibility/2026-10-25-project-compatibility.md` | 1.3.1及适用补充；`a136e61999cdd6f0b196e07ca95cbdf7e591204562c32fc588816d50cf13751c` |
+| `$HOME/Documents/开发项目/docs/coordination/CONTRACTS.md` | 协同1.2.2；`12193ba8eb42f54c1f6146c82ed7c500aa87ce046e81e815650712725666c6f3` |
 
 | 原起点 → 当前起点 | 影响与处理 |
 |---|---|

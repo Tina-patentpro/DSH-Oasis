@@ -1,6 +1,6 @@
 # DSH-Oasis后续开发：首批接收、缺件与消费规格
 
-任务`DSH-FOLLOWUP-20261026-01`；日期2026-10-26，Asia/Shanghai。消费[后续开发计划](../plans/2026-10-26-dsh-oasis-follow-up-development-plan.md)任务1—4。当前Git根`/Users/tinadong7036/Documents/开发项目/DSH-Oasis`，分支`mac/continuity-v2`，HEAD`035fe82b3f97b983bb561fbefff9ae1ea9d42862`；存在未提交成果，逐件输入身份见[本次源清单](2026-10-26-dsh-oasis-readiness-inputs.json)。
+任务`DSH-FOLLOWUP-20261026-01`；日期2026-10-26，Asia/Shanghai。消费[后续开发计划](../plans/2026-10-26-dsh-oasis-follow-up-development-plan.md)任务1—4。当前Git根`$HOME/Documents/开发项目/DSH-Oasis`，分支`mac/continuity-v2`，HEAD`035fe82b3f97b983bb561fbefff9ae1ea9d42862`；存在未提交成果，逐件输入身份见[本次源清单](2026-10-26-dsh-oasis-readiness-inputs.json)。
 
 **首批材料可交接；全目标尚未完成。** 此处交的是具体缺件与消费规格，不是U1、D1、Skill装配、真实API或发行通过。具体DSH provider、最终依赖分发/机制证据及实际服务绑定缺失，PDF/DOCX继续BLOCKED。后续工程及第三方审计独立记录，不从本文件补认。
 

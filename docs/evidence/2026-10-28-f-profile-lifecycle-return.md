@@ -12,7 +12,7 @@
 
 ## 实际生命周期
 
-新管理根：`/Users/tinadong7036/Documents/开发项目/DSH-Oasis/.dsh-test/f-profile-lifecycle-20261028`。同一个runtime/home、userdata和Workspace贯穿，无旧Profile/userdata/认证复制。固定App2.0.17/DSH0.2.0-rc.2/Cordis4.0.4/Sidebar0.24.1，两个已审自有组件：
+新管理根：`$HOME/Documents/开发项目/DSH-Oasis/.dsh-test/f-profile-lifecycle-20261028`。同一个runtime/home、userdata和Workspace贯穿，无旧Profile/userdata/认证复制。固定App2.0.17/DSH0.2.0-rc.2/Cordis4.0.4/Sidebar0.24.1，两个已审自有组件：
 
 | 动作 | 明确release/current | 实际证据 |
 |---|---|---|

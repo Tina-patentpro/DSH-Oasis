@@ -1,6 +1,6 @@
 # 阶段5三项P2已接受写入修复收口
 
-日期：2026-10-23，Asia/Shanghai。项目`/Users/tinadong7036/Documents/开发项目/dsh-lab`，分支`mac/continuity-v2`；HEAD保持`84c0cc5bd103a1860e2490494f3f50a1be8404d1`。
+日期：2026-10-23，Asia/Shanghai。项目`$HOME/Documents/开发项目/dsh-lab`，分支`mac/continuity-v2`；HEAD保持`84c0cc5bd103a1860e2490494f3f50a1be8404d1`。
 
 **结论：CI-R1、CI-R2、CI-R3已修复；同一轮新上下文复审确认的相关保存旁路及水合同步重入遗漏也已补修。最终正式主包1057/1057通过，含新增28项；本轮明确范围未遗留已确认P1/P2。** 写入顺序、单一关闭期限、Host容量保护与旧数据校验保持。本结论属于源码、本地合成RPC和临时磁盘证据，不代替Desktop、真实输入框或阶段5整体验收。
 

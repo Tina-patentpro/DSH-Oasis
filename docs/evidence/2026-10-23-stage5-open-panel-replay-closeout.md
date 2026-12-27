@@ -1,6 +1,6 @@
 # 阶段5 openPanel条件建页重放P2修复收口
 
-日期：2026-10-23，Asia/Shanghai。项目 `/Users/tinadong7036/Documents/开发项目/dsh-lab`，分支 `mac/continuity-v2`，HEAD保持 `84c0cc5bd103a1860e2490494f3f50a1be8404d1`。
+日期：2026-10-23，Asia/Shanghai。项目 `$HOME/Documents/开发项目/dsh-lab`，分支 `mac/continuity-v2`，HEAD保持 `84c0cc5bd103a1860e2490494f3f50a1be8404d1`。
 
 **结论：RW-A1已修复。openPanel首次实际产生的普通建页效果、稳定ID/时间和后续改名在V340权威响应后保留并实际落盘；无后续编辑不再静默丢页。新增16项正式回归，正式主包全量1073/1073通过。** 新上下文只读复审通过，指定范围未发现可确认P1/P2或其他需修复问题；此修复不代表Desktop、真实宿主或阶段5整体验收。
 

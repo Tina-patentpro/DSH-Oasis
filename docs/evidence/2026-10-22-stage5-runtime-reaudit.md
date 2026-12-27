@@ -1,6 +1,6 @@
 # 阶段5新版运行、持久化及旧记录兼容全面复审
 
-日期：2026-10-22（Asia/Shanghai）。根目录 `/Users/tinadong7036/Documents/开发项目/dsh-lab`；分支 `mac/continuity-v2`；HEAD `84c0cc5bd103a1860e2490494f3f50a1be8404d1`。
+日期：2026-10-22（Asia/Shanghai）。根目录 `$HOME/Documents/开发项目/dsh-lab`；分支 `mac/continuity-v2`；HEAD `84c0cc5bd103a1860e2490494f3f50a1be8404d1`。
 
 **裁定：发现3项可复现P2遗漏，阶段5运行/持久化基础不能维持“无遗留P1/P2”的收口结论。正式全量924/924和Mac 26/26再次通过，但新增7项审计探针有3项失败；三个失败分别对应A1–A3，均不依赖2.0.17恢复件。未发现本次范围内新的P0/P1或旧审核/保存回执被覆盖的回归。**
 
@@ -8,7 +8,7 @@
 
 ## 1. 范围与方法
 
-核对[本轮执行计划](/Users/tinadong7036/Documents/开发项目/dsh-lab/docs/plans/2026-10-21-stage5-runtime-persistence.md)、[原收口报告](/Users/tinadong7036/Documents/开发项目/dsh-lab/docs/evidence/2026-10-21-stage5-runtime-closeout.md)，逐项审阅新增3个运行模块及其仓库、合同、Host/RPC和dispose接线。检查19项新增正式测试（运行18、Host重建1）、旧记录迁移、审核/保存和既有P1/P2回归；复跑全部正式测试，并增加并发时序、长文稿、14节点两来源标签及8次运行容量探针。
+核对[本轮执行计划](../plans/2026-10-21-stage5-runtime-persistence.md)、[原收口报告](2026-10-21-stage5-runtime-closeout.md)，逐项审阅新增3个运行模块及其仓库、合同、Host/RPC和dispose接线。检查19项新增正式测试（运行18、Host重建1）、旧记录迁移、审核/保存和既有P1/P2回归；复跑全部正式测试，并增加并发时序、长文稿、14节点两来源标签及8次运行容量探针。
 
 起点冻结3261份版本控制范围文件，包括未跟踪但未忽略的既有工作；账本位于 `.local/stage5-runtime-reaudit-20261022/`。测试采用固定Node24.21.0、私有HOME/cache、空npm配置和业务外网阻断环境，不安装依赖。磁盘测试使用临时JSON storageDomain适配器与真实repository；Host测试使用插件/Cordis及Connection夹具。这些证据不代表实际DSH安装包存储、Desktop进程重启、跨进程互斥或真实生成验收。
 
@@ -16,7 +16,7 @@
 
 ### A1 / P2：准入落盘到执行所有者登记之间，观察会误判活跃运行已中断
 
-位置：[v340-runtime-service.js:79](/Users/tinadong7036/Documents/开发项目/dsh-lab/packages/oasis-professional-service/src/v340-runtime-service.js:79)、[观察路径:106](/Users/tinadong7036/Documents/开发项目/dsh-lab/packages/oasis-professional-service/src/v340-runtime-service.js:106)。
+位置：[v340-runtime-service.js:79](../../packages/oasis-professional-service/src/v340-runtime-service.js#L79)、[观察路径:106](../../packages/oasis-professional-service/src/v340-runtime-service.js#L106)。
 
 `createV340Run`等待repository提交及Workspace guard返回后，才在`active`登记所有者。`observeV340Run`只判断盘上prepared且`active`缺项，就排队settle为unknown/INTERRUPTED；真正执行该mutation时不复核所有者。并发读者能在prepared已可见、创建调用尚未恢复的窗口启动观察。
 
@@ -28,7 +28,7 @@
 
 ### A2 / P2：累计组装允许的文稿被较小读取上限拒绝，完成结果丢失并转为未决
 
-位置：[v340-runtime-integrity.js:32](/Users/tinadong7036/Documents/开发项目/dsh-lab/packages/oasis-professional-service/src/v340-runtime-integrity.js:32)，关联[v340-document.js:55](/Users/tinadong7036/Documents/开发项目/dsh-lab/packages/oasis-professional-service/src/v340-document.js:55)和[v340-runtime-service.js:102](/Users/tinadong7036/Documents/开发项目/dsh-lab/packages/oasis-professional-service/src/v340-runtime-service.js:102)。
+位置：[v340-runtime-integrity.js:32](../../packages/oasis-professional-service/src/v340-runtime-integrity.js#L32)，关联[v340-document.js:55](../../packages/oasis-professional-service/src/v340-document.js#L55)和[v340-runtime-service.js:102](../../packages/oasis-professional-service/src/v340-runtime-service.js#L102)。
 
 新运行保存前使用`inspectV340Document`验证完整结果，但该函数共用文件schema的300000字符上限；累计组装器与新结果合同允许的范围更大，组装器只在文稿超过1MiB UTF-8时拒绝。
 
@@ -38,7 +38,7 @@
 
 ### A3 / P2：已完成的合法结果大于100000字符时，编辑草稿保存入口直接拒绝
 
-位置：[v340-runtime-contract.js:33](/Users/tinadong7036/Documents/开发项目/dsh-lab/packages/oasis-professional-service/src/v340-runtime-contract.js:33)及[命令schema:58](/Users/tinadong7036/Documents/开发项目/dsh-lab/packages/oasis-professional-service/src/v340-runtime-contract.js:58)。
+位置：[v340-runtime-contract.js:33](../../packages/oasis-professional-service/src/v340-runtime-contract.js#L33)及[命令schema:58](../../packages/oasis-professional-service/src/v340-runtime-contract.js#L58)。
 
 结果合同允许较长主Markdown，而`resultDraft.body`与`result/draft.body`均硬限100000字符。两者不一致使合法完成结果无法以完整正文初始化编辑草稿；并非revision或baseSha过期。
 
@@ -67,7 +67,7 @@
 
 ## 4. 新鲜测试与构建
 
-zsh启动的包装命令使用固定Node，完整argv/cwd/UTC时间/退出码见[commands.jsonl](/Users/tinadong7036/Documents/开发项目/dsh-lab/.local/stage5-runtime-reaudit-20261022/commands.jsonl)。本地日期与UTC日志日期分别保留。
+zsh启动的包装命令使用固定Node，完整argv/cwd/UTC时间/退出码见commands.jsonl（原本机文件 `$HOME/Documents/开发项目/dsh-lab/.local/stage5-runtime-reaudit-20261022/commands.jsonl`）。本地日期与UTC日志日期分别保留。
 
 | 检查 | 结果 | 本轮证据 |
 | --- | --- | --- |

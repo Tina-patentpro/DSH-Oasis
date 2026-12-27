@@ -46,7 +46,7 @@ dirty草稿阻止任务关闭、显式重新载入、审核、固定资料引用
 
 ## 三 新鲜验证结果
 
-执行shell为zsh，固定Node24.21.0；主包命令cwd为 `/Users/tinadong7036/Documents/开发项目/dsh-lab/packages/oasis-professional-service`。使用私有HOME/cache、独立user/global npm配置、合成标志与阻断外部代理；组件浏览器只连接本机回环测试页。
+执行shell为zsh，固定Node24.21.0；主包命令cwd为 `$HOME/Documents/开发项目/dsh-lab/packages/oasis-professional-service`。使用私有HOME/cache、独立user/global npm配置、合成标志与阻断外部代理；组件浏览器只连接本机回环测试页。
 
 | 验证 | 结果及证据 |
 | --- | --- |
@@ -81,7 +81,7 @@ dirty草稿阻止任务关闭、显式重新载入、审核、固定资料引用
 
 审核组件在修改前实际DOM结果为两项“入口立即批准”失败；修复后通过。补测StrictMode又发现liveness标记未在effect重新装配时恢复，导致无法确认；该失败已复现并修正。DOM测试不再仅依赖审计时的自制hook重挂载模拟器。
 
-![真实React DOM组件验收结果](/Users/tinadong7036/Documents/开发项目/dsh-lab/.local/audit-remediation-20261021/browser-final.png)
+真实React DOM组件验收结果（原本机图片 `$HOME/Documents/开发项目/dsh-lab/.local/audit-remediation-20261021/browser-final.png`）
 
 这是组件行为证据，不是当前Desktop布局、Sidebar原生文件/对话接线、窗口缩放或正常重启的修改后验收。后者保留为R6待执行。
 

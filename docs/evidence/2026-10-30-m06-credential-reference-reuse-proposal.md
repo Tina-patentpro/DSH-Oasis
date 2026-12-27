@@ -4,9 +4,9 @@
 
 ## 已查明
 
-日常Desktop 2.0.18（端口43120、内置DSH0.2.1-rc.2）原生模型页明确显示DeepSeek“API密钥已配置”；日常home `/Users/tinadong7036/.dsh` 的凭据文档确有 `DEEPSEEK_API_KEY` 引用。仅核对引用名称，未输出或提取密钥值。
+日常Desktop 2.0.18（端口43120、内置DSH0.2.1-rc.2）原生模型页明确显示DeepSeek“API密钥已配置”；日常home `$HOME/.dsh` 的凭据文档确有 `DEEPSEEK_API_KEY` 引用。仅核对引用名称，未输出或提取密钥值。
 
-校准使用独立Desktop 2.0.17（端口57607、固定DSH0.2.0-rc.2），home为 `/Users/tinadong7036/Documents/开发项目/DSH-Oasis/.dsh-test/m06-live-20261030-r2/home`。本轮原生SDK的`credentials.describe`确认该Profile内 `DEEPSEEK_API_KEY` 与模型页惯例引用 `DEEPSEEK_OFFICIAL_API_KEY` 均不可用；凭据文档仅含本机浏览器连接和workarea账户两条记录，没有模型引用。不是设置页空白导致的判断，也没有发现应改成另一个已保存引用的同Profile映射。
+校准使用独立Desktop 2.0.17（端口57607、固定DSH0.2.0-rc.2），home为 `$HOME/Documents/开发项目/DSH-Oasis/.dsh-test/m06-live-20261030-r2/home`。本轮原生SDK的`credentials.describe`确认该Profile内 `DEEPSEEK_API_KEY` 与模型页惯例引用 `DEEPSEEK_OFFICIAL_API_KEY` 均不可用；凭据文档仅含本机浏览器连接和workarea账户两条记录，没有模型引用。不是设置页空白导致的判断，也没有发现应改成另一个已保存引用的同Profile映射。
 
 旧SDK的模型发现不校验凭据，因此独立候选仍能显示Flash；日常较新SDK的发现过程会检查凭据。模型显示相同/相近名称不表示两个home共享凭据。此前未把“日常模型已配置”与“独立候选未获该凭据”解释清楚；旧原生快照及失败不改写。
 

@@ -18,7 +18,7 @@ R7-01已在现有开发安装完成安全诊断细分及一次无生成原生检
 | 归档SHA256 | `e94f9136f7d93373569444180fb2351b09db52ba2851fb84411e5125a56a0bc5` |
 | bundle SHA256 | `947574a6ac282eec308f16125640eb085f0148493b11ba7dd8f4be0290e4428b` |
 | 控制器SHA256 | `34cfa35cb3e62d004fedd13e06f7270932743e287931bb1ce1b5ee18224f982b` |
-| 安装根 | `/Users/tinadong7036/Documents/开发项目/DSH-Oasis/.dsh-test/m06-native-business-recovery-20261108-r1` |
+| 安装根 | `$HOME/Documents/开发项目/DSH-Oasis/.dsh-test/m06-native-business-recovery-20261108-r1` |
 | 固定组合 | Desktop2.0.17／DSH0.2.0-rc.2／Sidebar0.24.1／Cordis4.0.4／Node24.21.0／pnpm11.8.0／checkpoint3 |
 | 资源 | `0.1.3-public.1`，容器`e06aa1523338af87b255cbdcb428ae7e693765791820dedc94f69a26ddc37f1d`；8生成可见，2 operator-only不发送 |
 

@@ -2,7 +2,7 @@
 
 2026-11-27，北京时间。隔离候选已补齐双向配对指令及离线正反例，79/79 定向测试和固定工具构建通过。按本轮授权新增一次真实模型请求，Host 完成并取得正文，状态为 completed_with_warnings；重发 0 次，专业 API 创建 0 次。本次授权已消费。 [执行复核](execution-preflight.json) · [派发绑定](dispatch-binding.json) · [运行核验](verification.json)
 
-本轮保持原公开合成 P1 独立材料及 skill patent-triz-analysis / 0.3.0-rc.4，DeepSeek Flash / Low。候选位于 `/Users/tinadong7036/Documents/开发项目/DSH-Oasis/.local/dsh-m02-pair-r2-20261127/package`，新增 v340-native-candidate-9 身份绑定修订系统指纹。两个数组分别为 updates 中 model_completed 更新和 model_completions 登记，按 content_id 双向一一对应，各自唯一、集合相同、顺序不限。无补齐更新时登记为空；假设仍待验证，不提升为已确认事实。来源逐字定位、原收据哈希和原组装器约束保留。旧 v5/v8 回执仍按原指纹读取。 [源码差异](candidate-source.patch) · [候选核验](candidate-verification.json) · [新系统指纹](system-freeze.json)
+本轮保持原公开合成 P1 独立材料及 skill patent-triz-analysis / 0.3.0-rc.4，DeepSeek Flash / Low。候选位于 `$HOME/Documents/开发项目/DSH-Oasis/.local/dsh-m02-pair-r2-20261127/package`，新增 v340-native-candidate-9 身份绑定修订系统指纹。两个数组分别为 updates 中 model_completed 更新和 model_completions 登记，按 content_id 双向一一对应，各自唯一、集合相同、顺序不限。无补齐更新时登记为空；假设仍待验证，不提升为已确认事实。来源逐字定位、原收据哈希和原组装器约束保留。旧 v5/v8 回执仍按原指纹读取。 [源码差异](candidate-source.patch) · [候选核验](candidate-verification.json) · [新系统指纹](system-freeze.json)
 
 | 离线验证 | 结果 |
 | --- | --- |

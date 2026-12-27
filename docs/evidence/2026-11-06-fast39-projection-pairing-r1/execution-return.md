@@ -32,7 +32,7 @@
 
 新内部归档：
 
-`/Users/tinadong7036/Documents/开发项目/DSH-Oasis/.local/fast39-projection-pairing-package-20261106-r1/archive/oasis-professional-service-0.0.1.tgz`
+`$HOME/Documents/开发项目/DSH-Oasis/.local/fast39-projection-pairing-package-20261106-r1/archive/oasis-professional-service-0.0.1.tgz`
 
 SHA256：`d2b9a4b76ba69b5b799c13265de3735d981c575adbfdc0dae7b75dbdacc30457`，138成员；完整清单为 `package-member-inspection.json`。解包位于包下 `.dsh-test/fast39-pairing-archive-20261106-r1/package`。package仍private/0.0.1，新包仅内部候选；未修改已安装M06的1c5b/6f2f配对，不拿旧安装/租约证据替代新包验收。旧d80及全部原证据保持。
 

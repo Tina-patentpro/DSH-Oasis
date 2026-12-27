@@ -2,7 +2,7 @@
 
 状态：准备完成，**尚未获准启动**。继承已批准V0.1；本文件不新增功能或更改界面方案，不是启动许可。
 
-- 唯一根：`/Users/tinadong7036/Documents/开发项目/DSH-Oasis/.dsh-test/m06-native-business-recovery-20261108-r1`。
+- 唯一根：`$HOME/Documents/开发项目/DSH-Oasis/.dsh-test/m06-native-business-recovery-20261108-r1`。
 - bundle：`25f5498507f4d7c0b6ae6117f9034da32c6523d4624bdf2a5a57279b49898600`；归档：`836f658e658988a224880a249a65afdc7b5a2c32b18a578035a20d691f8368ac`；控制器：`6cc7d4f37f3d0dc1c9f568196bbd42f09257bbec19c655811577e14e624be77a`。
 - 唯一Workspace：`e74001f3-dfd7-42e6-a5d3-6c05a4d527a6`，根下`data/workspace-a`。任务`native-recovery-dc9cb9c8-9400-4a39-a2a5-bfad2f482566`；run `v340-1170eecf-f429-45a1-bd15-ade8815857d0`；input SHA256 `31169e69a57ee59de796a38d8cd6226dcba31ae3efff9f3a911d58f64d7732a3`。
 - 批准后最多两次原生启动／两次正常退出，包含一次退出后重启。只能通过安装控制器取得writer租约启动，不沿用旧061d启动器或同时启SDK writer；若初始化需要额外启动次数则停下另定范围。允许需要时仅本根官方本地认证初始化；不读/迁移日常认证，不登录外部账户。

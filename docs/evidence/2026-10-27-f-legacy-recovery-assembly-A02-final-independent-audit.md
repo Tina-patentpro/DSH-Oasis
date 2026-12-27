@@ -8,7 +8,7 @@
 
 ## 1. 冻结身份与审计方式
 
-根目录 `/Users/tinadong7036/Documents/开发项目/DSH-Oasis`，zsh，分支`mac/continuity-v2`，BASE=HEAD=`035fe82b3f97b983bb561fbefff9ae1ea9d42862`。仍审具名未提交增量，不把整个既有脏树归本批。
+根目录 `$HOME/Documents/开发项目/DSH-Oasis`，zsh，分支`mac/continuity-v2`，BASE=HEAD=`035fe82b3f97b983bb561fbefff9ae1ea9d42862`。仍审具名未提交增量，不把整个既有脏树归本批。
 
 | 对象 | 本次独立SHA256 |
 |---|---|
@@ -26,7 +26,7 @@
 
 ## 2. A02修复与实际消费路径
 
-[f-development-assembly.mjs:118](/Users/tinadong7036/Documents/开发项目/DSH-Oasis/scripts/f-development-assembly.mjs:118)现直接要求Profile workspace文件等于R7同角色原字节、root配置等于`[]\n`，不再由当前文件hash自证配置。v3组件的workspace也在composition中对应原conversation角色。
+[f-development-assembly.mjs:118](../../scripts/f-development-assembly.mjs#L118)现直接要求Profile workspace文件等于R7同角色原字节、root配置等于`[]\n`，不再由当前文件hash自证配置。v3组件的workspace也在composition中对应原conversation角色。
 
 61–91行的物化检查增加同角色完整比较：lock全部settings；modules除安装时间`prunedAt`、缓存位置`storeDir`外的全部字段；workspace-state除`lastValidatedTimestamp`和另行推导的projects之外的全部内容。projects必须精确等于当前manifest推导的路径/name/version。原单importer、全部直接依赖specifier/lock解析路径、package-map直接映射、全部实体link及固定pnpm版本仍逐项核验；完整pin集合仍强制存在。Profile和v3组件分别使用R7中各自角色作参考，没有把两种角色的metadata混用。
 

@@ -1,14 +1,14 @@
 # 计划零：受控原路径升级与验收记录
 
-最新网站接续覆盖下方历史等待：本轮保存正常退出已确认，新完整checkpoint41,376文件/1,826,420,128字节及限定入口安装退出0，原入口显式网站模式重开退出0、Host/renderer健康。Computer Use精确开发窗口61017146截图/树匹配，旧A输入/未发送草稿恢复，一次获准项目列表重试成功5项目；旧工学键盘关联不改、0勾选/下载。UI前后38项有限Home/Workspace控制保持、日常新增差异0、110业务包成员一致。当前 **BLOCKED_WAITING_FOR_USER** 仅等待指定验收网站项目及一个输入/一个输出，不重复退出/前台/网络批准。列表不等于整批记录/下载/安全预览验收；旧失败和停止worker退出1保留，8线程SHA调度只优化同一保全范围。新证据 D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\dsh-upgrade-20261007\batch1-site-install-20261007；详情见batch1记录，不晋升AGENTS/Skill或提交推送。
+最新网站接续覆盖下方历史等待：本轮保存正常退出已确认，新完整checkpoint41,376文件/1,826,420,128字节及限定入口安装退出0，原入口显式网站模式重开退出0、Host/renderer健康。Computer Use精确开发窗口61017146截图/树匹配，旧A输入/未发送草稿恢复，一次获准项目列表重试成功5项目；旧工学键盘关联不改、0勾选/下载。UI前后38项有限Home/Workspace控制保持、日常新增差异0、110业务包成员一致。当前 **BLOCKED_WAITING_FOR_USER** 仅等待指定验收网站项目及一个输入/一个输出，不重复退出/前台/网络批准。列表不等于整批记录/下载/安全预览验收；旧失败和停止worker退出1保留，8线程SHA调度只优化同一保全范围。新证据 %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\dsh-upgrade-20261007\batch1-site-install-20261007；详情见batch1记录，不晋升AGENTS/Skill或提交推送。
 
-网站放行接续：用户已明确同意开发网站443及子域方案，离线显式入口候选先红后绿、定向8/8退出0；默认及Electron仍隔离，实际固定代理检查无网络请求，原运行入口/pin/admission尚未变更。当前 **BLOCKED_WAITING_FOR_USER**，需保存正常退出当前开发副本再做包含本轮原生新增状态的新checkpoint及限定安装；日常不用退出，不重复网站授权。获批的一次项目列表重试未消费，未生成/上传/下载或晋升基线。证据 D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\dsh-upgrade-20261007\candidate\batch1-site-read-check\verified.json 与batch1记录；此条覆盖下方等待网络批准的当前性，旧实际失败不抹去。
+网站放行接续：用户已明确同意开发网站443及子域方案，离线显式入口候选先红后绿、定向8/8退出0；默认及Electron仍隔离，实际固定代理检查无网络请求，原运行入口/pin/admission尚未变更。当前 **BLOCKED_WAITING_FOR_USER**，需保存正常退出当前开发副本再做包含本轮原生新增状态的新checkpoint及限定安装；日常不用退出，不重复网站授权。获批的一次项目列表重试未消费，未生成/上传/下载或晋升基线。证据 %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\dsh-upgrade-20261007\candidate\batch1-site-read-check\verified.json 与batch1记录；此条覆盖下方等待网络批准的当前性，旧实际失败不抹去。
 
-最新Computer Use接续：精确开发窗口激活成功，截图/树一致，功能中心及网站导入实际打开。A/B不同项目/任务/材料与最终A原输入、未发送草稿恢复已有当前包证据，普通输入Markdown预览已显示/恢复编辑；不代替Sidebar安全文件预览。第一批当前 **FAIL**：一次项目列表读取network/request失败，既有隔离入口dead proxy/loopback-only及Host代理合同解释该边界，未改网络或重试/下载。不再等待人工功能中心截图，待显式网站443放行方案决定（NO_PROXY也匹配子域，不是GET-only防火墙），详见 D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\evidence\2026-10-07-batch1-record-import.md。后验35项中33保持、2项原生存储变化及新增空B原生会话/缓存已记录SHA/字段，日常新增差异0；新增状态保留、未发送生成。证据batch1-install-20261007-r4/computer-use-import-result.json及两个字段/新增状态记录；此条覆盖下方工具激活失败等待的当前性，不晋升基线、不关闭第一/第二批。
+最新Computer Use接续：精确开发窗口激活成功，截图/树一致，功能中心及网站导入实际打开。A/B不同项目/任务/材料与最终A原输入、未发送草稿恢复已有当前包证据，普通输入Markdown预览已显示/恢复编辑；不代替Sidebar安全文件预览。第一批当前 **FAIL**：一次项目列表读取network/request失败，既有隔离入口dead proxy/loopback-only及Host代理合同解释该边界，未改网络或重试/下载。不再等待人工功能中心截图，待显式网站443放行方案决定（NO_PROXY也匹配子域，不是GET-only防火墙），详见 %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\evidence\2026-10-07-batch1-record-import.md。后验35项中33保持、2项原生存储变化及新增空B原生会话/缓存已记录SHA/字段，日常新增差异0；新增状态保留、未发送生成。证据batch1-install-20261007-r4/computer-use-import-result.json及两个字段/新增状态记录；此条覆盖下方工具激活失败等待的当前性，不晋升基线、不关闭第一/第二批。
 
-最新接续：用户已回传“开发窗口已显示”，前台门禁解除。实际开发窗口可访问性树显示“已与当前DSH项目同步”、原输入和未发送草稿恢复；截图却与该树不一致，精确激活仍失败，停止内容操作。当前 **BLOCKED_WAITING_FOR_USER**，请用户在开发工作台点击“功能中心”回传截图，不生成/发送，不重复切前台或退出。只读控制复查退出0，110安装成员匹配、35项保护文件漂移0、日常新增差异0；原始 ui-after-foreground.json 位于 D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\dsh-upgrade-20261007\batch1-install-20261007-r4。此条覆盖下段等待前台的当前性，窄层证据不关闭视觉、A/B、安全预览或第一批列表/下载，也不晋升AGENTS/Skill基线。
+最新接续：用户已回传“开发窗口已显示”，前台门禁解除。实际开发窗口可访问性树显示“已与当前DSH项目同步”、原输入和未发送草稿恢复；截图却与该树不一致，精确激活仍失败，停止内容操作。当前 **BLOCKED_WAITING_FOR_USER**，请用户在开发工作台点击“功能中心”回传截图，不生成/发送，不重复切前台或退出。只读控制复查退出0，110安装成员匹配、35项保护文件漂移0、日常新增差异0；原始 ui-after-foreground.json 位于 %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\dsh-upgrade-20261007\batch1-install-20261007-r4。此条覆盖下段等待前台的当前性，窄层证据不关闭视觉、A/B、安全预览或第一批列表/下载，也不晋升AGENTS/Skill基线。
 
-当前升级/第一批安装验收目标状态：**BLOCKED_WAITING_FOR_USER**。用户保存退出及日常配置本人归因均已确认，最小main-view-session-1候选经41,374文件完整一致checkpoint后安装，110成员一致、其余part及本轮日常控制无新增变化；原入口启动及新运行检查退出0，新run c3d13b78-c92a-4780-a95d-f5d9342a54ec Host/renderer healthy，35项Home/Workspace控制保持。Computer Use激活当前开发窗口52103818失败，重新选择后一次重试仍失败，已按Skill预算停止输入，待用户把开发窗口恢复前台/解锁，不再要求退出或版本批准。旧包关联停滞失败保留，新包尚无UI修复、A/B、安全预览或列表/指定一输入一输出下载验收证据；日常旧基线及用户主动变化记录不抹去，不回滚日常。最新详情：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\evidence\2026-10-07-batch1-record-import.md；下节为历史正常重启结果，不替代本候选UI验收。
+当前升级/第一批安装验收目标状态：**BLOCKED_WAITING_FOR_USER**。用户保存退出及日常配置本人归因均已确认，最小main-view-session-1候选经41,374文件完整一致checkpoint后安装，110成员一致、其余part及本轮日常控制无新增变化；原入口启动及新运行检查退出0，新run c3d13b78-c92a-4780-a95d-f5d9342a54ec Host/renderer healthy，35项Home/Workspace控制保持。Computer Use激活当前开发窗口52103818失败，重新选择后一次重试仍失败，已按Skill预算停止输入，待用户把开发窗口恢复前台/解锁，不再要求退出或版本批准。旧包关联停滞失败保留，新包尚无UI修复、A/B、安全预览或列表/指定一输入一输出下载验收证据；日常旧基线及用户主动变化记录不抹去，不回滚日常。最新详情：%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\evidence\2026-10-07-batch1-record-import.md；下节为历史正常重启结果，不替代本候选UI验收。
 
 ## 正常重启复核（最新，覆盖下节首次偏好恢复失败状态）
 - 用户“新版已正常退出”，新鲜进程检查原开发Desktop为0；原入口`--check --s6-ui-check`退出0，完整固定安装与安全准入检查通过。随后原入口`--s6-ui-check`退出0，不新增环境或替换安装。
@@ -21,8 +21,8 @@
 - 重启后源/构建保全复查：3036项原Git输入中仅12项批准修改，202项验证构建/主工作区输入一致，无关原文件漂移0。`post-mainline-check.py --restart`退出1仅因上述日常2项旧差异仍存在，不吞掉该非零结果；记录post-mainline-after-restart.json。`git diff --check`退出0，仅既有换行提示。
 
 ## 原路径安装与首次运行的最新证据
-- 后验新增保全关注：安装前12项日常控制文件曾一致；随后C:\Users\TinaD\.dsh\profiles\web\cordis.yml与cordis.patch.yml在2026-10-07 11:52:18同时变化。本轮没有主动以它们为修改目标，当前归因未明，不能据此前验继续宣称日常所有控制文件保持。已请求用户确认日常启动/切换或其他任务；不覆盖或回滚这两文件、不静默刷新旧基线。源/构建及本项目无关文件校验与此项分开报告。
-- 原路径：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\isolated-dev-20260913；原桌面快捷方式不改。版本Desktop2.0.17 / 内置及插件SDK DSH0.2.0-rc.2 / Sidebar0.24.1 / Cordis4.0.4；应用是上游真实resources/app布局，不混留旧app.asar，不绕过EXE完整性。
+- 后验新增保全关注：安装前12项日常控制文件曾一致；随后%USERPROFILE%\.dsh\profiles\web\cordis.yml与cordis.patch.yml在2026-10-07 11:52:18同时变化。本轮没有主动以它们为修改目标，当前归因未明，不能据此前验继续宣称日常所有控制文件保持。已请求用户确认日常启动/切换或其他任务；不覆盖或回滚这两文件、不静默刷新旧基线。源/构建及本项目无关文件校验与此项分开报告。
+- 原路径：%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\isolated-dev-20260913；原桌面快捷方式不改。版本Desktop2.0.17 / 内置及插件SDK DSH0.2.0-rc.2 / Sidebar0.24.1 / Cordis4.0.4；应用是上游真实resources/app布局，不混留旧app.asar，不绕过EXE完整性。
 - 新冻结Profile依赖217项安装退出0，禁脚本、供应链检查保留。首次offline失败是缺policy metadata；修正官方metadata/cache后暴露file tarball相对锁路径因搬迁失配。仅在原副本新增两份字节一致的分发TGZ满足冻结锁，不改版本或锁解析，不新建运行环境；最终offline/frozen/ignore-scripts退出0。所有失败日志保留，不当作产品绿色结果。
 - 实际插件包落盘SHA检查退出0：绿洲110文件、Sidebar384文件与验证TGZ逐项一致。安装前263项非安装目录文件及12项日常控制文件保持；原Profile、会话、业务存储、userData、Workspace A/B不以新副本覆盖。
 - 实际Desktop公开prepareDesktopProfile完成旧设置预导入：桌面mode值转入原生desktop-shell，其余3个旧namespace值保持；旧原始字节另存完整checkpoint，迁移后的文件由原生Settings更名为settings.yaml.imported并保留SHA。
@@ -44,11 +44,11 @@
 ## 授权及当前操作
 - 用户已确认执行 Desktop 稳定通道 2.0.17 / DSH 0.2.0-rc.2 / Sidebar 0.24.1 / Cordis 4.0.4，第一、第二批授权保留，不重复请求同范围执行批准。
 - 新本地分支 `codex/2026-10-07-dsh-test-upgrade`，基准 cdbeaaa589e4154d34fc503b9145f7c602caf5b5；原工作区干净。不提交、推送或发布，不新建长期运行副本。
-- 所有新下载、构建、缓存和原始日志均限定在 D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\dsh-upgrade-20261007。
+- 所有新下载、构建、缓存和原始日志均限定在 %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\dsh-upgrade-20261007。
 - 原开发安装仍为旧组合；未替换 app、Profile、启动器或 pins，未启动 Desktop、迁移旧数据、真实下载材料或新增生成调用。日常安装和全局 CLI不操作。
 
 ## 新鲜命令证据
-原始目录：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\dsh-upgrade-20261007\evidence。
+原始目录：%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\dsh-upgrade-20261007\evidence。
 
 1. `prepare.py` 退出0：安装包 published digest 与 SHA256SUMS 双重匹配；Sidebar/DSH tarball 匹配 registry integrity；既有7zip二进制重验 registry tarball原始字节。**只下载，不执行安装器**。
 2. 7zip解包退出0：25,946文件，3,073目录，1,155,199,634字节；日志含一项安装包容器 warning，最终 Everything is Ok，退出0。解包实际 package.json确认 Desktop2.0.17、DSH0.2.0-rc.2、Cordis4.0.4；Sidebar包0.24.1。

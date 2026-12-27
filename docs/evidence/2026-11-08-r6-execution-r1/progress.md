@@ -1,6 +1,6 @@
 # R6 execution ledger
 
-Plan: /Users/tinadong7036/Documents/开发项目/DSH-Oasis/docs/plans/2026-11-08-project-summary-and-next-plan-r6.md
+Plan: $HOME/Documents/开发项目/DSH-Oasis/docs/plans/2026-11-08-project-summary-and-next-plan-r6.md
 
 - R6-01: complete; actual native startup PID85036/session56009, close/reopen task and disabled entry observation, normal exit0, data/protection unchanged and lease readmission exit0.
 - R6-02..07: pending; direct prerequisites retained.

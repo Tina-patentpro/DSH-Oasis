@@ -6,7 +6,7 @@
 
 | 对象 | 本轮身份 |
 | --- | --- |
-| 隔离根 | `/Users/tinadong7036/Documents/开发项目/DSH-Oasis/.dsh-test/m06-native-business-recovery-20261108-r1` |
+| 隔离根 | `$HOME/Documents/开发项目/DSH-Oasis/.dsh-test/m06-native-business-recovery-20261108-r1` |
 | bundle | `25f5498507f4d7c0b6ae6117f9034da32c6523d4624bdf2a5a57279b49898600` |
 | 业务归档 | `0.1.0-rc.2`，125成员，`836f658e658988a224880a249a65afdc7b5a2c32b18a578035a20d691f8368ac` |
 | 派生控制器 | `6cc7d4f37f3d0dc1c9f568196bbd42f09257bbec19c655811577e14e624be77a` |

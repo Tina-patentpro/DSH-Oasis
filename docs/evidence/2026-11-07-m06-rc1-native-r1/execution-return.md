@@ -9,7 +9,7 @@
 | 对象 | 本次准确身份 |
 |---|---|
 | 业务包 | oasis-professional-service 0.1.0-rc.1/private，123成员 |
-| 安装根 | `/Users/tinadong7036/Documents/开发项目/DSH-Oasis/.dsh-test/m06-public-installed-20261107-r1` |
+| 安装根 | `$HOME/Documents/开发项目/DSH-Oasis/.dsh-test/m06-public-installed-20261107-r1` |
 | bundle | `061d3e6eb6dafb6183f0f1b3e85255010ddc741360913db997f93b17df701c9c` |
 | 业务归档 | `a7cf9a5dd59db1da2c7fe34fb4eac413c3dbb0d2baad7ab88147c7bfaab63bc3` |
 | 固定组合 | Desktop2.0.17 / DSH0.2.0-rc.2 / Sidebar0.24.1 / Cordis4.0.4 / Node24.21.0 / pnpm11.8.0，checkpoint3 |

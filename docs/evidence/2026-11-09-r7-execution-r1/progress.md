@@ -1,4 +1,4 @@
-# R7 execution ledger — plan: /Users/tinadong7036/Documents/开发项目/DSH-Oasis/docs/plans/2026-11-08-project-summary-and-next-plan-r7.md
+# R7 execution ledger — plan: $HOME/Documents/开发项目/DSH-Oasis/docs/plans/2026-11-08-project-summary-and-next-plan-r7.md
 
 2026-11-09 Asia/Shanghai, Codex single agent. User: 同意按计划继续推进.
 

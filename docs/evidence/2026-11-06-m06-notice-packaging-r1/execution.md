@@ -1,6 +1,6 @@
 # 首发通知随件与装配复核执行记录
 
-计划：`/Users/tinadong7036/Documents/开发项目/DSH-Oasis/docs/plans/2026-11-06-project-summary-and-next-plan.md`，R1任务1／P1／RL05—07。日期2026-11-06，Asia/Shanghai；Codex单代理。用户再次要求“按计划继续推进”，此前“不真实调用或发布”及社区许可仅草案保持。
+计划：`$HOME/Documents/开发项目/DSH-Oasis/docs/plans/2026-11-06-project-summary-and-next-plan.md`，R1任务1／P1／RL05—07。日期2026-11-06，Asia/Shanghai；Codex单代理。用户再次要求“按计划继续推进”，此前“不真实调用或发布”及社区许可仅草案保持。
 
 ## 本轮有界工作
 

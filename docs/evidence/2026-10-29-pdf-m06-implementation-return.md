@@ -23,7 +23,7 @@
 
 ```zsh
 tools/bin/node --test packages/oasis-professional-service/test/m06-api-contract-adapter.test.mjs packages/oasis-professional-service/test/oasis-api-contract.test.mjs packages/oasis-professional-service/test/oasis-workspace-binding.test.mjs packages/oasis-professional-service/test/v340-preparation.test.mjs
-/Users/tinadong7036/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3.12 -B scripts/tests/test_pdf_text_worker.py
+$HOME/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3.12 -B scripts/tests/test_pdf_text_worker.py
 python3 -B scripts/tests/test_pdf_distribution.py
 ```
 

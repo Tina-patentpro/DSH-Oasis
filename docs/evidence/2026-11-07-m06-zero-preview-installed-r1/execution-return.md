@@ -14,7 +14,7 @@
 | 隔离根 | `.dsh-test/m06-p4-unknown-update-20261106-r1` | `.dsh-test/m06-zero-preview-installed-20261107-r1` |
 | 实际App/UI证据 | 原生启停已验，M06输入页失败保持 | 未启动/未验 |
 
-以上相对路径均以`/Users/tinadong7036/Documents/开发项目/DSH-Oasis`为根。新bundle：`/Users/tinadong7036/Documents/开发项目/DSH-Oasis/.local/m06-zero-preview-installed-20261107-r1/bundle`；安装根完整路径：`/Users/tinadong7036/Documents/开发项目/DSH-Oasis/.dsh-test/m06-zero-preview-installed-20261107-r1`。
+以上相对路径均以`$HOME/Documents/开发项目/DSH-Oasis`为根。新bundle：`$HOME/Documents/开发项目/DSH-Oasis/.local/m06-zero-preview-installed-20261107-r1/bundle`；安装根完整路径：`$HOME/Documents/开发项目/DSH-Oasis/.dsh-test/m06-zero-preview-installed-20261107-r1`。
 
 固定组合仍Desktop2.0.17／DSH0.2.0-rc.2／Sidebar0.24.1／Cordis4.0.4／Node24.21.0／pnpm11.8.0、checkpoint3。没有升级版本、重签App或改controller/writer。两组各自数据根，未复制旧Profile、认证、UNKNOWN、已接受稿件或未发送会话；新候选不声称继承这些记录的恢复结果。
 

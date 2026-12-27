@@ -1,6 +1,6 @@
 # 阶段5新版运行、持久化与旧记录兼容收口及审计
 
-日期：2026-10-21。根目录 `/Users/tinadong7036/Documents/开发项目/dsh-lab`，分支 `mac/continuity-v2`，HEAD保持 `84c0cc5bd103a1860e2490494f3f50a1be8404d1`。依据用户“优先新版运行、持久化及旧记录兼容，暂不启动Desktop或新增真实调用”的明确指令，按[本批执行计划](/Users/tinadong7036/Documents/开发项目/dsh-lab/docs/plans/2026-10-21-stage5-runtime-persistence.md)单代理实施、测试与复审。
+日期：2026-10-21。根目录 `$HOME/Documents/开发项目/dsh-lab`，分支 `mac/continuity-v2`，HEAD保持 `84c0cc5bd103a1860e2490494f3f50a1be8404d1`。依据用户“优先新版运行、持久化及旧记录兼容，暂不启动Desktop或新增真实调用”的明确指令，按[本批执行计划](../plans/2026-10-21-stage5-runtime-persistence.md)单代理实施、测试与复审。
 
 **裁定：阶段5新版任务的Host运行/持久化基础及旧记录读取兼容在本批范围完成。新增19项正式测试（新版18项、Host重建1项）；最终主包924/924通过、0失败、0跳过，Mac相关26/26通过。构建及117成员pack dry-run通过。开发内复审发现的边界已修复并保留红→绿证据，本批未遗留已知P1/P2。阶段5整体及真实运行验收仍未完成。**
 
@@ -8,7 +8,7 @@
 
 ### 版本化数据与旧记录兼容
 
-[运行合同](/Users/tinadong7036/Documents/开发项目/dsh-lab/packages/oasis-professional-service/src/v340-runtime-contract.js)为浏览器可用的纯数据合同；[完整性检查](/Users/tinadong7036/Documents/开发项目/dsh-lab/packages/oasis-professional-service/src/v340-runtime-integrity.js)仅在Host读取固定资源和累计文稿。新客户端包没有带入Host文件读取器。
+[运行合同](../../packages/oasis-professional-service/src/v340-runtime-contract.js)为浏览器可用的纯数据合同；[完整性检查](../../packages/oasis-professional-service/src/v340-runtime-integrity.js)仅在Host读取固定资源和累计文稿。新客户端包没有带入Host文件读取器。
 
 沿用现有 `oasis_workbench` 域、workspaces表和根schemaVersion=4；只有新建V3.4.0任务具有 `v340.schemaVersion=1`。旧任务不补这个字段，原v1→v4读取迁移保持，读取不写盘、不重算旧输入/产物hash、不把旧claims改标为新版。本批核验v1/v2/v3/v4及无关旧工作流恰有V3.4.0版本字符串的情形；后者仍按旧记录读取。
 
@@ -18,7 +18,7 @@
 
 ### 运行、输入冻结与结果持久化
 
-[生命周期服务](/Users/tinadong7036/Documents/开发项目/dsh-lab/packages/oasis-professional-service/src/v340-runtime-service.js)复用现有repository队列、revision及Workspace操作互斥。准入先保存requestKey、UUID/runId、项目/任务/节点/来源、资源指纹、实际输入及准备回执、时间和输入hash，再允许执行。请求标识与运行元数据纳入快照hash；输入正文或身份漂移会拒绝读取，不以重算hash掩盖。
+[生命周期服务](../../packages/oasis-professional-service/src/v340-runtime-service.js)复用现有repository队列、revision及Workspace操作互斥。准入先保存requestKey、UUID/runId、项目/任务/节点/来源、资源指纹、实际输入及准备回执、时间和输入hash，再允许执行。请求标识与运行元数据纳入快照hash；输入正文或身份漂移会拒绝读取，不以重算hash掩盖。
 
 唯一可注入的执行器标签为synthetic，生产Host不传执行器。即使传入native-model标签也会拒绝；所有14节点的真实local-skill/oasis-api来源继续禁用。目录能力改为runtime-persistence-only、dispatchEnabled=false，不冒充14节点已可生成。
 
@@ -93,4 +93,4 @@
 
 **仍依赖恢复件或独立运行验收：** F1/R1的2.0.17可信原件及旁置恢复、当前源码/lib与候选配对准入；R6/F3/F4实际Desktop编辑/审核/键盘/窗口；原生文件/对话草稿、正常重启、安装升级恢复及发行。本轮未启动Desktop，未新增真实模型/API、认证、上传或发送对话，未改日常/隔离Profile、应用、准入，未提交/推送/发布。阶段5整体保持未完成。
 
-原状态只前置本批摘要，旧完整字节后缀保留。全部原始证据在 `/Users/tinadong7036/Documents/开发项目/dsh-lab/.local/stage5-runtime-20261021/`，最终保全结果见preservation.json。
+原状态只前置本批摘要，旧完整字节后缀保留。全部原始证据在 `$HOME/Documents/开发项目/dsh-lab/.local/stage5-runtime-20261021/`，最终保全结果见preservation.json。

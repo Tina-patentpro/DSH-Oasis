@@ -48,7 +48,7 @@
 
 ## 保存、恢复与双来源状态
 
-- [API校准原文](/Users/tinadong7036/Documents/开发项目/DSH-Oasis/.dsh-test/m06-live-20261030-r2/workspace-a/claims_fast39_calibration_20261031143607_OIW.md)，原始正文逐字保存，SHA256 `81a7ca8eeb01c0156e66b9cc64f17bfa24c5200c5596dfd5f6959f7cae6fe06f`。同目录`.calibration.json`为失败审阅旁注，**不是**V3.4.0批准快照。
+- API校准原文（原本机文件 `$HOME/Documents/开发项目/DSH-Oasis/.dsh-test/m06-live-20261030-r2/workspace-a/claims_fast39_calibration_20261031143607_OIW.md`），原始正文逐字保存，SHA256 `81a7ca8eeb01c0156e66b9cc64f17bfa24c5200c5596dfd5f6959f7cae6fe06f`。同目录`.calibration.json`为失败审阅旁注，**不是**V3.4.0批准快照。
 - 原生文件路径栏实际打开了该Markdown；正常恢复普通候选后，原文预览仍在。没有返回远端文件，因此不存在本轮已验远端文件交付的结论。
 - [本地公开R2闭环](2026-10-31-m06-public-r2-local-loop-return.md)仍保持完成：run `v340-d4fda3b7-6cf4-4191-b727-2f36827e8276`；已审修订SHA256 `e0fb29d388c9bae19be253e7bd048c31ed8ba40987adf3cdddc8d1bd354ff815`。本次与API共享相同prepared inputHash；远端Fast工作流的业务资源身份未独立取得，不能宣称与M06 0.1.3同源。
 - 原业务Workspace记录保持revision20且完整对象未变；原failed／EXECUTION_FAILED运行保持原样，未重派。本地完整未发送草稿在校准前后按AX空白归一化完全一致，SHA256 `a9888a86b5cb3e2bc807dbf5503f1af08dad185e20dbf7c4182cce2c73ed2bc3`；未点击发送。

@@ -22,7 +22,7 @@
 | 12 | 专业生成中：同步窄页 | 上下布局，保留同步等待形式 |
 | 13 | 专业生成中：异步窄页 | 上下布局，保留任务步骤及信息 |
 
-可在[确认页](http://127.0.0.1:61810/confirmation.html)按编号放大、前后切换。冻结的实际PNG文件名、尺寸、哈希与排除项见[确认清单](/Users/tinadong7036/Documents/开发项目/dsh-lab/output/ui-concepts/stage4-20261015-ui4.3/confirmation-manifest.json)。该清单记录本次版本，后续替换图片需另行更新，不把同名页面自动视为已确认。
+可在[确认页](http://127.0.0.1:61810/confirmation.html)按编号放大、前后切换。冻结的实际PNG文件名、尺寸、哈希与排除项见[确认清单](../../output/ui-concepts/stage4-20261015-ui4.3/confirmation-manifest.json)。该清单记录本次版本，后续替换图片需另行更新，不把同名页面自动视为已确认。
 
 ## 已明确的统一设计决定
 

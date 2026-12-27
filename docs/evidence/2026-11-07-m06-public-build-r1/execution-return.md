@@ -6,7 +6,7 @@
 
 [发行说明](../../release/m06-public-0.1.0-rc.1/RELEASE.md)及[123 成员配对](../../release/m06-public-0.1.0-rc.1/release-manifest.json)对应本地归档：
 
-`/Users/tinadong7036/Documents/开发项目/DSH-Oasis/.local/m06-public-release-20261107-r1/oasis-professional-service-0.1.0-rc.1.tgz`
+`$HOME/Documents/开发项目/DSH-Oasis/.local/m06-public-release-20261107-r1/oasis-professional-service-0.1.0-rc.1.tgz`
 
 SHA256：`a7cf9a5dd59db1da2c7fe34fb4eac413c3dbb0d2baad7ab88147c7bfaab63bc3`。包版本0.1.0-rc.1，private=true，许可字段SEE LICENSE IN LICENSE，原采用全文及接续采用说明、两份MIT原文随包。未将主工作区0.0.1/private元数据改作公开状态。
 

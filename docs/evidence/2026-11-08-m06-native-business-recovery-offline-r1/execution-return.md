@@ -18,7 +18,7 @@
 | 当前/固定稿 | 新派生保存文件追加具名合成标记后matchesReviewed=false；固定资料仍绑定审核hash，不含磁盘追加标记；仅生成资料文本，未插入真实会话、未发送 |
 | 本地候选 | private的0.1.0-rc.2，125成员。源码工作包仍0.0.1，只新增受控子入口；无固定宿主/依赖/资源pin升级。候选不是已公开发行物或已安装组合 |
 
-新根：`/Users/tinadong7036/Documents/开发项目/DSH-Oasis/.dsh-test/m06-native-business-recovery-20261108-r1`。本根安装身份仍为旧061d/a7cf，内有本轮新数据；`candidate-identity.json`里的rc.2独立归档不得拿这个安装身份代签。
+新根：`$HOME/Documents/开发项目/DSH-Oasis/.dsh-test/m06-native-business-recovery-20261108-r1`。本根安装身份仍为旧061d/a7cf，内有本轮新数据；`candidate-identity.json`里的rc.2独立归档不得拿这个安装身份代签。
 
 ## 准确身份及命令
 
@@ -26,7 +26,7 @@
 - 新任务：`native-recovery-dc9cb9c8-9400-4a39-a2a5-bfad2f482566`；run：`v340-1170eecf-f429-45a1-bd15-ade8815857d0`；V1：`revision-123045ba-ecc8-4a32-8322-3c52adb596b0`；新输入SHA256 `31169e69a57ee59de796a38d8cd6226dcba31ae3efff9f3a911d58f64d7732a3`。
 - 新V1审核结果SHA256 `cbcbd3286b97e351ca44d56358c01fb3c01a9dbf02da6a3df5e584857fa2193a`；当前MD SHA256 `e2a953274804fbdd226b4052f5bb38f0ccb34aaf0343bf635710eacb71f64517`。文件名`claims_20261108124209_123045ba.md`，均在本次新根内；原a18/4d稿保持。
 - 窄选择后及独立进程冷读的业务JSON SHA256均为`560f825eab3c54449b909a3bfc57ceb2c1e8d75cf0b0d7922774f2267eada4a7`，record revision10。完整对象见[fixture准备](fixture-preparation-result.json)、[接续](native-fixture-continue-result.json)及[冷读](native-fixture-cold-result.json)。
-- rc.2归档：`/Users/tinadong7036/Documents/开发项目/DSH-Oasis/.local/m06-native-business-recovery-20261108-r1/oasis-professional-service-0.1.0-rc.2.tgz`；SHA256 `836f658e658988a224880a249a65afdc7b5a2c32b18a578035a20d691f8368ac`，125成员逐件配对见[candidate-identity](candidate-identity.json)。原a7cf归档、资源容器/manifest、许可/第三方通知保持。
+- rc.2归档：`$HOME/Documents/开发项目/DSH-Oasis/.local/m06-native-business-recovery-20261108-r1/oasis-professional-service-0.1.0-rc.2.tgz`；SHA256 `836f658e658988a224880a249a65afdc7b5a2c32b18a578035a20d691f8368ac`，125成员逐件配对见[candidate-identity](candidate-identity.json)。原a7cf归档、资源容器/manifest、许可/第三方通知保持。
 
 定向验证（zsh调用固定Node；完整argv/退出码及原输出均在本目录）：新服务端/客户端/可信安装11项先RED后GREEN；包含旧零预览、结果、原生候选、RPC/路由、store、Host模拟集成及设置的受影响源码124项、实际归档124项均exit0；安装策略/旧零模式9项exit0。未运行全仓verify或产品真实调用，按项目AGENTS第9节只验证受影响合同。
 

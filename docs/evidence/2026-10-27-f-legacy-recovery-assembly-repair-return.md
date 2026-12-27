@@ -1,6 +1,6 @@
 # F旧附件/固定装配：首轮P2修复返回（R3）
 
-2026-10-27，zsh，根目录 `/Users/tinadong7036/Documents/开发项目/DSH-Oasis`；分支/HEAD沿 `mac/continuity-v2` / `035fe82b3f97b983bb561fbefff9ae1ea9d42862`。本返回等待同一GPT6.1 Max独立复审，不预写接受。首轮返回/执行清单及[首轮审计](2026-10-27-f-legacy-recovery-assembly-independent-audit.md)保持原字节；三项新增P2、R2首次冷接续限制与原verify失败不改写。
+2026-10-27，zsh，根目录 `$HOME/Documents/开发项目/DSH-Oasis`；分支/HEAD沿 `mac/continuity-v2` / `035fe82b3f97b983bb561fbefff9ae1ea9d42862`。本返回等待同一GPT6.1 Max独立复审，不预写接受。首轮返回/执行清单及[首轮审计](2026-10-27-f-legacy-recovery-assembly-independent-audit.md)保持原字节；三项新增P2、R2首次冷接续限制与原verify失败不改写。
 
 ## 修复及反例
 

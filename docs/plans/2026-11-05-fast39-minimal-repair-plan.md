@@ -8,7 +8,7 @@
 
 **Tech Stack:** 沿现有JTTI工作流、青岛实际共享API及DSH固定候选。DSH Desktop 2.0.17、DSH 0.2.0-rc.2、Sidebar 0.24.1及已审补丁、Cordis 4.0.4、Node 24.21.0、pnpm 11.8.0；不升级依赖。Dify代码节点及线上后台准确运行版本须先绑定，不能从DSH工具版本推定。
 
-**Spec:** [具名复测报告](/Users/tinadong7036/Documents/开发项目/DSH-Oasis/docs/evidence/2026-11-05-fast39-jtti-retest-return.md)、[节点实读记录](/Users/tinadong7036/Documents/开发项目/DSH-Oasis/docs/evidence/2026-11-05-fast39-jtti-node-trace-observations.json)；本方案第3—5节为拟议合同。规划读取版本/范围及完整原始SHA256见[输入记录](/Users/tinadong7036/Documents/开发项目/DSH-Oasis/docs/evidence/2026-11-05-fast39-minimal-repair-plan-inputs.json)。新增字段、版本名和函数名均为提案，不是线上现状。
+**Spec:** [具名复测报告](../evidence/2026-11-05-fast39-jtti-retest-return.md)、[节点实读记录](../evidence/2026-11-05-fast39-jtti-node-trace-observations.json)；本方案第3—5节为拟议合同。规划读取版本/范围及完整原始SHA256见[输入记录](../evidence/2026-11-05-fast39-minimal-repair-plan-inputs.json)。新增字段、版本名和函数名均为提案，不是线上现状。
 
 ## 1. 依据、范围和方案选择
 
@@ -22,7 +22,7 @@
 
 本次由方案编写者推荐第二条，作为可审草案，不记成用户已批准实现。BM1当前为基础规划1.3.1／NS1-R1保留部分＋BM1、协同1.2.1：Skills首发优先，本方案属于后发专业能力BM-S2的有界准备，不能阻塞本地Skills首发，也不等待自制后台整体完成。
 
-本方案细化[11月5日后续计划任务3](/Users/tinadong7036/Documents/开发项目/DSH-Oasis/docs/plans/2026-11-05-project-progress-and-next-plan.md)中的缺陷修复准备，不代任务2专业/用户审阅，也不代任务3后段正式共同界面接线与G0；原“任务1最高优先”的全项目起点由BM1接续，本轮仅响应用户指定的这份方案任务。
+本方案细化[11月5日后续计划任务3](2026-11-05-project-progress-and-next-plan.md)中的缺陷修复准备，不代任务2专业/用户审阅，也不代任务3后段正式共同界面接线与G0；原“任务1最高优先”的全项目起点由BM1接续，本轮仅响应用户指定的这份方案任务。
 
 ### Global Constraints
 
@@ -43,12 +43,12 @@
 
 后台源码**参考**为只读历史快照：
 
-- `/Users/tinadong7036/Documents/开发项目/绿洲慧写-后台4.0/snapshots/2026-10-17-qingdao/extracted/shared-api-source/www/wwwroot/lzpy/app/api/v1/apiconfig.py` 的 `create_category`：当前参考代码按 `output_schema` 遍历并拼 `answer_text`。
+- `$HOME/Documents/开发项目/绿洲慧写-后台4.0/snapshots/2026-10-17-qingdao/extracted/shared-api-source/www/wwwroot/lzpy/app/api/v1/apiconfig.py` 的 `create_category`：当前参考代码按 `output_schema` 遍历并拼 `answer_text`。
 - 同根 `app/services/workflow_service.py` 的 `run_dify_workflow`：已有完整Dify `data.outputs` 返回，通常无需改材料转发或重新请求。
 
 **不修改这些快照，也不把后台4.0 candidate-r2当作当前线上源码。** 实施前由实际服务维护方绑定当前部署提交/文件hash及获准工作副本，确认上述函数是否仍对应。若不同，只调整对应投影点，不在自制后台复制一套假线上修复。
 
-DSH当前真实改点与拟新增文件如下，均在 `/Users/tinadong7036/Documents/开发项目/DSH-Oasis`：
+DSH当前真实改点与拟新增文件如下，均在 `$HOME/Documents/开发项目/DSH-Oasis`：
 
 - 修改 `packages/oasis-professional-service/src/oasis-api-contract.js`：`normalizeApiDetail`、`normalizeWorkflowCreateResult`、`createWorkflow`，保留新元数据和可选结构化结果；当前 `createWorkflow` 会再裁剪归一化结果，不能只改第一层解析。
 - 新建 `packages/oasis-professional-service/src/m06-fast39-result.js`：专用结果解析/来源核对，拟接口 `parseFast39StructuredResult({structuredResult, requestKey, prepared, binding})`；不做通用Provider。
@@ -175,7 +175,7 @@ tools/bin/node --test packages/oasis-professional-service/test/m06-fast39-result
 
 候选与旧DSL/服务合同/DSH绑定分别保存。未通过时保持新来源关闭；旧正文路径及原资金/任务事实不改。部署回退不得重放历史请求，旧安装包若不识别新结果元数据按原兼容规则明确拒绝/只读，不静默丢数据或重算hash。
 
-本轮只新增本计划、输入记录及[文档验证记录](/Users/tinadong7036/Documents/开发项目/DSH-Oasis/docs/evidence/2026-11-05-fast39-minimal-repair-plan-verification.json)；不改总计划/BM1、状态入口或任何业务资产。定稿核对33项输入身份、预存工作区文件、链接及范围声明。代码节点/后端部署身份、提供方交付和专业/用户决定仍为实施前缺件，本文不冒充已取得。
+本轮只新增本计划、输入记录及[文档验证记录](../evidence/2026-11-05-fast39-minimal-repair-plan-verification.json)；不改总计划/BM1、状态入口或任何业务资产。定稿核对33项输入身份、预存工作区文件、链接及范围声明。代码节点/后端部署身份、提供方交付和专业/用户决定仍为实施前缺件，本文不冒充已取得。
 
 ## Review Focus
 

@@ -1,4 +1,4 @@
-# Execution ledger -- plan: /Users/tinadong7036/Documents/开发项目/DSH-Oasis/docs/plans/2026-11-06-project-summary-and-next-plan.md
+# Execution ledger -- plan: $HOME/Documents/开发项目/DSH-Oasis/docs/plans/2026-11-06-project-summary-and-next-plan.md
 
 Task 1: in_progress -- local M06 content and release readiness.
 Task 2: pending -- PREP2 review, no live source operation.

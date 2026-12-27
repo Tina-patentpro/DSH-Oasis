@@ -1,4 +1,4 @@
-# SDD ledger — plan: /Users/tinadong7036/Documents/开发项目/DSH-Oasis/docs/plans/2026-11-07-project-summary-and-next-plan-r4.md
+# SDD ledger — plan: $HOME/Documents/开发项目/DSH-Oasis/docs/plans/2026-11-07-project-summary-and-next-plan-r4.md
 
 - Scope: R4-01 preparation only; R4-02 technical facts/checklist. No application or business execution.
 - Ruling: Keep existing project checkout and use this permitted evidence ledger; documentation only, no worktree, product tests or commits. User scope and project preservation rules take precedence over generic implementation scaffolding.

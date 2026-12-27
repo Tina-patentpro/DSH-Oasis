@@ -1,6 +1,6 @@
 # 阶段5五项P2修复与复审
 
-日期：2026-10-22，Asia/Shanghai。开发根目录`/Users/tinadong7036/Documents/开发项目/dsh-lab`，分支`mac/continuity-v2`，HEAD保持`84c0cc5bd103a1860e2490494f3f50a1be8404d1`。
+日期：2026-10-22，Asia/Shanghai。开发根目录`$HOME/Documents/开发项目/dsh-lab`，分支`mac/continuity-v2`，HEAD保持`84c0cc5bd103a1860e2490494f3f50a1be8404d1`。
 
 **结论：本轮审计的E/C/B/A/D五项P2已在代码、正式回归和合成组件范围修复，单代理作者复审未遗留已知P1/P2。阶段5整体仍未完成，不代替Desktop、真实来源或发行验收。** 原审计报告、失败探针与原件保持，不将作者复审称为第三方独立审计。
 

@@ -6,7 +6,7 @@
 
 最新“同意进行下一步”承接上一轮最终交接，批准[准确P4范围](../2026-11-08-m06-native-business-recovery-installed-r1/native-acceptance-scope.md)；原文件“未批准”是编写时点，原字节保持，后发批准单独见[authorization](authorization.json)。沿已批准V0.1，不设计新界面或修改候选。
 
-- 根：`/Users/tinadong7036/Documents/开发项目/DSH-Oasis/.dsh-test/m06-native-business-recovery-20261108-r1`。
+- 根：`$HOME/Documents/开发项目/DSH-Oasis/.dsh-test/m06-native-business-recovery-20261108-r1`。
 - bundle：`25f5498507f4d7c0b6ae6117f9034da32c6523d4624bdf2a5a57279b49898600`；125成员业务归档：`0.1.0-rc.2`，`836f658e658988a224880a249a65afdc7b5a2c32b18a578035a20d691f8368ac`。
 - 控制器：`6cc7d4f37f3d0dc1c9f568196bbd42f09257bbec19c655811577e14e624be77a`。固定Desktop 2.0.17／DSH 0.2.0-rc.2／Sidebar 0.24.1／Cordis 4.0.4／Node 24.21.0／pnpm 11.8.0及checkpoint 3保持。
 - Workspace：`e74001f3-dfd7-42e6-a5d3-6c05a4d527a6`，任务`native-recovery-dc9cb9c8-9400-4a39-a2a5-bfad2f482566`，run `v340-1170eecf-f429-45a1-bd15-ade8815857d0`。同一旧completed synthetic run接续，没有重跑或创建新业务run。

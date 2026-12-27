@@ -8,7 +8,7 @@
 
 ## 1. 冻结身份与复审范围
 
-根目录 `/Users/tinadong7036/Documents/开发项目/DSH-Oasis`，zsh，`mac/continuity-v2`；BASE=HEAD=`035fe82b3f97b983bb561fbefff9ae1ea9d42862`。仍审具名未提交增量，不归并整个既有脏树。
+根目录 `$HOME/Documents/开发项目/DSH-Oasis`，zsh，`mac/continuity-v2`；BASE=HEAD=`035fe82b3f97b983bb561fbefff9ae1ea9d42862`。仍审具名未提交增量，不归并整个既有脏树。
 
 | 对象 | 本轮独立SHA256 |
 |---|---|
@@ -27,7 +27,7 @@
 
 ## 2. A01关闭：实际执行来源重新绑定
 
-[f-development-assembly.mjs:103](/Users/tinadong7036/Documents/开发项目/DSH-Oasis/scripts/f-development-assembly.mjs:103)现明确要求App、Node、base准入SHA、基础版本与conversation版本对应固定来源；composition又要求精确v3产物，缺件不能降级v2。之后才检查pin并生成启动规格。
+[f-development-assembly.mjs:103](../../scripts/f-development-assembly.mjs#L103)现明确要求App、Node、base准入SHA、基础版本与conversation版本对应固定来源；composition又要求精确v3产物，缺件不能降级v2。之后才检查pin并生成启动规格。
 
 本次新鲜装配16项包含App/Node变造拒绝、缺v3拒绝、完整v3选择及首轮guard/stock重签反例；两解释器全部通过。该修复针对实际选用路径，已消除首轮“验证原App却启动另一个App”的具名问题。CLI仍要求当前解释器等于固定Node；源码/签名被任意替换的通用防篡改承诺不在此裁定内。
 
@@ -35,7 +35,7 @@
 
 ## 3. A02仍开放：实际workspace与布局字段可自重签绕过
 
-已修部分可核：[f-development-assembly.mjs:60](/Users/tinadong7036/Documents/开发项目/DSH-Oasis/scripts/f-development-assembly.mjs:60)校单importer lock、直接依赖specifier与目标、pnpm11.8.0/hoisted元数据、workspace-state及package-map直接映射；99–121行强制完整pin集合并每次重核实际link。伪materialized、四份`{}`、seal后替换guard link、删除物化pin、重签直接package-map转向等首轮反例被拒绝。
+已修部分可核：[f-development-assembly.mjs:60](../../scripts/f-development-assembly.mjs#L60)校单importer lock、直接依赖specifier与目标、pnpm11.8.0/hoisted元数据、workspace-state及package-map直接映射；99–121行强制完整pin集合并每次重核实际link。伪materialized、四份`{}`、seal后替换guard link、删除物化pin、重签直接package-map转向等首轮反例被拒绝。
 
 但109–112行对Profile的`cordis.yml`和`pnpm-workspace.yaml`仍以**当前磁盘hash**生成expectedPins；这只能检查清单和当前文件相等，不能证明实际配置仍是受控原件。`checkMaterialization()`也未核实际workspace YAML和部分固定Desktop会消费的布局字段。
 
@@ -62,7 +62,7 @@
 
 ## 4. A03关闭：异步校验之后检查，事务拒绝覆盖
 
-[legacy-draft-seed.mjs:14](/Users/tinadong7036/Documents/开发项目/DSH-Oasis/patches/f-host-assembly/legacy-draft-seed.mjs:14)在全部digest完成后重核live、最新归属和目标未活跃；存在checkpoint/fence即拒绝，await get之后再次检查。插入使用独立store的`readwrite`事务及objectStore`.add(record,key)`，失败只撤回本次仍拥有的generation fence，不删除新写入者fence。
+[legacy-draft-seed.mjs:14](../../patches/f-host-assembly/legacy-draft-seed.mjs#L14)在全部digest完成后重核live、最新归属和目标未活跃；存在checkpoint/fence即拒绝，await get之后再次检查。插入使用独立store的`readwrite`事务及objectStore`.add(record,key)`，失败只撤回本次仍拥有的generation fence，不删除新写入者fence。
 
 独立重放首轮受控digest窗口：digest等待时写入合法`USER_EDIT/USER-GENERATION`，再释放digest。新helper返回`present`，原稿和fence保持、add调用数0；旧模板的同类序列曾覆盖为OLD_UNSENT。63项回归另覆盖absence后竞争、活跃/销毁/归属变化、仅fence存在与失败兜底。
 

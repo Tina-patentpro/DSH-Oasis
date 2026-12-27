@@ -8,7 +8,7 @@
 
 R31独立审计由用户指定gpt-6.1-sol/max子代理执行，852静态核验通过。R29-F01在新R31对象闭合，原R29 OPEN、历史FAIL及旧版本不修改。仅接受本次源码承接；完整同步/结构删除仍为后续范围。原16上下文中3为本次明确差异，其余13保持，不能称16全相等。
 
-精确证据位于 /Users/tinadong7036/Documents/开发项目/专利知识库/patent-distillery/docs/delivery/project-completion-execution-20261026/ ：
+精确证据位于 $HOME/Documents/开发项目/专利知识库/patent-distillery/docs/delivery/project-completion-execution-20261026/ ：
 
 - m06-portable-consumer-intake-subject-R31.json：22212B，SHA256 4d282f925ab8decef0d4f186a1b890f456ef744bec5a69d5a3fb63a47f90465d。
 - m06-portable-consumer-intake-audit-R31.md：4362B，SHA256 9eae1bcb2129eb26e9264d36107e55d263ef9d33970aa1757cd487dabb913f8d。

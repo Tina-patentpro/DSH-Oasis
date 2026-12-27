@@ -4,7 +4,7 @@
 
 ## 授权、起点和范围
 
-- 仓库：`/Users/tinadong7036/Documents/开发项目/dsh-lab`；分支`mac/continuity-v2`；HEAD `84c0cc5bd103a1860e2490494f3f50a1be8404d1`。
+- 仓库：`$HOME/Documents/开发项目/dsh-lab`；分支`mac/continuity-v2`；HEAD `84c0cc5bd103a1860e2490494f3f50a1be8404d1`。
 - 执行前冻结3318个已有非忽略文件的SHA256及Git状态，见`.local/stage5-b-source-mapping-20261023/baseline.json`与`status-before.txt`。已有大量阶段5未提交改动均为起点，不归为本批新增实现。
 - 用户本次重新提供的AGENTS规则生效，覆盖旧计划“AGENTS已撤销”的历史描述；采用单代理。计划原文保持，下方状态文件以新前缀说明执行结果，不改写旧结论。
 - 按最新单代理规则，本批执行作者只读复审；**没有独立代理或独立新上下文复审**。本报告的“复审”仅指本批作者检查，不复用先前独立审查者背书。

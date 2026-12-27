@@ -8,7 +8,7 @@
 
 ## 1. 冻结身份与复审方式
 
-根目录：`/Users/tinadong7036/Documents/开发项目/DSH-Oasis`，zsh；HEAD `035fe82b3f97b983bb561fbefff9ae1ea9d42862`，分支沿用 `mac/continuity-v2`。独立复核实际 HEAD、根/本项目 AGENTS全文及规划必读R1；本次不制定或修订计划。
+根目录：`$HOME/Documents/开发项目/DSH-Oasis`，zsh；HEAD `035fe82b3f97b983bb561fbefff9ae1ea9d42862`，分支沿用 `mac/continuity-v2`。独立复核实际 HEAD、根/本项目 AGENTS全文及规划必读R1；本次不制定或修订计划。
 
 | 对象 | SHA256 |
 |---|---|

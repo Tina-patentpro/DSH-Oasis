@@ -8,7 +8,7 @@
 
 Codex工具返回的附带依赖bundle版本为26.1020.11348，其Python3.12.14及site-packages位于：
 
-`/Users/tinadong7036/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/`
+`$HOME/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/`
 
 该目录不是DSH或插件依赖，不可将绝对缓存路径放进产品。仅借其已存在的库做公开合成夹具功能核对，未安装、联网或更改sys.path持久配置。临时进程只读插入明确库路径的对照也不构成部署。
 

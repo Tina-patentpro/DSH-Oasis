@@ -12,7 +12,7 @@
 
 真实用户16:04指派凭据、三职责assignment、准确请求及全部读取hash见 [EXEC-R2记录](execution-preflight.json)；逐格原输入/独立判定/失败判据/证据见 [结构化返回](review-return.json)。
 
-实际Git根 `/Users/tinadong7036/Documents/开发项目/DSH-Oasis`；分支 `codex/pdf-m06-minimal-20261029`；HEAD `7972fea810436c0a62e2a5192d60808d1292eb5a`。入场已有82项未提交/未跟踪文件，逐文件原字节hash记录于preflight，不将HEAD冒充工作区版本。未采用或提交这些开发内容。
+实际Git根 `$HOME/Documents/开发项目/DSH-Oasis`；分支 `codex/pdf-m06-minimal-20261029`；HEAD `7972fea810436c0a62e2a5192d60808d1292eb5a`。入场已有82项未提交/未跟踪文件，逐文件原字节hash记录于preflight，不将HEAD冒充工作区版本。未采用或提交这些开发内容。
 
 整体入口由登记表解析：规划1.3.1／NS1-R1，current_followup在同对象followups精确解析到P30；本项目path/anchor同样P30，10月30日后续计划仅作当前接续。P30取代过时起点，原合同/权限/资金/阶段门及已接受F子集保留。28份输入的完整原始hash及实际阅读范围已列明；大状态文件只读当前前缀，大矩阵/索引仅读适用对象，未声称全量重审。
 

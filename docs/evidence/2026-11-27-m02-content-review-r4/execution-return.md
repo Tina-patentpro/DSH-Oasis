@@ -34,6 +34,6 @@
 
 [草稿](draft-return.json) · [审核保存](edit-save-return.json) · [冷读](recover-return.json) · [Host 出站](egress-audit.jsonl)
 
-实际保存路径：`/Users/tinadong7036/Documents/开发项目/DSH-Oasis/.local/dsh-m02-pair-r2-20261127/live/workspaces/M02/triz_analysis_report_20261127130820_3e7693ba.md`。 [本版完整审核稿](M02内容审核修订稿.md) · [本版分析正文](M02内容审核正文.md)。累计追溯区保留旧正文和旧行中的历史判断；当前使用本修订的核心正文及表快照。恢复使用 `/Users/tinadong7036/Documents/开发项目/DSH-Oasis/.local/dsh-m02-content-review-r4-20261127/recovery/dsh-home` 的旁置业务存储，不改写原 R3 存储或日常 Profile。
+实际保存路径：`$HOME/Documents/开发项目/DSH-Oasis/.local/dsh-m02-pair-r2-20261127/live/workspaces/M02/triz_analysis_report_20261127130820_3e7693ba.md`。 [本版完整审核稿](M02内容审核修订稿.md) · [本版分析正文](M02内容审核正文.md)。累计追溯区保留旧正文和旧行中的历史判断；当前使用本修订的核心正文及表快照。恢复使用 `$HOME/Documents/开发项目/DSH-Oasis/.local/dsh-m02-content-review-r4-20261127/recovery/dsh-home` 的旁置业务存储，不改写原 R3 存储或日常 Profile。
 
 本轮未升级固定依赖、改签名应用、提交、推送或发布。后续真实工程适用性仍按稿中条件核定，不追加真实生成。

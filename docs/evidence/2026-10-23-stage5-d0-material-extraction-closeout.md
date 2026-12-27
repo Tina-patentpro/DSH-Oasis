@@ -1,6 +1,6 @@
 # 阶段5 D0离线材料解析可行性、合同冻结与复审收口
 
-执行2026-10-23—24；文件名沿批准D0计划的2026-10-23命名保持。项目`/Users/tinadong7036/Documents/开发项目/dsh-lab`，分支`mac/continuity-v2`，HEAD仍`68a3264ff917afd1194259e96aa02699329b6d00`。
+执行2026-10-23—24；文件名沿批准D0计划的2026-10-23命名保持。项目`$HOME/Documents/开发项目/dsh-lab`，分支`mac/continuity-v2`，HEAD仍`68a3264ff917afd1194259e96aa02699329b6d00`。
 
 ## 结论
 

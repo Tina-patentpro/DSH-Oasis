@@ -1,6 +1,6 @@
 # 阶段5 D0样式类型缺省P2修复及作者复审
 
-2026-10-24，Asia/Shanghai。仓库`/Users/tinadong7036/Documents/开发项目/dsh-lab`，`mac/continuity-v2`，HEAD保持`035fe82b3f97b983bb561fbefff9ae1ea9d42862`。用户明确要求修复D0-BOOL-R1：默认选择和继承校验没有将w:type合法缺省视为paragraph。本轮保留[原全面复审及FAIL结论](2026-10-24-stage5-d0-default-boolean-reaudit.md)原字节，不改写历史。
+2026-10-24，Asia/Shanghai。仓库`$HOME/Documents/开发项目/dsh-lab`，`mac/continuity-v2`，HEAD保持`035fe82b3f97b983bb561fbefff9ae1ea9d42862`。用户明确要求修复D0-BOOL-R1：默认选择和继承校验没有将w:type合法缺省视为paragraph。本轮保留[原全面复审及FAIL结论](2026-10-24-stage5-d0-default-boolean-reaudit.md)原字节，不改写历史。
 
 ## 修复和能力边界
 

@@ -80,36 +80,36 @@ Skills 优先。收费专业能力与自制后台替换继续沿 BM1 的约 1–
 - **起点差异。** P1108／R7 的未取得有效正文由 11 月 10 日回执接续。P1110 的历史 bundle `a25f1a19…`、结束 revision 86 与 11 月 11 日观察到的活动 bundle `2339cca5…`、revision 90 各自留证。原 R7-05 的旧专利蒸馏路径缺件由平级 `patent-distillery` 登记及 M05 具名事实接续；实际 Host 采用继续待核。公开源码预览回执接续早期 RL 的未公开时点。
 - **缺件及影响。** AR7 尚缺实际选中、目标权限和确认，只限制对应采用及写回。专业/用户接受和拟分发组合的兼容、回退、权利及发行决定只限制相应承诺和发布。Fast39 的实际接口和源事务身份、逐格式准入、WorkBuddy 实际导入以及 M05 同版消费由各工作包单独取得。依据为本地登记、资料与具名回执，未实时核生产服务、GitHub、装机或后发运行。
 
-规划读取于 2026-11-11，Asia/Shanghai，Codex。项目 Git 根为 `/Users/tinadong7036/Documents/开发项目/DSH-Oasis`，分支 `codex/pdf-m06-minimal-20261029`，HEAD `30031b589d4ff7108ed5df16b698351ad4a45f37`，另有同期未提交源码与证据。以下对实际采用的文件或相关章节记录完整原始字节 SHA256，文件内锚点沿父文件身份。
+规划读取于 2026-11-11，Asia/Shanghai，Codex。项目 Git 根为 `$HOME/Documents/开发项目/DSH-Oasis`，分支 `codex/pdf-m06-minimal-20261029`，HEAD `30031b589d4ff7108ed5df16b698351ad4a45f37`，另有同期未提交源码与证据。以下对实际采用的文件或相关章节记录完整原始字节 SHA256，文件内锚点沿父文件身份。
 
 | 绝对路径 | 版本或读取范围 | SHA256 |
 |---|---|---|
-| `/Users/tinadong7036/Documents/开发项目/AGENTS.md` | 根 R1／EXEC-R2／接口纳管 | `5da00f111b7d1632ea0f7d59c4d45790743988c1a8ba5f84ac895258b3ca7559` |
-| `/Users/tinadong7036/Documents/开发项目/DSH-Oasis/AGENTS.md` | 项目规则 | `0d77317680cb86a8465aed464ca2c33db7b58e52c645e9d86a66effafdc03159` |
-| `/Users/tinadong7036/Documents/开发项目/docs/coordination/README.md` | 协同 1.2.2 | `f2e51a7dcdc2f894f5ae748400356119759febb2ddee5dda21e5320f24ed79fd` |
-| `/Users/tinadong7036/Documents/开发项目/docs/coordination/projects.json` | 协同 1.2.2，整体 P1110、接口 R2 | `58e5c4fe993b78db3e9785e4d3089385ba0d15b144cb23fd96f003bc99e596cf` |
-| `/Users/tinadong7036/Documents/开发项目/docs/coordination/independent-plans.json` | 1.3.1，整体 P1110、项目 P1108、接口 R2 | `7129f27102a7a9b644e03dd08d32b9325cc963b25cd71c2f22b43e9155eab8f5` |
-| `/Users/tinadong7036/Documents/开发项目/docs/superpowers/plans/2026-10-25-independent-projects-and-compatibility.md` | 1.3.1／NS1-R1，BM1-R1、P1110、OSS1、PG1-R1、接口纳管 | `80975717d3e73a966833a37abef3a8ac0fba3b3dabdc252937d94816829368fb` |
-| `/Users/tinadong7036/Documents/开发项目/docs/coordination/plans/2026-11-05-open-source-business-mode-bm1.md` | BM1-R1／S1／S2-R1／GH1，局部 P1108 | `20661be6bfb34dbb73b6250786bb1c57b09ae83158ad1b2a56e883974e612409` |
-| `/Users/tinadong7036/Documents/开发项目/docs/coordination/compatibility/2026-10-25-project-compatibility.md` | 1.3.1 及适用补充 | `a136e61999cdd6f0b196e07ca95cbdf7e591204562c32fc588816d50cf13751c` |
-| `/Users/tinadong7036/Documents/开发项目/docs/coordination/CONTRACTS.md` | 协同 1.2.2，§1–4 及 BM1-R1／S1 | `12193ba8eb42f54c1f6146c82ed7c500aa87ce046e81e815650712725666c6f3` |
-| `/Users/tinadong7036/Documents/开发项目/docs/coordination/plans/2026-11-07-github-operations-workstream-plan.md` | GH1／OSS1，发布边界 | `74f121a323b8bdba8d80d59cc05a189bb5086d125fe3b8f96595a92cef696f3b` |
-| `/Users/tinadong7036/Documents/开发项目/docs/coordination/plans/2026-11-10-website-github-promotion-plan.md` | PG1-R1，M05 技术事实与传播 | `783bb1a22e924b70a74bc3d48b76dbf95b1646a97a61cc6985121f82af7164c4` |
-| `/Users/tinadong7036/Documents/开发项目/DSH-Oasis/docs/plans/2026-10-25-dsh-oasis-master-plan.md` | 1.3.1／NS1-R1／项目 P1108 | `566f665829e04c675c7bb4334d0ea0e1b52f92231009de88b51631e8fb5a560d` |
-| `/Users/tinadong7036/Documents/开发项目/docs/superpowers/plans/2026-10-25-cross-project-interface-standards-plan.md` | IS-00—IS-06，相关接口 | `2aaf7c6194acb9bd20d78a518c92c7b15e4c8a237b9fcfc2d01afa927d88edac` |
-| `/Users/tinadong7036/Documents/开发项目/docs/superpowers/plans/2026-10-28-interface-standards-progress-retrospective-and-next-plan.md` | R01—R06，采用及运行 | `a72feffee8f239032df4f1114c29fffccb6e6a5944e32ecf4897c02c7af1f5ed` |
-| `/Users/tinadong7036/Documents/开发项目/docs/superpowers/plans/2026-11-11-interface-standards-post-r03-plan.md` | 接口 R2，AR7、AR3、M05 | `8c64d3ee0bae1d2971c3ec52ce1d6859ab7498092861c8070e54b9e772e6977f` |
-| `/Users/tinadong7036/Documents/开发项目/docs/coordination/interfaces/IC-ARTIFACT-v0.3.md` | V0.3-draft，AR7 限定采用 | `35382445972163d35541920dbce6df6037a3948b22516a7c783da2d2e23a8b29` |
-| `/Users/tinadong7036/Documents/开发项目/docs/coordination/interfaces/examples/IC-ARTIFACT/repair-trials-v0.3.md` | V0.3 AR-T01—10 | `720b56b8068c7557215748982582cb985767616150f4794c8cdeebcd3f36f0a5` |
-| `/Users/tinadong7036/Documents/开发项目/docs/coordination/interfaces/review-preparation/2026-10-28-stage1-r1/ARTIFACT-7.md` | AR7 逐边核对 | `c73b776cc5a475d39cfb6075fc85de174362039ed240663901ec185b957c4b33` |
-| `/Users/tinadong7036/Documents/开发项目/专利业务Skills清单.md` | G1 登记，原文件未声明版本 | `1bdc284f4b60890965c2fc06e9afda99d0a54448230c569fbf0ccc57000ae941` |
-| `/Users/tinadong7036/Documents/开发项目/DSH-Oasis/docs/plans/2026-11-08-project-summary-and-next-plan-r7.md` | R7，原任务和验收 | `107a0ab769751fce16c0d5412fd0c9740190ff78f1b477e6b13e8ee7721db368` |
-| `/Users/tinadong7036/Documents/开发项目/DSH-Oasis/docs/project-current-state.md` | current_entry，相关段落 | `6bf99848509ed6f4fa06e4d74cec0a167562484399b4c563e5b5a1f2b85ca478` |
-| `/Users/tinadong7036/Documents/开发项目/DSH-Oasis/docs/evidence/2026-10-23-stage5-progress-and-remaining.md` | current_entry，阶段 5 相关段落 | `ebdcef28e95fa0de355e49055a54235ca4f5ce0e6d47f3c35892934172a48307` |
-| `/Users/tinadong7036/Documents/开发项目/DSH-Oasis/docs/evidence/2026-11-10-r7-02-live-16384-r1/execution-return.md` | R7-02 单次生成 | `b5be916fe629f66622f8e5aa8512a7a267c7c95bf74ee1f98e749057b68814d0` |
-| `/Users/tinadong7036/Documents/开发项目/DSH-Oasis/docs/evidence/2026-11-10-r7-04-github-source-preview-r1/execution-return.md` | R7-04 限定源码预览 | `a71349001932ba5f91fedfca4c24e318a986013aa42d30b81334a9c5bbcc79bc` |
-| `/Users/tinadong7036/Documents/开发项目/docs/coordination/execution/2026-11-11-interface-r03-ar7-review/closeout.md` | R03 限定文档核收 | `ea3d94d8b205a9c884edf7dc26264c9b1b04a0069a2854882123177c8299d2b6` |
-| `/Users/tinadong7036/Documents/开发项目/DSH-Oasis/docs/evidence/2026-11-11-interface-r2-ar7-host-receipt/host-return.md` | G02／G03 项目只读回执 | `fa1e11f812e06789a5c7f1485085b13257c35c4f922a864a097df5d7c6823a9a` |
-| `/Users/tinadong7036/Documents/开发项目/docs/coordination/execution/2026-11-11-interface-r2-ar7-host-followup/closeout.md` | G02／G03 专项核收 | `12936fa3e2fec7999c20dad8e40837df900ba8fcd8c42a2d003bd338a3989646` |
-| `/Users/tinadong7036/Documents/开发项目/patent-distillery/docs/delivery/2026-11-11-interface-r02-m05/technical-facts.md` | M05 具名交接，实际 Host UNBOUND | `92983839681a0d50a87a2a5e7c2f773c2fb693d66a490e4b694b3f7b21e0433c` |
-| `/Users/tinadong7036/Documents/开发项目/DSH-Oasis/packages/oasis-workbuddy-user-entry/ADOPTION.md` | R3-07 技术准备 | `5178d376ffcf19e7b2d29db936df86c146e017802f47409c165b80afeade033a` |
+| `$HOME/Documents/开发项目/AGENTS.md` | 根 R1／EXEC-R2／接口纳管 | `5da00f111b7d1632ea0f7d59c4d45790743988c1a8ba5f84ac895258b3ca7559` |
+| `$HOME/Documents/开发项目/DSH-Oasis/AGENTS.md` | 项目规则 | `0d77317680cb86a8465aed464ca2c33db7b58e52c645e9d86a66effafdc03159` |
+| `$HOME/Documents/开发项目/docs/coordination/README.md` | 协同 1.2.2 | `f2e51a7dcdc2f894f5ae748400356119759febb2ddee5dda21e5320f24ed79fd` |
+| `$HOME/Documents/开发项目/docs/coordination/projects.json` | 协同 1.2.2，整体 P1110、接口 R2 | `58e5c4fe993b78db3e9785e4d3089385ba0d15b144cb23fd96f003bc99e596cf` |
+| `$HOME/Documents/开发项目/docs/coordination/independent-plans.json` | 1.3.1，整体 P1110、项目 P1108、接口 R2 | `7129f27102a7a9b644e03dd08d32b9325cc963b25cd71c2f22b43e9155eab8f5` |
+| `$HOME/Documents/开发项目/docs/superpowers/plans/2026-10-25-independent-projects-and-compatibility.md` | 1.3.1／NS1-R1，BM1-R1、P1110、OSS1、PG1-R1、接口纳管 | `80975717d3e73a966833a37abef3a8ac0fba3b3dabdc252937d94816829368fb` |
+| `$HOME/Documents/开发项目/docs/coordination/plans/2026-11-05-open-source-business-mode-bm1.md` | BM1-R1／S1／S2-R1／GH1，局部 P1108 | `20661be6bfb34dbb73b6250786bb1c57b09ae83158ad1b2a56e883974e612409` |
+| `$HOME/Documents/开发项目/docs/coordination/compatibility/2026-10-25-project-compatibility.md` | 1.3.1 及适用补充 | `a136e61999cdd6f0b196e07ca95cbdf7e591204562c32fc588816d50cf13751c` |
+| `$HOME/Documents/开发项目/docs/coordination/CONTRACTS.md` | 协同 1.2.2，§1–4 及 BM1-R1／S1 | `12193ba8eb42f54c1f6146c82ed7c500aa87ce046e81e815650712725666c6f3` |
+| `$HOME/Documents/开发项目/docs/coordination/plans/2026-11-07-github-operations-workstream-plan.md` | GH1／OSS1，发布边界 | `74f121a323b8bdba8d80d59cc05a189bb5086d125fe3b8f96595a92cef696f3b` |
+| `$HOME/Documents/开发项目/docs/coordination/plans/2026-11-10-website-github-promotion-plan.md` | PG1-R1，M05 技术事实与传播 | `783bb1a22e924b70a74bc3d48b76dbf95b1646a97a61cc6985121f82af7164c4` |
+| `$HOME/Documents/开发项目/DSH-Oasis/docs/plans/2026-10-25-dsh-oasis-master-plan.md` | 1.3.1／NS1-R1／项目 P1108 | `566f665829e04c675c7bb4334d0ea0e1b52f92231009de88b51631e8fb5a560d` |
+| `$HOME/Documents/开发项目/docs/superpowers/plans/2026-10-25-cross-project-interface-standards-plan.md` | IS-00—IS-06，相关接口 | `2aaf7c6194acb9bd20d78a518c92c7b15e4c8a237b9fcfc2d01afa927d88edac` |
+| `$HOME/Documents/开发项目/docs/superpowers/plans/2026-10-28-interface-standards-progress-retrospective-and-next-plan.md` | R01—R06，采用及运行 | `a72feffee8f239032df4f1114c29fffccb6e6a5944e32ecf4897c02c7af1f5ed` |
+| `$HOME/Documents/开发项目/docs/superpowers/plans/2026-11-11-interface-standards-post-r03-plan.md` | 接口 R2，AR7、AR3、M05 | `8c64d3ee0bae1d2971c3ec52ce1d6859ab7498092861c8070e54b9e772e6977f` |
+| `$HOME/Documents/开发项目/docs/coordination/interfaces/IC-ARTIFACT-v0.3.md` | V0.3-draft，AR7 限定采用 | `35382445972163d35541920dbce6df6037a3948b22516a7c783da2d2e23a8b29` |
+| `$HOME/Documents/开发项目/docs/coordination/interfaces/examples/IC-ARTIFACT/repair-trials-v0.3.md` | V0.3 AR-T01—10 | `720b56b8068c7557215748982582cb985767616150f4794c8cdeebcd3f36f0a5` |
+| `$HOME/Documents/开发项目/docs/coordination/interfaces/review-preparation/2026-10-28-stage1-r1/ARTIFACT-7.md` | AR7 逐边核对 | `c73b776cc5a475d39cfb6075fc85de174362039ed240663901ec185b957c4b33` |
+| `$HOME/Documents/开发项目/专利业务Skills清单.md` | G1 登记，原文件未声明版本 | `1bdc284f4b60890965c2fc06e9afda99d0a54448230c569fbf0ccc57000ae941` |
+| `$HOME/Documents/开发项目/DSH-Oasis/docs/plans/2026-11-08-project-summary-and-next-plan-r7.md` | R7，原任务和验收 | `107a0ab769751fce16c0d5412fd0c9740190ff78f1b477e6b13e8ee7721db368` |
+| `$HOME/Documents/开发项目/DSH-Oasis/docs/project-current-state.md` | current_entry，相关段落 | `6bf99848509ed6f4fa06e4d74cec0a167562484399b4c563e5b5a1f2b85ca478` |
+| `$HOME/Documents/开发项目/DSH-Oasis/docs/evidence/2026-10-23-stage5-progress-and-remaining.md` | current_entry，阶段 5 相关段落 | `ebdcef28e95fa0de355e49055a54235ca4f5ce0e6d47f3c35892934172a48307` |
+| `$HOME/Documents/开发项目/DSH-Oasis/docs/evidence/2026-11-10-r7-02-live-16384-r1/execution-return.md` | R7-02 单次生成 | `b5be916fe629f66622f8e5aa8512a7a267c7c95bf74ee1f98e749057b68814d0` |
+| `$HOME/Documents/开发项目/DSH-Oasis/docs/evidence/2026-11-10-r7-04-github-source-preview-r1/execution-return.md` | R7-04 限定源码预览 | `a71349001932ba5f91fedfca4c24e318a986013aa42d30b81334a9c5bbcc79bc` |
+| `$HOME/Documents/开发项目/docs/coordination/execution/2026-11-11-interface-r03-ar7-review/closeout.md` | R03 限定文档核收 | `ea3d94d8b205a9c884edf7dc26264c9b1b04a0069a2854882123177c8299d2b6` |
+| `$HOME/Documents/开发项目/DSH-Oasis/docs/evidence/2026-11-11-interface-r2-ar7-host-receipt/host-return.md` | G02／G03 项目只读回执 | `fa1e11f812e06789a5c7f1485085b13257c35c4f922a864a097df5d7c6823a9a` |
+| `$HOME/Documents/开发项目/docs/coordination/execution/2026-11-11-interface-r2-ar7-host-followup/closeout.md` | G02／G03 专项核收 | `12936fa3e2fec7999c20dad8e40837df900ba8fcd8c42a2d003bd338a3989646` |
+| `$HOME/Documents/开发项目/patent-distillery/docs/delivery/2026-11-11-interface-r02-m05/technical-facts.md` | M05 具名交接，实际 Host UNBOUND | `92983839681a0d50a87a2a5e7c2f773c2fb693d66a490e4b694b3f7b21e0433c` |
+| `$HOME/Documents/开发项目/DSH-Oasis/packages/oasis-workbuddy-user-entry/ADOPTION.md` | R3-07 技术准备 | `5178d376ffcf19e7b2d29db936df86c146e017802f47409c165b80afeade033a` |

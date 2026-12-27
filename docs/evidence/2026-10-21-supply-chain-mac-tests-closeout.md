@@ -1,6 +1,6 @@
 # 供应链干净恢复与旧Windows测试Mac适配收口
 
-日期：2026-10-21。依据[执行清单](../plans/2026-10-21-supply-chain-mac-tests.md)，完成不依赖Desktop2.0.17恢复件的F5与3份旧测试适配。单代理执行/复审，根目录 `/Users/tinadong7036/Documents/开发项目/dsh-lab`，分支 `mac/continuity-v2`，HEAD保持 `84c0cc5bd103a1860e2490494f3f50a1be8404d1`。
+日期：2026-10-21。依据[执行清单](../plans/2026-10-21-supply-chain-mac-tests.md)，完成不依赖Desktop2.0.17恢复件的F5与3份旧测试适配。单代理执行/复审，根目录 `$HOME/Documents/开发项目/dsh-lab`，分支 `mac/continuity-v2`，HEAD保持 `84c0cc5bd103a1860e2490494f3f50a1be8404d1`。
 
 **裁定：F5主包供应链校验及旁置干净恢复在本轮关闭；3份旧Windows安全测试已绑定固定Mac输入并全部执行通过。主包活跃树与干净树均903通过/2历史跳过，Mac安全与启动26/26通过、0跳过。本轮复审未发现新增P1/P2。Desktop准入仍拒绝漂移，F1/R6/实际安装包及发行验收继续未完成。**
 
@@ -50,7 +50,7 @@ pnpm install --offline --frozen-lockfile --ignore-scripts
 
 ### 输入绑定与依赖漂移隔离
 
-新增[Mac输入助手](/Users/tinadong7036/Documents/开发项目/dsh-lab/tests/helpers/mac-component-inputs.mjs)，路径由import.meta.url定位，不依赖cwd或扫描最高版本；先核对当前批准Mac组件的package.json、固定版本及入口文件SHA256，再读取实际代码。只检查本测试组件子集，不绕过或重写整套Desktop准入。
+新增[Mac输入助手](../../tests/helpers/mac-component-inputs.mjs)，路径由import.meta.url定位，不依赖cwd或扫描最高版本；先核对当前批准Mac组件的package.json、固定版本及入口文件SHA256，再读取实际代码。只检查本测试组件子集，不绕过或重写整套Desktop准入。
 
 固定组件仍是原批准的UI/Web `0.2.0-rc.2.oasis-mac.1` 和Sidebar `0.24.1`。核验的12项组件/补丁pin均未改变。未知组件、字节漂移、缺件及支持模块漂移的4个负向检查均明确拒绝，只修改临时复制件，没有让测试跳过。
 
@@ -69,10 +69,10 @@ pnpm install --offline --frozen-lockfile --ignore-scripts
 
 | 文件 | 本轮适配与实际验证 |
 | --- | --- |
-| [native-markdown-policy](/Users/tinadong7036/Documents/开发项目/dsh-lab/tests/native-markdown-policy.test.mjs) | 加载真实固定补丁MarkdownText与真实React SSR；保留inline/reference图片抑制、streaming、标题/粗体/GFM表格、HTML惰性、默认图片支持和resourcePolicyVersion断言；3/3 |
-| [sidebar-safe-file](/Users/tinadong7036/Documents/开发项目/dsh-lab/tests/sidebar-safe-file.test.mjs) | 读取固定0.24.1 bundle；测试VM继续只暴露内部函数，不改产品。按该版实际bottomSplits替换旧splits字段，使用POSIX样例路径；保留安全/普通预览不混用、重复打开去重、序列化meta及跨session拒绝；1/1 |
-| [web-markdown-policy](/Users/tinadong7036/Documents/开发项目/dsh-lab/tests/web-markdown-policy.test.mjs) | 固定rc.2补丁/bundle；实际inline/reference函数都传递安全context；安全streaming清缓存并转settled、block/footnote共同策略、能力标记及拒绝未知/重复补丁；3/3 |
-| [macos-safe-preview](/Users/tinadong7036/Documents/开发项目/dsh-lab/tests/macos-safe-preview.test.mjs) | 移除旧应用版本读取和恒false的patchedMode；用主包缓存中精确上游6b551f…原文重放当前patch，输出与准入Mac组件逐字相等；原4项及重放1项全部运行，原1项跳过已补齐 |
+| [native-markdown-policy](../../tests/native-markdown-policy.test.mjs) | 加载真实固定补丁MarkdownText与真实React SSR；保留inline/reference图片抑制、streaming、标题/粗体/GFM表格、HTML惰性、默认图片支持和resourcePolicyVersion断言；3/3 |
+| [sidebar-safe-file](../../tests/sidebar-safe-file.test.mjs) | 读取固定0.24.1 bundle；测试VM继续只暴露内部函数，不改产品。按该版实际bottomSplits替换旧splits字段，使用POSIX样例路径；保留安全/普通预览不混用、重复打开去重、序列化meta及跨session拒绝；1/1 |
+| [web-markdown-policy](../../tests/web-markdown-policy.test.mjs) | 固定rc.2补丁/bundle；实际inline/reference函数都传递安全context；安全streaming清缓存并转settled、block/footnote共同策略、能力标记及拒绝未知/重复补丁；3/3 |
+| [macos-safe-preview](../../tests/macos-safe-preview.test.mjs) | 移除旧应用版本读取和恒false的patchedMode；用主包缓存中精确上游6b551f…原文重放当前patch，输出与准入Mac组件逐字相等；原4项及重放1项全部运行，原1项跳过已补齐 |
 
 3份旧测试合计7/7；从根目录和主包cwd都执行通过。连同启动器14项及Mac安全预览5项，最终26/26、0跳过。native实际渲染断言没有替换为自制渲染器；CSS模块沿用原测试的空样式加载，不冒充视觉或Desktop验收。
 

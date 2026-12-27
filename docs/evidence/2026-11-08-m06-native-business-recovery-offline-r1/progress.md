@@ -1,4 +1,4 @@
-# Execution ledger — plan: /Users/tinadong7036/Documents/开发项目/DSH-Oasis/docs/business-baseline/m06-native-business-recovery-proposal-r1.md
+# Execution ledger — plan: $HOME/Documents/开发项目/DSH-Oasis/docs/business-baseline/m06-native-business-recovery-proposal-r1.md
 
 2026-11-08 Asia/Shanghai, Codex single agent.
 

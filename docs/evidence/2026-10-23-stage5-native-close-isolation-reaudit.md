@@ -1,6 +1,6 @@
 # 阶段5关闭隔离及同步重入修复全面复审
 
-日期：2026-10-23，Asia/Shanghai。绑定项目`/Users/tinadong7036/Documents/开发项目/dsh-lab`，分支`mac/continuity-v2`，HEAD保持`84c0cc5bd103a1860e2490494f3f50a1be8404d1`。
+日期：2026-10-23，Asia/Shanghai。绑定项目`$HOME/Documents/开发项目/dsh-lab`，分支`mac/continuity-v2`，HEAD保持`84c0cc5bd103a1860e2490494f3f50a1be8404d1`。
 
 **结论：两项原P2及复审补修的直接反例仍被有效阻断，但确认3项本范围P2覆盖遗漏，不能继续沿用上一轮“本范围未遗留已确认P1/P2”的完整收口结论。** 三项均在修复前基线及当前版本复现，未确认本轮两处store修改新引入回归。本轮只审计，未修复产品源码或改正式测试。
 

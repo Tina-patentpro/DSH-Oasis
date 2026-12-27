@@ -8,7 +8,7 @@
 
 ## 1. 范围、身份与独立核验
 
-根目录：`/Users/tinadong7036/Documents/开发项目/DSH-Oasis`，zsh；分支 `mac/continuity-v2`，HEAD `035fe82b3f97b983bb561fbefff9ae1ea9d42862`，独立实查一致。
+根目录：`$HOME/Documents/开发项目/DSH-Oasis`，zsh；分支 `mac/continuity-v2`，HEAD `035fe82b3f97b983bb561fbefff9ae1ea9d42862`，独立实查一致。
 
 读取根/本项目 AGENTS、本批计划、返回和执行清单、当前状态相关入口、剩余表、原补丁与测试、原始失败/取证材料及固定包原生实现。根与项目 AGENTS 的规划必读 R1 已保留；审计没有新建或修订计划。独立核算 execution.planningIntake 的 14 个现行输入和其快照，均与具名 SHA 一致；这证明其身份没有漂移，不把未全文审阅的其他项目业务计划宣称为新的业务接受。
 

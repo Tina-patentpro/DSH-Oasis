@@ -1,6 +1,6 @@
 # 阶段5 D0自动编号P2修复与作者复审
 
-2026-10-24，Asia/Shanghai。仓库`/Users/tinadong7036/Documents/开发项目/dsh-lab`，分支`mac/continuity-v2`，HEAD保持`68a3264ff917afd1194259e96aa02699329b6d00`。用户明确选择首切片拒绝实际生效的DOCX自动编号，本轮据此修复D0-R1合同/计划遗漏。
+2026-10-24，Asia/Shanghai。仓库`$HOME/Documents/开发项目/dsh-lab`，分支`mac/continuity-v2`，HEAD保持`68a3264ff917afd1194259e96aa02699329b6d00`。用户明确选择首切片拒绝实际生效的DOCX自动编号，本轮据此修复D0-R1合同/计划遗漏。
 
 ## 修复结论与能力边界
 

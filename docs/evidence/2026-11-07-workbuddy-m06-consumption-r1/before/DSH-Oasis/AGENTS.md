@@ -9,7 +9,7 @@
 ## 1. 范围与优先级
 
 适用根目录：
-/Users/tinadong7036/Documents/开发项目/dsh-lab
+$HOME/Documents/开发项目/dsh-lab
 
 本文保留的 Windows 绝对路径用于追溯；当前开发位置及入口以末尾 2026-10-13 根目录补充为准。
 
@@ -17,14 +17,14 @@
 同级项目指引有冲突时，以用户最新明确决定及本文为准；旧 PRD、旧计划、开发 Skill 的过时版本/产品描述只作历史，不自动恢复旧实现路线。
 
 主计划：
-D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\plans\2026-09-05-oasis-unified-workbench-implementation-plan.md
+%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\plans\2026-09-05-oasis-unified-workbench-implementation-plan.md
 
 ## 按任务读取与当前状态
 
-- 本文件只保留持续有效的规则。继续阶段工作、判断已有授权或当前故障时，读取 D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\project-current-state.md 中相关状态，再定向核对其证据；普通解释不读取项目历史。
-- 完整旧文位于 D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\governance\agents-history-2026-09-12.md，只用于追溯，不构成当前授权。已消费的一次调用许可不重置，不由本次指引维护授权新调用。
+- 本文件只保留持续有效的规则。继续阶段工作、判断已有授权或当前故障时，读取 %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\project-current-state.md 中相关状态，再定向核对其证据；普通解释不读取项目历史。
+- 完整旧文位于 %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\governance\agents-history-2026-09-12.md，只用于追溯，不构成当前授权。已消费的一次调用许可不重置，不由本次指引维护授权新调用。
 - 开发 Skill 只在 DSH 开发/维护目标需要时加载；纯文档不启动 DSH、不安装依赖、不修改 Profile。按受影响合同验证，不将测试数量当作产品进度。
-- 本次维护记录：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\plans\2026-09-12-refine-development-instructions.md。
+- 本次维护记录：%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\plans\2026-09-12-refine-development-instructions.md。
 
 ## 2. 产品范围
 
@@ -47,7 +47,7 @@ D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\plans\2026-09-05-oas
 | 开发副本 Better Sidebar | 0.19.1 + safe-native-files-2 |
 | Cordis | 4.0.2 |
 
-这是已批准的隔离开发组合，不是自动更新日常安装的指令。全局 CLI 历史基线为 0.1.2-rc.1，本任务未修改；日常 DSH 由用户独立升级并报告为 2.0.10 / 0.1.5-rc.2 / Sidebar 0.19.1，不用它替代开发目标的验证。固定候选 pin 与补丁入口见 D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\plans\2026-09-15-promote-isolated-dsh-source.md。
+这是已批准的隔离开发组合，不是自动更新日常安装的指令。全局 CLI 历史基线为 0.1.2-rc.1，本任务未修改；日常 DSH 由用户独立升级并报告为 2.0.10 / 0.1.5-rc.2 / Sidebar 0.19.1，不用它替代开发目标的验证。固定候选 pin 与补丁入口见 %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\plans\2026-09-15-promote-isolated-dsh-source.md。
 
 上游来源：
 - https://github.com/anywhere-labs/dsh-desktop/tree/v2.0.9
@@ -116,7 +116,7 @@ Desktop 内置运行时必须独立核对，不拿全局 CLI 版本替代。
 ## 8. API 与安全底线
 
 业务权威：
-D:\OneDrive\4、董娣相关\3、绿洲慧写3.0\绿洲前端\API接口文档-用户端.md
+%OASIS_SYNC_ROOT%\3、绿洲慧写3.0\绿洲前端\API接口文档-用户端.md
 
 基线 SHA-256：
 429357F3E60E39AEAAE1C879C475D629633E88F5A1F71975C618C6899768FEB1
@@ -172,7 +172,7 @@ D:\OneDrive\4、董娣相关\3、绿洲慧写3.0\绿洲前端\API接口文档-�
 
 ## 名称与跨项目职责补充（2026-10-24）
 
-- 用户将本项目由 `dsh-lab` 更名为 `DSH-Oasis`；当前根目录为 `/Users/tinadong7036/Documents/开发项目/DSH-Oasis`，旧路径保留兼容链接。历史原件、证据、Git历史、依赖锁与包标识不批量改写。
+- 用户将本项目由 `dsh-lab` 更名为 `DSH-Oasis`；当前根目录为 `$HOME/Documents/开发项目/DSH-Oasis`，旧路径保留兼容链接。历史原件、证据、Git历史、依赖锁与包标识不批量改写。
 - 两个用户前端以DSH-Oasis为主，本项目提供Skills与来自Dify服务器的专业服务；远程专业服务通过 `绿洲慧写-后台4.0` 接入。全部用户账户管理和财务服务统一由 `workarea` 提供；现有身份认证接入合同不在本次更名中改造，不新增账户中心或财务页面。
 - DSH所需Skills由 `专利知识库/patent-distillery` 蒸馏知识库中的知识制作，相关知识生产在WorkBuddy进行；后续资源接入须明确版本和验证结果，不据此替换当前固定资源或声明已交付。
 - 测试集库用于测试Skills和Dify，其规则可用于Skills制作；Dify工作流在Skills基础上制作，仍须独立验证。Codex与WorkBuddy通过连接器衔接指令和返回信息，Computer Use、文档及Git可以辅助。

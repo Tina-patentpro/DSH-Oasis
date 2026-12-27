@@ -1,6 +1,6 @@
 # 阶段5两项P2修复全面复审
 
-日期：2026-10-23，Asia/Shanghai。项目 `/Users/tinadong7036/Documents/开发项目/dsh-lab`，分支`mac/continuity-v2`，HEAD保持`84c0cc5bd103a1860e2490494f3f50a1be8404d1`。
+日期：2026-10-23，Asia/Shanghai。项目 `$HOME/Documents/开发项目/dsh-lab`，分支`mac/continuity-v2`，HEAD保持`84c0cc5bd103a1860e2490494f3f50a1be8404d1`。
 
 **结论：原A→B→A路径/hash绑定及关闭后迟到编辑续写保护保持有效，但关闭排空与取消仍有2项已确认P2，不能沿用上一轮“未遗留本范围已确认P1/P2”的完整收口结论。** 本轮正式主包1012/1012（含新增14项）、Mac26/26、旁置候选合同9/9、兼容探针11/11通过；新边界探针10项7通过、3项业务断言失败，归并为下述2项P2。
 

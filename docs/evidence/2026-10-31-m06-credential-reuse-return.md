@@ -4,8 +4,8 @@
 
 ## 本轮实际完成
 
-- 源：`/Users/tinadong7036/.dsh/.credentials.yaml`，只通过固定DSH公开凭据服务describe/resolve指定引用；源端resolve恰好1次，不调用set/unset。先排除SDK的旧平铺格式迁移路径，源文件完整字节SHA256在操作前后及最终核验保持。
-- 目标：`/Users/tinadong7036/Documents/开发项目/DSH-Oasis/.dsh-test/m06-live-20261030-r2/home`，由当前原生Host的`ctx.credentials.set`保存指定引用恰好1次。元数据由configured=false变为true、source=file。值仅在本机内存中跨这两个SDK操作传递，没有放入命令参数、聊天、日志、截图或临时文稿。
+- 源：`$HOME/.dsh/.credentials.yaml`，只通过固定DSH公开凭据服务describe/resolve指定引用；源端resolve恰好1次，不调用set/unset。先排除SDK的旧平铺格式迁移路径，源文件完整字节SHA256在操作前后及最终核验保持。
+- 目标：`$HOME/Documents/开发项目/DSH-Oasis/.dsh-test/m06-live-20261030-r2/home`，由当前原生Host的`ctx.credentials.set`保存指定引用恰好1次。元数据由configured=false变为true、source=file。值仅在本机内存中跨这两个SDK操作传递，没有放入命令参数、聊天、日志、截图或临时文稿。
 - 操作前后在内存中比较目标凭据文档：其他引用不变、既有两条账户/连接记录不变；没有复制整个源文档、其他凭据、Profile或会话。目标凭据文件权限为0600。
 - 单项复用有持久化`wx`意图标记与独立完成回执；中断/不确定结果不自动重放。旧R2启动器进程已退出而启动锁残留，经PID不存在及端口空闲核对，原锁归档保全后恢复同一R2，未触碰日常进程。
 
@@ -19,7 +19,7 @@
 
 ## 证据与边界
 
-[结构化核验](2026-10-31-m06-credential-reuse-verification.json)记录本轮命令结果、文件身份及保全。私有证据根为`/Users/tinadong7036/Documents/开发项目/DSH-Oasis/.local/m06-credential-reuse-20261031/`：
+[结构化核验](2026-10-31-m06-credential-reuse-verification.json)记录本轮命令结果、文件身份及保全。私有证据根为`$HOME/Documents/开发项目/DSH-Oasis/.local/m06-credential-reuse-20261031/`：
 
 | 证据 | 结果 |
 | --- | --- |

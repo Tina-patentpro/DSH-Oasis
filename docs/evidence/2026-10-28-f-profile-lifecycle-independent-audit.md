@@ -8,7 +8,7 @@
 
 只读审查作者源码/送审证据，运行无模型定向测试及本人私有公开夹具；未启动Desktop、未读取/复制认证或credentials、未发真实模型/专业API/费用请求，未提交、推送或发布。作者源码、冻结证据、既有Profile及数据根均未修改。唯一新增正式文件为本报告；审计脚本、日志与新私有Profile全部位于：
 
-`/Users/tinadong7036/Documents/开发项目/DSH-Oasis/.local/f-profile-lifecycle-20261028/audit-independent/`
+`$HOME/Documents/开发项目/DSH-Oasis/.local/f-profile-lifecycle-20261028/audit-independent/`
 
 已按当前根/项目AGENTS的EXEC-R2，在实质测试前重新读取根规则全文、协同约定、登记表，解析整体规划1.3.1／NS1-R1／P28、独立索引与本项目master_plan/path。整体`next_steps_supplement.current_followup`已按同对象followups绑定为 `PLAN-PROGRESS-REFRESH-20261028-P28`；本项目同ID的path/anchor为总计划的 `oasis-plan-progress-p28`。两处`progress_sources`的`role=current_entry`用于当前状态；历史FAIL、未知、限定接受和未验边界保留。
 
@@ -83,7 +83,7 @@
 | 两解释器 `--test --test-reporter=tap '--test-name-pattern=failed restore' .local/f-profile-lifecycle-20261028/audit-independent/independent.test.mjs`，`AUDIT_PROBE_SUFFIX=-r1` | 各exit0、1 pass/0 fail；精确恢复故障注入与拒启动出口通过。 |
 | `tools/node-v24.21.0-darwin-arm64/bin/node .local/f-profile-lifecycle-20261028/audit-independent/alias-writer-probe.mjs`及固定内置Node运行同脚本 | 各exit1；F-PL-A01实际反例，不计为通过。 |
 | `python3 .local/f-profile-lifecycle-20261028/audit-independent/verify-evidence.py` | exit0，精确131/14、195×2、109/54/152与17一致；[结果](../../.local/f-profile-lifecycle-20261028/audit-independent/evidence-verification.json)。 |
-| `tools/node-v24.21.0-darwin-arm64/bin/node scripts/f-profile-lifecycle.mjs --check /Users/tinadong7036/Documents/开发项目/DSH-Oasis/.dsh-test/f-profile-lifecycle-20261028` | exit0，当前v3/195pin；输出保存于独立目录author-current-check.stdout.json。 |
+| `tools/node-v24.21.0-darwin-arm64/bin/node scripts/f-profile-lifecycle.mjs --check $HOME/Documents/开发项目/DSH-Oasis/.dsh-test/f-profile-lifecycle-20261028` | exit0，当前v3/195pin；输出保存于独立目录author-current-check.stdout.json。 |
 
 独立补测首轮夹具把首次复制故障与恢复复制次数混在一起：首次copy抛错后，恢复先因目标已不存在而在rm处失败，已正确写入RECOVERY_REQUIRED；我误断言会调用第二次copy。R0源码、双exit1日志及两份私有现场均保留，未归为作者产品缺陷。修正注入为“新Profile首次复制成功→实际pnpm调用失败→恢复复制失败”，只重跑该项，两解释器均通过。详见 [harness-failure-r0.json](../../.local/f-profile-lifecycle-20261028/audit-independent/harness-failure-r0.json)、`independent-r0.test.mjs`、`independent-{tool,embedded}.log`与`independent-{tool,embedded}-r1.log`。A01则是独立于该夹具错误的新实质发现。
 

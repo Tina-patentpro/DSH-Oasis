@@ -16,7 +16,7 @@
 
 ## 本轮实际核对
 
-逻辑根`/Users/tinadong7036/Documents/开发项目/dsh-lab`是指向`DSH-Oasis`的链接；实际根/git顶层`/Users/tinadong7036/Documents/开发项目/DSH-Oasis`，分支mac/continuity-v2，HEAD035fe82。没有新建或移动仓库，未把链接事实当未来权限。
+逻辑根`$HOME/Documents/开发项目/dsh-lab`是指向`DSH-Oasis`的链接；实际根/git顶层`$HOME/Documents/开发项目/DSH-Oasis`，分支mac/continuity-v2，HEAD035fe82。没有新建或移动仓库，未把链接事实当未来权限。
 
 固定开发Python3.14.8/SOABI cpython-314-darwin和Node24.21.0的字节/版本已核对；本轮标准库脚本只读固定D0候选元数据/许可/已登记文件，未导入解析器。四候选370个文件与原D0 SHA一致，原包SHA未取得，不能用树SHA代填。受控/非忽略仓库文件名和tools直属项未见匹配原包，无用户明确提供的原件路径；未扫描归档/下载/用户材料，结论不扩成全机不存在。
 

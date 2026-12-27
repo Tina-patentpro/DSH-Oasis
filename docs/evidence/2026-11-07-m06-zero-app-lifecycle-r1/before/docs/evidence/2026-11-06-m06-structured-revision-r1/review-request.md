@@ -6,8 +6,8 @@
 
 - versionId：`revision-02fe3575-6140-4eb0-b6e7-2b2e3d14a76a`
 - Markdown SHA256：`18250e4cd496d52f0f0459782ca2305dd2fdcaf646794ecdfbbbbf63c814237c`
-- [累计文稿](/Users/tinadong7036/Documents/开发项目/DSH-Oasis/.local/m06-structured-revision-20261106-r1/archive-r2/workspace/claims_20261106140131_02fe3575.md)
-- [结构快照](/Users/tinadong7036/Documents/开发项目/DSH-Oasis/.local/m06-structured-revision-20261106-r1/archive-r2/workspace/claims_20261106140131_02fe3575.oasis.json)
+- 累计文稿（原本机文件 `$HOME/Documents/开发项目/DSH-Oasis/.local/m06-structured-revision-20261106-r1/archive-r2/workspace/claims_20261106140131_02fe3575.md`）
+- 结构快照（原本机文件 `$HOME/Documents/开发项目/DSH-Oasis/.local/m06-structured-revision-20261106-r1/archive-r2/workspace/claims_20261106140131_02fe3575.oasis.json`）
 - 运行边界：[public-revision-archive-r2-result.json](public-revision-archive-r2-result.json)。冻结业务包为`6f2f16e771cb56bf5514b35de87bbf0903d6bd4faabad36cfef4f4ac327504bb`，未装入或启动原Desktop。
 
 本对象在新隔离repository中经公共RPC编辑、工程审核、无覆盖保存、固定版本引用准备及关闭重读；使用公开R2原记录副本，无模型或网络派发。原Profile、父稿及审核未改。不能把此结果标为新归档实际Desktop运行或UI接受。

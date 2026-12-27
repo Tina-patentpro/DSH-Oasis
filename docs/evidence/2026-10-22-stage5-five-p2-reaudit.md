@@ -1,6 +1,6 @@
 # 阶段5五项P2修复全面复审
 
-日期：2026-10-22，Asia/Shanghai。根目录 `/Users/tinadong7036/Documents/开发项目/dsh-lab`；分支 `mac/continuity-v2`，HEAD `84c0cc5bd103a1860e2490494f3f50a1be8404d1` 保持。
+日期：2026-10-22，Asia/Shanghai。根目录 `$HOME/Documents/开发项目/dsh-lab`；分支 `mac/continuity-v2`，HEAD `84c0cc5bd103a1860e2490494f3f50a1be8404d1` 保持。
 
 **结论：原E/C/B/A/D五项P2在已测代码、合同及合成组件范围保持修复，未确认这五项修复引入的新增P0/P1/P2。发现并复现一项修复前已存在的长稿运行准入限制：保存/相邻准备/组装成功，不保证满足下一次运行的2MiB输入快照上限。阶段5整体仍未完成。** 本次为单代理作者复审，不称为第三方独立审计，也不保证未测路径没有问题。
 

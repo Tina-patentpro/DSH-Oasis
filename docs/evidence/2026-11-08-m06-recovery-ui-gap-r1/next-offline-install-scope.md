@@ -2,7 +2,7 @@
 
 状态：准确候选准备完成，本轮没有安装或启动。沿已批准V0.1及UI-RC2-01修复接点，下一步只办理如下离线安装/接续：
 
-- 唯一既有隔离根：`/Users/tinadong7036/Documents/开发项目/DSH-Oasis/.dsh-test/m06-native-business-recovery-20261108-r1`。现current=rc.2 bundle `25f5498507f4d7c0b6ae6117f9034da32c6523d4624bdf2a5a57279b49898600`；旧控制器`6cc7d4f37f3d0dc1c9f568196bbd42f09257bbec19c655811577e14e624be77a`。
+- 唯一既有隔离根：`$HOME/Documents/开发项目/DSH-Oasis/.dsh-test/m06-native-business-recovery-20261108-r1`。现current=rc.2 bundle `25f5498507f4d7c0b6ae6117f9034da32c6523d4624bdf2a5a57279b49898600`；旧控制器`6cc7d4f37f3d0dc1c9f568196bbd42f09257bbec19c655811577e14e624be77a`。
 - 目标bundle `f03100c7f31b5100e886374e61aac07132421a5107365cfc2baa38996bec58bc`／归档 `b54454a5de8d18851288e73aae7d186c5e4562f029674f0f7ef615f430fa60b6`／控制器 `0398b0c882b3a78186239ab43872a3b67944d65fa60b886a84a27cf3b23fa085`；125成员业务包0.1.0-rc.3。固定宿主及其他版本不变。
 - 先重新核EXEC-R2、当前适用输入的实际身份、本轮完整候选/hash、旧安装check、目标端口/进程/租约及业务revision15。下次按实际依赖清单绑定，不机械沿用历史读取分母。
 - 在维护租约及JSON ownership下，使用现有`handoffFInstalledController`对精确旧/新源码身份交接，保留完整原控制文件/installation.json及事务回执；再用新控制器执行既有离线upgrade。保持旧061d和25f release/receipt/profile-snapshot及所有历史证据，不能只改expected hash或改签旧记录。

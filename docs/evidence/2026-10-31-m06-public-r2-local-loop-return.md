@@ -32,10 +32,10 @@
 
 ## 保存和对话引用
 
-当前项目为 `/Users/tinadong7036/Documents/开发项目/DSH-Oasis/.dsh-test/m06-live-20261030-r2/workspace-a`。保存前已核对两文件不存在，随后经共同界面的准备、勾选确认、提交，取得writeback `writeback-781c31f7-2ff3-44f0-adc4-c97b631d6cb0`：
+当前项目为 `$HOME/Documents/开发项目/DSH-Oasis/.dsh-test/m06-live-20261030-r2/workspace-a`。保存前已核对两文件不存在，随后经共同界面的准备、勾选确认、提交，取得writeback `writeback-781c31f7-2ff3-44f0-adc4-c97b631d6cb0`：
 
-- [已审核Markdown](/Users/tinadong7036/Documents/开发项目/DSH-Oasis/.dsh-test/m06-live-20261030-r2/workspace-a/claims_20261031132202_9a439835.md)：SHA256 `e0fb29d388c9bae19be253e7bd048c31ed8ba40987adf3cdddc8d1bd354ff815`。
-- [关联快照](/Users/tinadong7036/Documents/开发项目/DSH-Oasis/.dsh-test/m06-live-20261030-r2/workspace-a/claims_20261031132202_9a439835.oasis.json)：SHA256 `8c6c8a3006f79f1a769bda75abe722fa4c41d2014f501ee510e3a259bf3fe89e`。
+- 已审核Markdown（原本机文件 `$HOME/Documents/开发项目/DSH-Oasis/.dsh-test/m06-live-20261030-r2/workspace-a/claims_20261031132202_9a439835.md`）：SHA256 `e0fb29d388c9bae19be253e7bd048c31ed8ba40987adf3cdddc8d1bd354ff815`。
+- 关联快照（原本机文件 `$HOME/Documents/开发项目/DSH-Oasis/.dsh-test/m06-live-20261030-r2/workspace-a/claims_20261031132202_9a439835.oasis.json`）：SHA256 `8c6c8a3006f79f1a769bda75abe722fa4c41d2014f501ee510e3a259bf3fe89e`。
 
 实际文件哈希与审核/写回回执一致；既有`inspectV340Document`读取真实Markdown得到accepted、snapshot一致，累计文稿格式未靠另造文件绕过。文件明确保持`completed_with_warnings`与`not_recommended_for_filing`，原生文件页实际打开。
 
@@ -45,7 +45,7 @@
 
 ## 验证与保全
 
-[结构化验证](2026-10-31-m06-public-r2-local-loop-verification.json)绑定当前命令退出码和私有证据，私有证据根为`/Users/tinadong7036/Documents/开发项目/DSH-Oasis/.local/m06-public-r2-newcall-20261031/`：原生新运行初始/完成、两版审阅及写回回执、原生打开、引用草稿前后AX、重启恢复截图和前后Workspace记录均分别保留。旧启动进程已不在、端口空闲后保留旧锁再恢复同一候选；未改日常进程。
+[结构化验证](2026-10-31-m06-public-r2-local-loop-verification.json)绑定当前命令退出码和私有证据，私有证据根为`$HOME/Documents/开发项目/DSH-Oasis/.local/m06-public-r2-newcall-20261031/`：原生新运行初始/完成、两版审阅及写回回执、原生打开、引用草稿前后AX、重启恢复截图和前后Workspace记录均分别保留。旧启动进程已不在、端口空闲后保留旧锁再恢复同一候选；未改日常进程。
 
 本轮验证针对真实产物、原生操作、保存哈希、累计MD重读及重启恢复；代码未变，不重跑原292项业务测试或重建。114项已有文件在收口前保持，收口仅前置更新三个现行入口，旧字节仍完整作为后缀保留。固定启动pin、公开三文件、原失败对象及账户33／项目302关联均保持。
 

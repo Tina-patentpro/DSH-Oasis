@@ -24,7 +24,7 @@
 
 已分别保存14份原样 Python代码及10份完整 LLM 节点定义（提示模板、模型设置、结构化schema等），未执行它们。关键修改对象现在可以明确定位：语义抽取 `1770000100005`、合并 `1770000100003`、Outline `1764588108416`、终版 `1728183992412`、终版净化 `1769301001008`、规范化 `1769301001100`、最终显示 `1769301001101`、结束 `1727495950805`。
 
-原件固定于[本轮私有取证目录](/Users/tinadong7036/Documents/开发项目/DSH-Oasis/.local/fast39-task0-20261105)。目录权限0700，源码／DSL原件0400，位于Git忽略的 `.local`；没有向仓库证据目录复制凭据或整包提示。导出环境变量声明为空；六个HTTP节点的授权值为模板引用，没有解析或取回秘密。有限模式检查未发现字面凭据，不据此证明完整运行环境或所有凭据配置。
+原件固定于本轮私有取证目录（原本机文件 `$HOME/Documents/开发项目/DSH-Oasis/.local/fast39-task0-20261105`）。目录权限0700，源码／DSL原件0400，位于Git忽略的 `.local`；没有向仓库证据目录复制凭据或整包提示。导出环境变量声明为空；六个HTTP节点的授权值为模板引用，没有解析或取回秘密。有限模式检查未发现字面凭据，不据此证明完整运行环境或所有凭据配置。
 
 ## 2. 当前青岛后台已绑定到真实部署文件
 
@@ -58,8 +58,8 @@
 
 ## 4. 核对证据与边界
 
-- [EXEC-R2前置身份及既存工作区基线](/Users/tinadong7036/Documents/开发项目/DSH-Oasis/docs/evidence/2026-11-05-fast39-task0-preflight.json)
-- [源码、节点、服务及合同提案绑定清单](/Users/tinadong7036/Documents/开发项目/DSH-Oasis/docs/evidence/2026-11-05-fast39-task0-source-binding.json)
-- [本轮最终校验记录](/Users/tinadong7036/Documents/开发项目/DSH-Oasis/docs/evidence/2026-11-05-fast39-task0-verification.json)
+- [EXEC-R2前置身份及既存工作区基线](2026-11-05-fast39-task0-preflight.json)
+- [源码、节点、服务及合同提案绑定清单](2026-11-05-fast39-task0-source-binding.json)
+- [本轮最终校验记录](2026-11-05-fast39-task0-verification.json)
 
 校验采用正常界面只读观察、既有SSH的只读文件／进程检查、本地原件字节hash、包内manifest、Python AST解析、图语义及节点代码比对。未导入应用模块，未执行节点代码，未运行未来业务测试或设计项目全库治理测试；不把静态取证称为修复通过、完整专业验收或部署成功。原三次运行的FAIL／partial及G0、共同界面、专业／用户接受状态均保持。

@@ -1,6 +1,6 @@
 # 阶段5 C首批：新版Flow-2-6原生模型禁用适配候选收口
 
-日期：2026-10-23。仓库：`/Users/tinadong7036/Documents/开发项目/dsh-lab`。起点及收口HEAD均为`68a3264ff917afd1194259e96aa02699329b6d00`，分支`mac/continuity-v2`。本批未提交、推送或发布。
+日期：2026-10-23。仓库：`$HOME/Documents/开发项目/dsh-lab`。起点及收口HEAD均为`68a3264ff917afd1194259e96aa02699329b6d00`，分支`mac/continuity-v2`。本批未提交、推送或发布。
 
 ## 结论及范围
 

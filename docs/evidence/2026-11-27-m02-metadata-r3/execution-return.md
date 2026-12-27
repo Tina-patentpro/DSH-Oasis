@@ -20,6 +20,6 @@ R2 指令继承了通用 v2 合同标题，造成正文版本自述冲突；补�
 
 新增“元信息内围栏示例”反例发现首版过滤会删除围栏中的同名状态行，修复为只更正围栏之外的元信息行，随后 100 项通过。首轮回归另有一条旧测试要求整个正文完全不加元信息，已改为核正文末段逐字保留并核新增字段。Host 首次启动自动创建空 credentials 文件（refs 数量 0），第二阶段的“文件必须不存在”前置断言因而停止；核清空引用后改为禁止模型密钥，未触发业务重做或外部请求。原日志与失败样例保留。
 
-实际保存路径：`/Users/tinadong7036/Documents/开发项目/DSH-Oasis/.local/dsh-m02-pair-r2-20261127/live/workspaces/M02/triz_analysis_report_20261127125610_89f6e6d5.md`。 [审核稿归档](M02元信息修订审核稿.md) · [分析正文](M02修订分析正文.md)。结果已在隔离工作区保存，恢复使用的业务存储位于 `/Users/tinadong7036/Documents/开发项目/DSH-Oasis/.local/dsh-m02-metadata-r3-20261127/recovery/dsh-home`，不写回旧 R2 原业务存储。原 R2 回执、费用记录和稿件保留原字节；本轮的 ¥0 仅指本轮新增费用。
+实际保存路径：`$HOME/Documents/开发项目/DSH-Oasis/.local/dsh-m02-pair-r2-20261127/live/workspaces/M02/triz_analysis_report_20261127125610_89f6e6d5.md`。 [审核稿归档](M02元信息修订审核稿.md) · [分析正文](M02修订分析正文.md)。结果已在隔离工作区保存，恢复使用的业务存储位于 `$HOME/Documents/开发项目/DSH-Oasis/.local/dsh-m02-metadata-r3-20261127/recovery/dsh-home`，不写回旧 R2 原业务存储。原 R2 回执、费用记录和稿件保留原字节；本轮的 ¥0 仅指本轮新增费用。
 
 本次 Host 的 approved 表示固定修订版完成工程审核。原有定量边界缺失、候选机理及根因推断待验证、S2 的楔紧/过中心机制条件待细分等专业问题保持。专业审阅和用户接受待办。R3 新生成路径已离线验证，没有新增真实生成；日常 Profile、签名应用和发布状态未改变。

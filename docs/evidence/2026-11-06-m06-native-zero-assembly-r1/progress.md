@@ -1,4 +1,4 @@
-# 执行记录 — plan: /Users/tinadong7036/Documents/开发项目/DSH-Oasis/docs/plans/2026-11-06-project-summary-and-next-plan-r2.md
+# 执行记录 — plan: $HOME/Documents/开发项目/DSH-Oasis/docs/plans/2026-11-06-project-summary-and-next-plan-r2.md
 
 2026-11-06；P2离线装配，单代理。
 

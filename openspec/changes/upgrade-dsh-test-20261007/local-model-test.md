@@ -30,4 +30,4 @@
 - 949字符未发送草稿逐字/哈希保持。786有限保护仅入口/准入/业务JSON预期变化；旧运行/输入/审核/API执行/其他Workspace及29旧文件保持，无新Workspace文件。业务新增一个运行与其激活指针、来源、revision42→45及时间戳，无其他语义变更。
 - 留在本地v4超时记录/调用详情；没有重试、切API、消息发送、审核/文件回写/引用或解除未知锁。下一步仅针对流阶段超时查既有证据；任何新的真实创建均需新许可，不扩大网络/安装/配置。
 - 自审确认改动仅选项/Host目标/receipt及对应SHA；没有独立审查。保留工具环境错误：一次cmd路径拒绝未启动、一次slash/backslash比较问题纠正后哈希一致、可选REPL纯哈希模块因zod解析缺失未执行（不安装）；输入字段精确比较已完成，原生捕获的输入SHA不冒充独立重算。截图与树一次不一致时未输入，重新精确激活后恢复匹配。
-- 原始证据位于D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\program-local-generation-20261011-01，result.json、before/after.json、preview.json、dispatch-intent.json、network-preparation.json、原字节与测试副本；不覆盖旧记录。
+- 原始证据位于%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\program-local-generation-20261011-01，result.json、before/after.json、preview.json、dispatch-intent.json、network-preparation.json、原字节与测试副本；不覆盖旧记录。

@@ -1,6 +1,6 @@
 # 阶段5 D0自动编号修复全面复审
 
-2026-10-24，Asia/Shanghai。仓库`/Users/tinadong7036/Documents/开发项目/dsh-lab`，分支`mac/continuity-v2`，HEAD仍为`68a3264ff917afd1194259e96aa02699329b6d00`。本轮单代理全面复审，不实施修复，不改变原合同/计划或19项正式测试；原作者收口与FAIL原文保留。
+2026-10-24，Asia/Shanghai。仓库`$HOME/Documents/开发项目/dsh-lab`，分支`mac/continuity-v2`，HEAD仍为`68a3264ff917afd1194259e96aa02699329b6d00`。本轮单代理全面复审，不实施修复，不改变原合同/计划或19项正式测试；原作者收口与FAIL原文保留。
 
 ## 结论：确认1项P2，尚不能认定编号修复无遗漏
 

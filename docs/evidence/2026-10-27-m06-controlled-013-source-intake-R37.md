@@ -2,7 +2,7 @@
 
 本记录对应 patent-distillery 获准实施的路线B、范围1工程接线。采用源为 R34 实现加 R36 恢复修复，已由用户指定的 gpt-6.1-sol / max 独立子代理审计接受；本次主目录采用另经 R37 有限身份复核接受。
 
-主包 `/Users/tinadong7036/Documents/开发项目/DSH-Oasis/packages/oasis-professional-service` 实际采用17文件（12替换、5新增），替换前原件与逐件身份、写入记录保存于 patent-distillery 的 `docs/delivery/project-completion-execution-20261026/m06-controlled-primary-intake-R37/`。122个源码列件与已审隔离实现相符；主目录实际190/190检查通过，客户端在新的证据目录构建成功。新增恢复测试使用包内相对引用。主目录原lib两件、锁文件和补丁未替换。
+主包 `$HOME/Documents/开发项目/DSH-Oasis/packages/oasis-professional-service` 实际采用17文件（12替换、5新增），替换前原件与逐件身份、写入记录保存于 patent-distillery 的 `docs/delivery/project-completion-execution-20261026/m06-controlled-primary-intake-R37/`。122个源码列件与已审隔离实现相符；主目录实际190/190检查通过，客户端在新的证据目录构建成功。新增恢复测试使用包内相对引用。主目录原lib两件、锁文件和补丁未替换。
 
 明确选择 `oasis-professional-service/m06-controlled-host-013` 才能注册两条候选准备/生成入口并向 Flow-2-6 暴露受控元数据；普通默认入口保持既有可用性。准备和取消不调用模型，明确确认后才提交一次。工作区暂时移除后也会清理已结束操作的忙标记；未知结果保留原请求编号，恢复时只读核对，不自动重发。
 

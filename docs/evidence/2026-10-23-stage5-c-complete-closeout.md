@@ -1,6 +1,6 @@
 # 阶段5 C批完整收口：14节点原生模型禁用候选
 
-日期：2026-10-23。仓库：`/Users/tinadong7036/Documents/开发项目/dsh-lab`。分支`mac/continuity-v2`，HEAD仍为`68a3264ff917afd1194259e96aa02699329b6d00`。首批未提交成果保留并继续实现，本批未提交、推送或发布。
+日期：2026-10-23。仓库：`$HOME/Documents/开发项目/dsh-lab`。分支`mac/continuity-v2`，HEAD仍为`68a3264ff917afd1194259e96aa02699329b6d00`。首批未提交成果保留并继续实现，本批未提交、推送或发布。
 
 ## 完成结论
 

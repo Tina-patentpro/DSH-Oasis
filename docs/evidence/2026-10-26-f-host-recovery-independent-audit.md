@@ -6,7 +6,7 @@
 
 ## 范围、读取时间与版本
 
-工作根为`/Users/tinadong7036/Documents/开发项目/DSH-Oasis`；旧`dsh-lab`路径仅用于解释原pin。依据项目规则、[接续计划](../plans/2026-10-26-dsh-oasis-follow-up-development-plan.md)第139行与作者[返回](2026-10-26-f-host-recovery-return.md)第3行，本批仅审任务`DSH-F-HOST-RECOVERY-20261026-01`。不扩为E、新版双来源、U1/D1、G0—G5、H或阶段6。
+工作根为`$HOME/Documents/开发项目/DSH-Oasis`；旧`dsh-lab`路径仅用于解释原pin。依据项目规则、[接续计划](../plans/2026-10-26-dsh-oasis-follow-up-development-plan.md)第139行与作者[返回](2026-10-26-f-host-recovery-return.md)第3行，本批仅审任务`DSH-F-HOST-RECOVERY-20261026-01`。不扩为E、新版双来源、U1/D1、G0—G5、H或阶段6。
 
 首读为`2026-10-26T12:33:30.512647Z`；147项机械比对为`12:39:02.704127Z`，Fast39离线复算为`12:44:00.388Z`，最终材料冻结读取为`12:45:18.759469Z`。以下是本审计实际读取的身份，SHA均为SHA-256：
 

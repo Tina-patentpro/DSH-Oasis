@@ -46,7 +46,7 @@
 
 | 对象 | 当前身份／结论 |
 |---|---|
-| 现有开发安装 | `/Users/tinadong7036/Documents/开发项目/DSH-Oasis/.dsh-test/m06-native-business-recovery-20261108-r1`，用户已明确复用，不另建环境 |
+| 现有开发安装 | `$HOME/Documents/开发项目/DSH-Oasis/.dsh-test/m06-native-business-recovery-20261108-r1`，用户已明确复用，不另建环境 |
 | 安装业务包 | `0.1.0-rc.3`，private，125成员；归档 `b54454a5de8d18851288e73aae7d186c5e4562f029674f0f7ef615f430fa60b6` |
 | bundle／控制器 | `f03100c7f31b5100e886374e61aac07132421a5107365cfc2baa38996bec58bc`／`0398b0c882b3a78186239ab43872a3b67944d65fa60b886a84a27cf3b23fa085` |
 | 业务数据 | revision15，同一synthetic run、3版结果、7／9／11条警示；业务JSON `ea5d5e2f294e5d19f269684438b23993e2f95b6caf4c4ef45115d189c6becca8`；新稿仍不宜直接申请、未专业/用户接受 |
@@ -165,10 +165,10 @@ rc.2已经验证结果编辑草稿在关闭/重开后的保持，并在退出前
 
 | 实际整体输入绝对路径 | 采用版本／章节 | 本轮读取原始完整字节SHA256 |
 |---|---|---|
-| `/Users/tinadong7036/Documents/开发项目/docs/superpowers/plans/2026-10-25-independent-projects-and-compatibility.md` | 1.3.1／NS1-R1＋BM1/S1/S2/G1/GH1/P1108适用部分 | `b0cbc2b3dda66b89e9b21a4502b623b6d79ac7d390d2afed393e6da8063dff1c` |
-| `/Users/tinadong7036/Documents/开发项目/docs/coordination/plans/2026-11-05-open-source-business-mode-bm1.md` | BM1-R1／S1／S2-R1及P1108 | `ff06b4699351b798c27482bbef3c1ac886fda7def80ed1def4e7470576e9ba2b` |
-| `/Users/tinadong7036/Documents/开发项目/docs/coordination/compatibility/2026-10-25-project-compatibility.md` | 1.3.1及适用补充；草案标准未定稿 | `a136e61999cdd6f0b196e07ca95cbdf7e591204562c32fc588816d50cf13751c` |
-| `/Users/tinadong7036/Documents/开发项目/docs/coordination/CONTRACTS.md` | 协同1.2.2及BM1/S1/S2交付要求 | `12193ba8eb42f54c1f6146c82ed7c500aa87ce046e81e815650712725666c6f3` |
+| `$HOME/Documents/开发项目/docs/superpowers/plans/2026-10-25-independent-projects-and-compatibility.md` | 1.3.1／NS1-R1＋BM1/S1/S2/G1/GH1/P1108适用部分 | `b0cbc2b3dda66b89e9b21a4502b623b6d79ac7d390d2afed393e6da8063dff1c` |
+| `$HOME/Documents/开发项目/docs/coordination/plans/2026-11-05-open-source-business-mode-bm1.md` | BM1-R1／S1／S2-R1及P1108 | `ff06b4699351b798c27482bbef3c1ac886fda7def80ed1def4e7470576e9ba2b` |
+| `$HOME/Documents/开发项目/docs/coordination/compatibility/2026-10-25-project-compatibility.md` | 1.3.1及适用补充；草案标准未定稿 | `a136e61999cdd6f0b196e07ca95cbdf7e591204562c32fc588816d50cf13751c` |
+| `$HOME/Documents/开发项目/docs/coordination/CONTRACTS.md` | 协同1.2.2及BM1/S1/S2交付要求 | `12193ba8eb42f54c1f6146c82ed7c500aa87ce046e81e815650712725666c6f3` |
 
 文件内锚点绑定父文件完整原始字节hash，不伪造独立版本。根/项目AGENTS、两索引、G1原文、GH1、R5、原状态及具名回执等25项实际路径/hash/读取范围见[输入记录](../evidence/2026-11-08-project-summary-plan-r6/inputs.json)；历史未重审范围及身份核对如实区分。
 
@@ -185,4 +185,4 @@ rc.2已经验证结果编辑草稿在关闭/重开后的保持，并在退出前
 
 **缺件及影响：** rc.3后发启动范围仅阻R6-01实际启动；最终正常模式及模型/费用绑定仅阻真实派发；新稿专业/用户接受与最终公开条件仅阻相应发行；源治理/caller/生产栈仅阻Fast39；格式/第二Host硬条件仅阻其入口。未刷新生产、源CI、外部Dify或GitHub状态，不以旧证据声称其当前已通过。
 
-本轮Git根为`/Users/tinadong7036/Documents/开发项目/DSH-Oasis`，分支`codex/pdf-m06-minimal-20261029`，HEAD `7972fea810436c0a62e2a5192d60808d1292eb5a`，已有未提交内容保持。本轮文件保全、链接、索引/输入稳定及中心结构核验见[verification.json](../evidence/2026-11-08-project-summary-plan-r6/verification.json)；只证明文档范围，不替业务测试或实际运行。
+本轮Git根为`$HOME/Documents/开发项目/DSH-Oasis`，分支`codex/pdf-m06-minimal-20261029`，HEAD `7972fea810436c0a62e2a5192d60808d1292eb5a`，已有未提交内容保持。本轮文件保全、链接、索引/输入稳定及中心结构核验见[verification.json](../evidence/2026-11-08-project-summary-plan-r6/verification.json)；只证明文档范围，不替业务测试或实际运行。

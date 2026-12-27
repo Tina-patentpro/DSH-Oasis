@@ -4,11 +4,11 @@
 
 ## 1. 范围、基线与证据
 
-- 根目录：`/Users/tinadong7036/Documents/开发项目/dsh-lab`；实际shell为zsh。
+- 根目录：`$HOME/Documents/开发项目/dsh-lab`；实际shell为zsh。
 - 分支`mac/continuity-v2`，HEAD `84c0cc5bd103a1860e2490494f3f50a1be8404d1`。
 - 审计对象：[三项P2执行计划](../plans/2026-10-22-stage5-p2-runtime-repair.md)、[上轮修复与测试收口](2026-10-22-stage5-p2-runtime-closeout.md)，以及当前3项源文件、正式测试、构建产物与其依赖的旧记录/仓库/RPC合同。
 - 本轮起点冻结3264份Git已跟踪或未忽略文件，与上轮修复后清单逐项一致。没有修改产品、正式测试、lib、依赖/锁、业务基准/资源、应用、Profile或准入文件。
-- 原始证据目录：`/Users/tinadong7036/Documents/开发项目/dsh-lab/.local/stage5-p2-reaudit-20261022/`。`commands.jsonl`记录完整argv、cwd、UTC时间及退出码；测试发生于UTC 2026-10-21，对应本地2026-10-22。`verification-summary.json`保存执行、断言、pin及构建比对结果；`preservation.json`、`final-checks.json`保存最终保全检查。
+- 原始证据目录：`$HOME/Documents/开发项目/dsh-lab/.local/stage5-p2-reaudit-20261022/`。`commands.jsonl`记录完整argv、cwd、UTC时间及退出码；测试发生于UTC 2026-10-21，对应本地2026-10-22。`verification-summary.json`保存执行、断言、pin及构建比对结果；`preservation.json`、`final-checks.json`保存最终保全检查。
 - 仅新增本报告及当前状态前置摘要，旧状态完整字节后缀保留，历史计划、失败日志和审计报告不覆盖。本报告不触发修复或扩大实现范围。
 
 ## 2. B1 / P2：空前序文件旧运行记录无法重开
@@ -53,7 +53,7 @@
 
 ## 4. 新鲜命令、执行数与断言核验
 
-全部Node命令使用固定`/Users/tinadong7036/Documents/开发项目/dsh-lab/tools/node-v24.21.0-darwin-arm64/bin/node`。构建在主包执行`node_modules/tsdown/dist/run.mjs --config tsdown.config.mjs --out-dir ../../.local/stage5-p2-reaudit-20261022/build`；pack使用同一工具目录的npm CLI `pack --dry-run --json`。主包`node --test`的全部显式文件参数见命令账本。
+全部Node命令使用固定`$HOME/Documents/开发项目/dsh-lab/tools/node-v24.21.0-darwin-arm64/bin/node`。构建在主包执行`node_modules/tsdown/dist/run.mjs --config tsdown.config.mjs --out-dir ../../.local/stage5-p2-reaudit-20261022/build`；pack使用同一工具目录的npm CLI `pack --dry-run --json`。主包`node --test`的全部显式文件参数见命令账本。
 
 | 命令/证据 | 新鲜结果 | 退出码 |
 | --- | --- | --- |
@@ -84,6 +84,6 @@
 5. 按明确切片补PDF/DOCX/图片等非文本材料的本地合成解析合同和回归。
 6. 完整源/lib/资源候选差异及包清单、历史资源版本、合成迁移/回退准备；实际安装包准入独立验收。
 
-**仍被恢复件/安装候选限制的事项：**指定旧恢复路径`/Users/tinadong7036/.Trash/dsh-lab-stage0-20261013/01-desktop-2.0.17`及旁置`.local/runtime/desktop-2.0.17/DSH Desktop.app`仍不存在。两种check在`/Users/tinadong7036/Applications/DSH Desktop.app/Contents/MacOS/DSH Desktop`报`Pinned file drift`并退出1。F1/R1可信2.0.17恢复与完整候选准入、R6/F3/F4实际编辑/审核/键盘/窗口/原生文件和对话草稿/正常重启、后续安装升级回退及发行继续未完成，不替换pin或放行2.0.18。
+**仍被恢复件/安装候选限制的事项：**指定旧恢复路径`$HOME/.Trash/dsh-lab-stage0-20261013/01-desktop-2.0.17`及旁置`.local/runtime/desktop-2.0.17/DSH Desktop.app`仍不存在。两种check在`$HOME/Applications/DSH Desktop.app/Contents/MacOS/DSH Desktop`报`Pinned file drift`并退出1。F1/R1可信2.0.17恢复与完整候选准入、R6/F3/F4实际编辑/审核/键盘/窗口/原生文件和对话草稿/正常重启、后续安装升级回退及发行继续未完成，不替换pin或放行2.0.18。
 
 真实模型/API还受用户本轮明确禁令及独立数据/费用授权条件约束，并非只等恢复件。全程未启动Desktop或实际DSH进程，未新增真实模型/API、认证/登录/上传/费用/对话发送、Profile或应用修改、提交/推送/发布。审计发现的B1留待下一修复批次。

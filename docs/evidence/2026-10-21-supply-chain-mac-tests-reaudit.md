@@ -1,6 +1,6 @@
 # 供应链验证与Mac测试适配复审
 
-日期：2026-10-21。根目录 `/Users/tinadong7036/Documents/开发项目/dsh-lab`；分支 `mac/continuity-v2`；HEAD `84c0cc5bd103a1860e2490494f3f50a1be8404d1`。单代理审计，对象为本轮供应链恢复、3份旧Windows测试、Mac安全预览补测、输入助手及收口声明。以前轮报告、执行清单和实际文件为输入，重新运行验证，不沿用旧通过数作为本次证据。
+日期：2026-10-21。根目录 `$HOME/Documents/开发项目/dsh-lab`；分支 `mac/continuity-v2`；HEAD `84c0cc5bd103a1860e2490494f3f50a1be8404d1`。单代理审计，对象为本轮供应链恢复、3份旧Windows测试、Mac安全预览补测、输入助手及收口声明。以前轮报告、执行清单和实际文件为输入，重新运行验证，不沿用旧通过数作为本次证据。
 
 **结论：主包F5供应链与干净恢复结论成立，3份Mac适配及安全预览断言通过；未发现本范围新增P0/P1产品回归。但发现1项P2测试覆盖与状态分类遗漏，故不能沿用“本轮无新增P1/P2、两项跳过受2.0.17缺件阻塞”的完整结论。** 正式主包仍为905项、903通过、2跳过；本次独立探针证明这两项合同可在Mac执行，未修改正式测试来消除跳过。
 
@@ -10,9 +10,9 @@
 
 ### A1 / P2：两项可独立运行的合同仍被旧路径跳过，误列为恢复件阻塞
 
-位置：[native-offline-runtime.test.mjs:13](/Users/tinadong7036/Documents/开发项目/dsh-lab/packages/oasis-professional-service/test/native-offline-runtime.test.mjs:13)及同文件23行。
+位置：[native-offline-runtime.test.mjs:13](../../packages/oasis-professional-service/test/native-offline-runtime.test.mjs#L13)及同文件23行。
 
-两项测试都用 `.dsh-test/stage2-desktop` 是否存在决定skip，并在执行体中继续使用这个Windows阶段路径；而当前Mac产品环境判定的明确允许路径为 `.dsh-test/mac-dev/home`，见[unified-fixture-environment.js:9](/Users/tinadong7036/Documents/开发项目/dsh-lab/packages/oasis-professional-service/src/unified-fixture-environment.js:9)。恢复旧目录既不是执行这两个测试的必要条件，也不能直接满足当前Mac环境判定。
+两项测试都用 `.dsh-test/stage2-desktop` 是否存在决定skip，并在执行体中继续使用这个Windows阶段路径；而当前Mac产品环境判定的明确允许路径为 `.dsh-test/mac-dev/home`，见[unified-fixture-environment.js:9](../../packages/oasis-professional-service/src/unified-fixture-environment.js#L9)。恢复旧目录既不是执行这两个测试的必要条件，也不能直接满足当前Mac环境判定。
 
 第一项只核对精确隔离Home和三个开关组合，第二项只导入Host模块并读取四项inject声明。它们不启动应用，不执行插件apply，也不调用真实原生服务。因此前轮收口末段和当前状态中“2项stage2真实离线运行材料仍跳过”的说法不成立。这是正式覆盖遗漏和阻塞分类错误，不是已经复现的生产运行故障。
 
@@ -58,7 +58,7 @@
 
 ## 四 仍受2.0.17恢复件缺失影响的事项
 
-本次只读确认：指定旧恢复路径 `/Users/tinadong7036/.Trash/dsh-lab-stage0-20261013/01-desktop-2.0.17` 不存在；计划旁置路径 `.local/runtime/desktop-2.0.17/DSH Desktop.app` 不存在；当前签名应用Info.plist为2.0.18。没有按目录相似度/版本排序另选恢复件，两种check仍拒绝漂移。剩余事项如下：
+本次只读确认：指定旧恢复路径 `$HOME/.Trash/dsh-lab-stage0-20261013/01-desktop-2.0.17` 不存在；计划旁置路径 `.local/runtime/desktop-2.0.17/DSH Desktop.app` 不存在；当前签名应用Info.plist为2.0.18。没有按目录相似度/版本排序另选恢复件，两种check仍拒绝漂移。剩余事项如下：
 
 | 剩余事项 | 恢复件的必要作用与后续门槛 |
 | --- | --- |

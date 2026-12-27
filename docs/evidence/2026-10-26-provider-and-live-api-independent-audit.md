@@ -8,7 +8,7 @@
 
 ## 1. 冻结对象与时点
 
-根`/Users/tinadong7036/Documents/开发项目/DSH-Oasis`，分支`mac/continuity-v2`，HEAD `035fe82b3f97b983bb561fbefff9ae1ea9d42862`。首次provider/调用前材料读取为11:41:24.285744Z；真实校准包读取为11:55:15.039301Z；最终修订/恢复材料读取为12:11:19.770321Z。以下路径相对`docs/evidence/`，hash只绑定对应字节，不替代权限或当前远端状态。
+根`$HOME/Documents/开发项目/DSH-Oasis`，分支`mac/continuity-v2`，HEAD `035fe82b3f97b983bb561fbefff9ae1ea9d42862`。首次provider/调用前材料读取为11:41:24.285744Z；真实校准包读取为11:55:15.039301Z；最终修订/恢复材料读取为12:11:19.770321Z。以下路径相对`docs/evidence/`，hash只绑定对应字节，不替代权限或当前远端状态。
 
 | 对象 | 字节 | SHA-256 |
 |---|---:|---|

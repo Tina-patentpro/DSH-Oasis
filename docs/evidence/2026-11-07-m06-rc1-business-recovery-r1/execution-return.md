@@ -6,7 +6,7 @@
 
 **方案所选的公共服务→实际安装Domain/JSON→修订再审/无覆盖保存→独立SDK进程冷重读及直接负例限定通过。**
 
-新根为`/Users/tinadong7036/Documents/开发项目/DSH-Oasis/.dsh-test/m06-rc1-business-recovery-offline-20261107-r1`。业务包0.1.0-rc.1、原123成员归档a7cf9a5d与bundle061d3e6e保持；固定Desktop2.0.17／DSH0.2.0-rc.2／Sidebar0.24.1／Cordis4.0.4／Node24.21.0／pnpm11.8.0和checkpoint3未升级。
+新根为`$HOME/Documents/开发项目/DSH-Oasis/.dsh-test/m06-rc1-business-recovery-offline-20261107-r1`。业务包0.1.0-rc.1、原123成员归档a7cf9a5d与bundle061d3e6e保持；固定Desktop2.0.17／DSH0.2.0-rc.2／Sidebar0.24.1／Cordis4.0.4／Node24.21.0／pnpm11.8.0和checkpoint3未升级。
 
 | 步骤 | 实际操作/结论 | 具名证据 |
 |---|---|---|

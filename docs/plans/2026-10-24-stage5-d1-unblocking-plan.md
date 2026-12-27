@@ -20,7 +20,7 @@ U0为COMPLETE_WITH_BLOCKERS：开发运行时/四候选370文件/ABI/已见许�
 
 # 阶段5下一批：D1-U0解阻材料与准入决策计划
 
-2026-10-24，Asia/Shanghai。项目`/Users/tinadong7036/Documents/开发项目/dsh-lab`，分支`mac/continuity-v2`，HEAD `035fe82b3f97b983bb561fbefff9ae1ea9d42862`；后续类型修复与复审仍有未提交内容，必须保留。
+2026-10-24，Asia/Shanghai。项目`$HOME/Documents/开发项目/dsh-lab`，分支`mac/continuity-v2`，HEAD `035fe82b3f97b983bb561fbefff9ae1ea9d42862`；后续类型修复与复审仍有未提交内容，必须保留。
 
 > **For agentic workers:** 后续收到执行指令时使用superpowers:executing-plans按任务推进，并在结论前使用verification-before-completion。本计划当前只完成编制与自审；下一批仅指U0，未启动U0/U1/D1，不安装、物化或修改产品接线，不启动Desktop/实际DSH或新增真实模型/API调用。已撤销的旧AGENTS指令不由本计划恢复。
 

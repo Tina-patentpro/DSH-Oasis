@@ -93,8 +93,8 @@ PREP2冻结清单原始SHA256：`9e64932fd76e4b1d454753bd468d75f362b25cd8977297f
 
 | 子范围 | 复用路径／实际改点 | 验收出口 |
 |---|---|---|
-| 本地工作流设计 | 原P2所列`/Users/tinadong7036/Documents/开发项目/2、工作流设计/1、专利工作流/Flow-2-6-权利要求初稿/`；须任务3的相应源准入 | 实际新YML／Nodebook／提示／Schema另版，来源ID／anchor可追踪、核心缺失只降级并保留警示；真实节点ID／hash与白名单差异齐全。静态先交，不等自身实例运行 |
-| 后台隔离mock | 复用`/Users/tinadong7036/Documents/开发项目/绿洲慧写-后台4.0/.local/fast39-shared-api-task0-20261105`；tests与source同级 | 解析前取得同次响应字节收据，六输出保全且legacy_result／原扣费保存／队列行为不变；实际改后函数与fake依赖证据、目标Python兼容分列，不连DB／真实HTTP |
+| 本地工作流设计 | 原P2所列`$HOME/Documents/开发项目/2、工作流设计/1、专利工作流/Flow-2-6-权利要求初稿/`；须任务3的相应源准入 | 实际新YML／Nodebook／提示／Schema另版，来源ID／anchor可追踪、核心缺失只降级并保留警示；真实节点ID／hash与白名单差异齐全。静态先交，不等自身实例运行 |
+| 后台隔离mock | 复用`$HOME/Documents/开发项目/绿洲慧写-后台4.0/.local/fast39-shared-api-task0-20261105`；tests与source同级 | 解析前取得同次响应字节收据，六输出保全且legacy_result／原扣费保存／队列行为不变；实际改后函数与fake依赖证据、目标Python兼容分列，不连DB／真实HTTP |
 | DSH结果保全 | 原P4的`oasis-api-contract.js`、`oasis-remote-service.js`、`workbench-contract.js`及拟增`m06-fast39-result.js`／`m06-fast39-contract.js` | transport→adapter→存储／重读不丢质量／来源／警示；旧数据、容量、权限、迟到、UNKNOWN行为有定向证据，不截断原文或重算旧hash |
 
 - [ ] 各自先写能检出原缺陷的负例，再最小修复和受影响回归；新增实现不以参考Schema通过代验。

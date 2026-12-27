@@ -4,9 +4,9 @@
 
 ## 根因已定位：两个独立Profile
 
-用户报告模型已配置，有本轮直接证据支持。日常 `/Users/tinadong7036/Applications/DSH Desktop.app` 为Desktop2.0.18／DSH0.2.1-rc.2，端口43120；原生模型页明确显示DeepSeek“API密钥已配置”。其home `/Users/tinadong7036/.dsh` 的凭据文档存在 `DEEPSEEK_API_KEY` 引用；仅检查文档结构、引用名和模型覆盖项，没有输出、提取或传递密钥值，也没有调用其resolve。
+用户报告模型已配置，有本轮直接证据支持。日常 `$HOME/Applications/DSH Desktop.app` 为Desktop2.0.18／DSH0.2.1-rc.2，端口43120；原生模型页明确显示DeepSeek“API密钥已配置”。其home `$HOME/.dsh` 的凭据文档存在 `DEEPSEEK_API_KEY` 引用；仅检查文档结构、引用名和模型覆盖项，没有输出、提取或传递密钥值，也没有调用其resolve。
 
-校准实际由另一个Desktop2.0.17／DSH0.2.0-rc.2执行，端口57607，home为 `/Users/tinadong7036/Documents/开发项目/DSH-Oasis/.dsh-test/m06-live-20261030-r2/home`。其公开SDK元数据只登记DeepSeek官方提供方，声明引用 `DEEPSEEK_API_KEY`；该引用及设置页惯例 `DEEPSEEK_OFFICIAL_API_KEY` 的describe均为configured=false。其凭据文档只含本机浏览器连接与绿洲账户两条记录，没有模型引用。启动进程也未继承这两项环境引用。
+校准实际由另一个Desktop2.0.17／DSH0.2.0-rc.2执行，端口57607，home为 `$HOME/Documents/开发项目/DSH-Oasis/.dsh-test/m06-live-20261030-r2/home`。其公开SDK元数据只登记DeepSeek官方提供方，声明引用 `DEEPSEEK_API_KEY`；该引用及设置页惯例 `DEEPSEEK_OFFICIAL_API_KEY` 的describe均为configured=false。其凭据文档只含本机浏览器连接与绿洲账户两条记录，没有模型引用。启动进程也未继承这两项环境引用。
 
 因此本轮没有发现“同一Profile已有模型密钥但适配器引用错名”的证据；实际差异是日常已配置的凭据尚未授权给独立候选。不能再把这个候选的局部状态解释为用户没有配置模型，也不需要重填日常模型。
 
@@ -26,4 +26,4 @@
 
 这一步会新增隔离候选对日常已保存密钥的访问，需要明确的跨Profile范围决定，不能把本轮只读核验自行扩大为凭据复制。已通过本会话提出该单项确认；当前尚未复制，不要求用户再次输入密钥，也不要求Dify/后台登录。原run `v340-1e49d8b0-1f88-4b09-9730-29dd97b50ded` 保留failed／EXECUTION_FAILED，不追认旧错误原因或费用；项目302已有保存/恢复结论保持。真实本地文字闭环、Fast39校准、双来源/G0及发布仍未关闭。
 
-私有证据根：`/Users/tinadong7036/Documents/开发项目/DSH-Oasis/.local/m06-credential-reference-20261030/`。其中 `native-metadata.json`、`credential-key-names.json`、`daily-reference-metadata.json`、`daily-configured-ax.txt`、`daily-configured.png`、`restoration-receipt.json` 和 `restored-run/native-candidate.json` 分别绑定实际观察与恢复；不进入分发或提交。
+私有证据根：`$HOME/Documents/开发项目/DSH-Oasis/.local/m06-credential-reference-20261030/`。其中 `native-metadata.json`、`credential-key-names.json`、`daily-reference-metadata.json`、`daily-configured-ax.txt`、`daily-configured.png`、`restoration-receipt.json` 和 `restored-run/native-candidate.json` 分别绑定实际观察与恢复；不进入分发或提交。

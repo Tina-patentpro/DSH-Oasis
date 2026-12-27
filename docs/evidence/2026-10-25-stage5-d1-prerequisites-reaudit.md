@@ -6,7 +6,7 @@
 
 ## 1. 复审基线与证据
 
-逻辑`/Users/tinadong7036/Documents/开发项目/dsh-lab`链接实际`/Users/tinadong7036/Documents/开发项目/DSH-Oasis`，git顶层同实际根，分支mac/continuity-v2，HEAD `035fe82b3f97b983bb561fbefff9ae1ea9d42862`。复审前冻结3446个受控/非忽略文件及前批29份私有记录，保全当前全部未提交成果。
+逻辑`$HOME/Documents/开发项目/dsh-lab`链接实际`$HOME/Documents/开发项目/DSH-Oasis`，git顶层同实际根，分支mac/continuity-v2，HEAD `035fe82b3f97b983bb561fbefff9ae1ea9d42862`。复审前冻结3446个受控/非忽略文件及前批29份私有记录，保全当前全部未提交成果。
 
 输入为[部署材料新增记录](../business-baseline/v340-material-extraction-deployment.md)、[逐格式清单](2026-10-25-stage5-d1-unblocking-checklist.md)、[材料批收口](2026-10-25-stage5-d1-prerequisites-closeout.md)及其六份前缀/原文备份、用户决定记录、构建/许可/源码记录和验证摘要；对照[补件计划](../plans/2026-10-25-stage5-d1-prerequisite-materials-plan.md)、[冻结合同](../business-baseline/v340-material-extraction-contract.md)、[U0关口计划](../plans/2026-10-24-stage5-d1-unblocking-plan.md)与[D1接线计划](../plans/2026-10-23-stage5-d1-material-extraction-plan.md)。
 

@@ -21,7 +21,7 @@
 
 从保留6f2f实际包旁置装配，离线npm pack、禁生命周期脚本，不安装/下载依赖。最终内部归档为：
 
-`/Users/tinadong7036/Documents/开发项目/DSH-Oasis/.local/fast39-dsh-persistence-package-20261106-r2/archive/oasis-professional-service-0.0.1.tgz`
+`$HOME/Documents/开发项目/DSH-Oasis/.local/fast39-dsh-persistence-package-20261106-r2/archive/oasis-professional-service-0.0.1.tgz`
 
 SHA256 **`d80df043641a0e0785c91cb6e1fd589ae4f6005f8dc3625d62029c6c05c2adff`**，137个实际成员；较6f2f共9项新增/变更（7源码、2构建产物，其中3源码新增），其余原件/业务资源/pin/通知保持。原0.0.1/private=true元数据与许可未正式采用状态不变，不是正式发行包。
 

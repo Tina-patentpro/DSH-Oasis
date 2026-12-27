@@ -34,7 +34,7 @@
 |---|---|
 | 公开候选 | oasis-professional-service 0.1.0-rc.1，private，123成员；归档SHA256 `a7cf9a5dd59db1da2c7fe34fb4eac413c3dbb0d2baad7ab88147c7bfaab63bc3` |
 | 已验安装bundle | `061d3e6eb6dafb6183f0f1b3e85255010ddc741360913db997f93b17df701c9c` |
-| 已验隔离根 | `/Users/tinadong7036/Documents/开发项目/DSH-Oasis/.dsh-test/m06-public-installed-20261107-r1` |
+| 已验隔离根 | `$HOME/Documents/开发项目/DSH-Oasis/.dsh-test/m06-public-installed-20261107-r1` |
 | 公开资源 | `0.1.3-public.1`；容器e06aa152、manifest254a685f；业务协议仍M06 0.1.3/V3.4.0 |
 | 本次已验证入口 | `./m06-controlled-host-013`；默认及其他入口不据此宣布可用，缺旧资源准确拒绝 |
 | 旧134／140成员组合 | 1c5b／6f2f和7aca／5160原安装及证据保持；内部Fast39 d2b9候选另列，未装入本组合 |

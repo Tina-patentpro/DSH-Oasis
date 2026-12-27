@@ -2,7 +2,7 @@
 
 2026-11-11，Asia/Shanghai。编制者为接口标准专项牵头 Codex。材料状态为**可交审**，拟执行的审核、保存与引用组合为 **UNBOUND**。所列历史运行身份取自 R7-02 回执。提供与消费职责的本轮技术意见均待具名返回。
 
-原工作包为 DS-02/04/05 提供职责和 DS-03/04/05 消费职责，双方均属于 DSH-Oasis。原合同为 IC-ARTIFACT §3 文件交付及 Host 职责，清点边为 ARTIFACT-7。现行草案 V0.3 的原字节 SHA256 为 `35382445972163d35541920dbce6df6037a3948b22516a7c783da2d2e23a8b29`，试填为 `repair-trials-v0.3.md`。原映射中合同 SHA256 `2f04f96b62610e80563ebbb7769726694ce3687d8d6fd4f4ba111dc8a809b67b` 按其成文时点保留，当前合同与本包身份另列于本轮预检和绑定记录。 [专项计划](/Users/tinadong7036/Documents/开发项目/docs/superpowers/plans/2026-11-10-interface-standards-followup-plan.md) · [原逐边映射](/Users/tinadong7036/Documents/开发项目/docs/coordination/interfaces/2026-10-28-interface-static-review-v0.3.json) · [本轮预检](/Users/tinadong7036/Documents/开发项目/docs/coordination/execution/2026-11-11-interface-r02-first-batch/execution-preflight.json)
+原工作包为 DS-02/04/05 提供职责和 DS-03/04/05 消费职责，双方均属于 DSH-Oasis。原合同为 IC-ARTIFACT §3 文件交付及 Host 职责，清点边为 ARTIFACT-7。现行草案 V0.3 的原字节 SHA256 为 `35382445972163d35541920dbce6df6037a3948b22516a7c783da2d2e23a8b29`，试填为 `repair-trials-v0.3.md`。原映射中合同 SHA256 `2f04f96b62610e80563ebbb7769726694ce3687d8d6fd4f4ba111dc8a809b67b` 按其成文时点保留，当前合同与本包身份另列于本轮预检和绑定记录。 专项计划（原本机文件 `$HOME/Documents/开发项目/docs/superpowers/plans/2026-11-10-interface-standards-followup-plan.md`） · 原逐边映射（原本机文件 `$HOME/Documents/开发项目/docs/coordination/interfaces/2026-10-28-interface-static-review-v0.3.json`） · 本轮预检（原本机文件 `$HOME/Documents/开发项目/docs/coordination/execution/2026-11-11-interface-r02-first-batch/execution-preflight.json`）
 
 ## 拟用对象与已取得身份
 
@@ -22,7 +22,7 @@
 | 拟消费 Host／当前 Workspace 状态 | UNBOUND | DSH 提供职责在实际采用前核安装、Workspace、当前 revision、资源与正文版本 |
 | 保存目标／文件生命周期／权限及确认 | UNBOUND | DSH 消费职责在写入前核实际项目根、目标路径、文件新旧、权限、确认及同名情况 |
 
-以上来源为原预检、派发回执、结果合同和收尾核验。本轮只读这些文档身份和相关字段，原正文及业务存储仍由 DSH 按原权限保管。实际扣费金额沿原未知值，原真实调用余额为0。 [R7-02 回执](/Users/tinadong7036/Documents/开发项目/DSH-Oasis/docs/evidence/2026-11-10-r7-02-live-16384-r1/execution-return.md) · [派发身份](/Users/tinadong7036/Documents/开发项目/DSH-Oasis/docs/evidence/2026-11-10-r7-02-live-16384-r1/dispatch-receipt.json) · [结果核验](/Users/tinadong7036/Documents/开发项目/DSH-Oasis/docs/evidence/2026-11-10-r7-02-live-16384-r1/result-contract-verification.json)
+以上来源为原预检、派发回执、结果合同和收尾核验。本轮只读这些文档身份和相关字段，原正文及业务存储仍由 DSH 按原权限保管。实际扣费金额沿原未知值，原真实调用余额为0。 [R7-02 回执](../2026-11-10-r7-02-live-16384-r1/execution-return.md) · [派发身份](../2026-11-10-r7-02-live-16384-r1/dispatch-receipt.json) · [结果核验](../2026-11-10-r7-02-live-16384-r1/result-contract-verification.json)
 
 ## 要求、原试填与本用途判据
 
@@ -39,7 +39,7 @@
 | AR-REQ09／AR-T09 | 普通引用须有准确文件/审核版本与权限，只准备资料或未发送的对话草稿。自动发送或由引用触发费用即不符合。 | 普通引用和安全打开待 R7-03 证据 |
 | AR-REQ10／AR-T10 | U1/D1、Host、工程、专业、用户与发布按各自范围给证据。将本包或旧静态 PASS 用作原门关闭即不符合。 | 本包限文档交审，原 R01 结项与本轮拟采用分别引用 |
 
-原试填全文、逐边预期和失败判据保持原引用。机器绑定记录按 ARTIFACT-7 保留十项原映射及本次用途状态。 [IC-ARTIFACT V0.3](/Users/tinadong7036/Documents/开发项目/docs/coordination/interfaces/IC-ARTIFACT-v0.3.md) · [原试填](/Users/tinadong7036/Documents/开发项目/docs/coordination/interfaces/examples/IC-ARTIFACT/repair-trials-v0.3.md) · [本轮绑定](/Users/tinadong7036/Documents/开发项目/docs/coordination/execution/2026-11-11-interface-r02-first-batch/bindings.json)
+原试填全文、逐边预期和失败判据保持原引用。机器绑定记录按 ARTIFACT-7 保留十项原映射及本次用途状态。 IC-ARTIFACT V0.3（原本机文件 `$HOME/Documents/开发项目/docs/coordination/interfaces/IC-ARTIFACT-v0.3.md`） · 原试填（原本机文件 `$HOME/Documents/开发项目/docs/coordination/interfaces/examples/IC-ARTIFACT/repair-trials-v0.3.md`） · 本轮绑定（原本机文件 `$HOME/Documents/开发项目/docs/coordination/execution/2026-11-11-interface-r02-first-batch/bindings.json`）
 
 ## 缺件、责任和最晚消费点
 
@@ -52,4 +52,4 @@
 | R7-03 未提交编辑稿恢复 | 已单列，已保存版本与对话草稿各有自身证据 | 原本地测试范围内固定一次正常重启、编辑 revision、归属和审核状态的恢复回执 |
 | 专业／用户接受 | 当前正文仍待审核 | 原具名专业审阅者和用户分别对准确版本、保留警示作结论 |
 
-本轮编制者仅形成上述材料。两个技术职责的本轮返回身份、返回轮次、意见原件和结论均待取得。R7-03 可沿其原授权独立形成证据，再补入本包。 [R7-03 原计划](/Users/tinadong7036/Documents/开发项目/DSH-Oasis/docs/plans/2026-11-08-project-summary-and-next-plan-r7.md) · [R01 原结项](/Users/tinadong7036/Documents/开发项目/docs/coordination/execution/2026-10-30-interface-stage1-closeout/closeout.md)
+本轮编制者仅形成上述材料。两个技术职责的本轮返回身份、返回轮次、意见原件和结论均待取得。R7-03 可沿其原授权独立形成证据，再补入本包。 [R7-03 原计划](../../plans/2026-11-08-project-summary-and-next-plan-r7.md) · R01 原结项（原本机文件 `$HOME/Documents/开发项目/docs/coordination/execution/2026-10-30-interface-stage1-closeout/closeout.md`）

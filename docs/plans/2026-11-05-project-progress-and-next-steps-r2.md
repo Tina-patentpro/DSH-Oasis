@@ -66,7 +66,7 @@
 
 ### P2 Dify本地静态提案 接续原F1／F2
 
-**前置：** P0受影响源准入及准确A实施授权。文件、逻辑ABI及范围以R3／C4为准，不在此重订合同。源根为`/Users/tinadong7036/Documents/开发项目/2、工作流设计`，仅拟排他新建：
+**前置：** P0受影响源准入及准确A实施授权。文件、逻辑ABI及范围以R3／C4为准，不在此重订合同。源根为`$HOME/Documents/开发项目/2、工作流设计`，仅拟排他新建：
 
 - `1、专利工作流/Flow-2-6-权利要求初稿/YML/flow-2-6-权利要求初稿-V0.1.0.yml`；
 - 同Flow的`nodebook/flow-2-6-V0.1.0-code.py`、`flow-2-6-V0.1.0-prompts.md`、`flow-2-6-V0.1.0-schema.json`；
@@ -82,7 +82,7 @@
 
 **前置：** C4／LA不变、明确后台实施范围、准确函数／依赖／夹具及测试环境绑定。无需先付费得到新结果，也不把P0源登记问题设为纯后台mock的统一前置。
 
-**准确路径：** 复用`/Users/tinadong7036/Documents/开发项目/绿洲慧写-后台4.0/.local/fast39-shared-api-task0-20261105`。测试是其`tests/test_fast39_result_contract.py`，**与source同级的tests**，不是source/tests；未来helper为`source/app/services/fast39_result_contract.py`。两文件当前均未创建。实际改点沿其`source/app/api/v1/apiconfig.py`、`source/app/services/apiconfig_services.py`、`source/app/services/workflow_service.py`和原详情返回Schema，以C4 ABI为准。
+**准确路径：** 复用`$HOME/Documents/开发项目/绿洲慧写-后台4.0/.local/fast39-shared-api-task0-20261105`。测试是其`tests/test_fast39_result_contract.py`，**与source同级的tests**，不是source/tests；未来helper为`source/app/services/fast39_result_contract.py`。两文件当前均未创建。实际改点沿其`source/app/api/v1/apiconfig.py`、`source/app/services/apiconfig_services.py`、`source/app/services/workflow_service.py`和原详情返回Schema，以C4 ABI为准。
 
 - [ ] 用真实函数体与fake依赖复现丢结构化结果，确认旧实现负例；不导入真实app／HTTP／DB，不执行真实扣费任务。
 - [ ] 按C4在同次响应解析前采字节收据，原JSON成功解析后组装WorkflowServiceResult；保留legacy_result、旧answer_text／file_url及非增强／原解析失败分支，不增加Dify请求、保存扣费或排队次数。

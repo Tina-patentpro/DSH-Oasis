@@ -12,11 +12,11 @@
 
 ## 范围与全局约束
 
-- 根目录为 `/Users/tinadong7036/Documents/开发项目/dsh-lab`，沿用 `mac/continuity-v2`；计划起点HEAD为 `84c0cc5bd103a1860e2490494f3f50a1be8404d1`。复用现有工作区，不另建分支或子代理。
+- 根目录为 `$HOME/Documents/开发项目/dsh-lab`，沿用 `mac/continuity-v2`；计划起点HEAD为 `84c0cc5bd103a1860e2490494f3f50a1be8404d1`。复用现有工作区，不另建分支或子代理。
 - 本次方案覆盖5项审计问题；不将阶段4其余卡片布局、版本改名/删除、对话完善、智能完善及升级入口一并算作本修复完成。它们继续留在阶段4实施范围。
 - 2026-10-21已批准A1–E2共15张、此前13张基准均保持原件及原批准。修复沿用已确认语义；若需要新增或重大改变界面，先形成具体差异再按项目规则确认。
 - 保全已有未提交设计/状态、9个运行、两来源原稿与人工修订、全部旧审核/保存记录和失败证据。旧unknown不得重判、清锁或通过复制任务规避保护。
-- 不覆盖 `/Users/tinadong7036/Applications/DSH Desktop.app`、日常Profile或现有认证；应用恢复采用旁置目录。恢复包不能只凭版本号或最高文件名选取。
+- 不覆盖 `$HOME/Applications/DSH Desktop.app`、日常Profile或现有认证；应用恢复采用旁置目录。恢复包不能只凭版本号或最高文件名选取。
 - 不恢复取消的G-SKILL保密门禁；凭据、项目归属、费用确认、安全预览、原生草稿保全及无覆盖写回继续有效。
 - 旧模型/API预算已消费；本计划无须新真实生成即可完成代码修复与合成验收。任何新的真实调用须另有明确预算，不因“执行修复计划”自动新增。
 - 新鲜Desktop操作是独立运行验收项：F1通过、精确固定候选装配后再执行；不以旧GUI、`--check`或组件夹具替代。
@@ -61,10 +61,10 @@
 
 **关联：** F1。修改范围为必要的 `scripts/macos-development-launch.mjs`、`tests/macos-development-launch.test.mjs`、`docs/development-layout.md`及忽略的本地准入；不改签名应用内部内容。
 
-**已知材料缺口：** `.local/stage0-20261013/cleanup-manifest.json` 曾记录2.0.17展开件移入 `/Users/tinadong7036/.Trash/dsh-lab-stage0-20261013/01-desktop-2.0.17`；本次计划只读核对，该路径已不存在。不能将清单存在当作恢复件存在。
+**已知材料缺口：** `.local/stage0-20261013/cleanup-manifest.json` 曾记录2.0.17展开件移入 `$HOME/.Trash/dsh-lab-stage0-20261013/01-desktop-2.0.17`；本次计划只读核对，该路径已不存在。不能将清单存在当作恢复件存在。
 
 - [ ] 根据原安装/交接清单定位指定2.0.17分发包、原始SHA256及签名来源；逐项核验原件。不从目录排序推断，不把2.0.18当作替代。缺失则将“指定2.0.17原件和可核验来源”列为材料阻塞。
-- [ ] 在不覆盖现应用的前提下，拟将核验通过的原件恢复到 `/Users/tinadong7036/Documents/开发项目/dsh-lab/.local/runtime/desktop-2.0.17/DSH Desktop.app`；目标必须是新建目录，已存在时先核对归属，不能强制覆盖。
+- [ ] 在不覆盖现应用的前提下，拟将核验通过的原件恢复到 `$HOME/Documents/开发项目/dsh-lab/.local/runtime/desktop-2.0.17/DSH Desktop.app`；目标必须是新建目录，已存在时先核对归属，不能强制覆盖。
 - [ ] 增补启动合同：应用真实版本与候选一致；更新器/另一应用替换该路径后，任一受控pin漂移或缺文件均在spawn前拒绝。旁置恢复失败不得修改旧准入。
 - [ ] 先运行新增定向合同确认失败，再只按核验原件更新本地app路径及对应文件路径；内容hash应与原2.0.17输入一致。若原件内容不一致，停止并解释差异，不直接改成新hash。
 - [ ] 两种 `--check` 分别验证；检查通过后仍只标记准入通过。修复后Desktop运行保留到R6执行门槛，不在本步骤新增真实调用。
@@ -94,7 +94,7 @@ tools/bin/node scripts/macos-development-launch.mjs --check --real-acceptance
 - [x] 运行以下定向组；记录红/绿命令、退出码和调用计数。本轮替身外部请求数必须为0，旧真实unknown不迁移、不回填。
 
 ```zsh
-cd /Users/tinadong7036/Documents/开发项目/dsh-lab/packages/oasis-professional-service
+cd $HOME/Documents/开发项目/dsh-lab/packages/oasis-professional-service
 ../../tools/bin/node --test test/dsh-generation-adapter.test.mjs test/dsh-stream-lifecycle.test.mjs test/local-generation-service.test.mjs
 ```
 

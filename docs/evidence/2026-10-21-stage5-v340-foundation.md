@@ -1,6 +1,6 @@
 # 阶段5 V3.4.0首批实施与验证
 
-日期：2026-10-21，Asia/Shanghai。用户明确“绑定绿洲工作台 dsh-lab，执行阶段5”。聊天已绑定DSH-Oasis项目。开发根目录 `/Users/tinadong7036/Documents/开发项目/dsh-lab`，分支 `mac/continuity-v2`，起点HEAD `84c0cc5bd103a1860e2490494f3f50a1be8404d1`。
+日期：2026-10-21，Asia/Shanghai。用户明确“绑定绿洲工作台 dsh-lab，执行阶段5”。聊天已绑定DSH-Oasis项目。开发根目录 `$HOME/Documents/开发项目/dsh-lab`，分支 `mac/continuity-v2`，起点HEAD `84c0cc5bd103a1860e2490494f3f50a1be8404d1`。
 
 **结论：公共合同、14节点目录、确定性累计组装和Host只读准备入口已实施并通过本批检查；阶段5整体尚未完成。没有把目录/合成文件当成14节点真实生成验收。**
 

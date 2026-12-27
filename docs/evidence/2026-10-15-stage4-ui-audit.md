@@ -15,8 +15,8 @@
 
 修订样品：
 
-- [双栏UI-4.2](/Users/tinadong7036/Documents/开发项目/dsh-lab/output/ui-concepts/stage4-20261015-ui4.2/wide-no-workspace-settings.png)
-- [窄栏UI-4.2](/Users/tinadong7036/Documents/开发项目/dsh-lab/output/ui-concepts/stage4-20261015-ui4.2/narrow-no-workspace-settings.png)
+- [双栏UI-4.2](../../output/ui-concepts/stage4-20261015-ui4.2/wide-no-workspace-settings.png)
+- [窄栏UI-4.2](../../output/ui-concepts/stage4-20261015-ui4.2/narrow-no-workspace-settings.png)
 
 下方UI-4.1及设置栏补充是过程记录，凡与本节冲突的提议均已撤回；第3种设置展开样品不作为后续方向。具体UI-4.2实施仍待样品确认。
 
@@ -101,52 +101,52 @@ F1–F5优先解决操作理解与可见性。F3不是本轮新误审核复现�
 
 输入/来源锁定和查看原运行仍在；重复大按钮层级及小字提示有改进空间。
 
-![1 未决输入](/Users/tinadong7036/Documents/开发项目/dsh-lab/.local/stage4-ui-20261015/01-workspace-a-unresolved.jpg)
+1 未决输入（原本机图片 `$HOME/Documents/开发项目/dsh-lab/.local/stage4-ui-20261015/01-workspace-a-unresolved.jpg`）
 
 ### 2. 未决结果与版本导航
 
 未知说明准确；版本按钮没有明显当前版本样式，也没有来源/审核状态。
 
-![2 未决结果](/Users/tinadong7036/Documents/开发项目/dsh-lab/.local/stage4-ui-20261015/02-unresolved-result.jpg)
+2 未决结果（原本机图片 `$HOME/Documents/开发项目/dsh-lab/.local/stage4-ui-20261015/02-unresolved-result.jpg`）
 
 ### 3. 宽栏本地长文顶部
 
 同页双栏可用，长文先展示完整内部信息，操作尚在全文之后。
 
-![3 长文顶部](/Users/tinadong7036/Documents/开发项目/dsh-lab/.local/stage4-ui-20261015/06-wide-local-result.jpg)
+3 长文顶部（原本机图片 `$HOME/Documents/开发项目/dsh-lab/.local/stage4-ui-20261015/06-wide-local-result.jpg`）
 
 ### 4. 长文滚到操作区
 
 审核/引用/保存终于可见；任务头和输入区随共同滚动离开，左栏留白。
 
-![4 长文底部](/Users/tinadong7036/Documents/开发项目/dsh-lab/.local/stage4-ui-20261015/07-long-result-scroll.jpg)
+4 长文底部（原本机图片 `$HOME/Documents/开发项目/dsh-lab/.local/stage4-ui-20261015/07-long-result-scroll.jpg`）
 
 ### 5. 查看API修订版
 
 结果注明专业API及已审核，顶部仍选择本地Skills，缺少两者作用的区分。
 
-![5 API宽栏](/Users/tinadong7036/Documents/开发项目/dsh-lab/.local/stage4-ui-20261015/08-api-version-wide.jpg)
+5 API宽栏（原本机图片 `$HOME/Documents/开发项目/dsh-lab/.local/stage4-ui-20261015/08-api-version-wide.jpg`）
 
 ### 6. 恢复窄栏
 
 输入/结果切换恢复，正文安全纯文本；操作仍位于正文之后。
 
-![6 API窄栏](/Users/tinadong7036/Documents/开发项目/dsh-lab/.local/stage4-ui-20261015/09-api-version-narrow.jpg)
+6 API窄栏（原本机图片 `$HOME/Documents/开发项目/dsh-lab/.local/stage4-ui-20261015/09-api-version-narrow.jpg`）
 
 ### 7. 版本键盘焦点
 
 Tab后版本3有蓝色焦点，仍展示版本2的API正文；随后Enter成功切换，焦点与选中状态需要分别表达。
 
-![7 键盘焦点](/Users/tinadong7036/Documents/开发项目/dsh-lab/.local/stage4-ui-20261015/10-version-keyboard-focus.jpg)
+7 键盘焦点（原本机图片 `$HOME/Documents/开发项目/dsh-lab/.local/stage4-ui-20261015/10-version-keyboard-focus.jpg`）
 
 ### 8. 长文编辑
 
 编辑器可用，编辑中审核/引用/回写禁用；本轮未改正文，随后明确退出编辑。
 
-![8 长文编辑](/Users/tinadong7036/Documents/开发项目/dsh-lab/.local/stage4-ui-20261015/11-long-result-edit.jpg)
+8 长文编辑（原本机图片 `$HOME/Documents/开发项目/dsh-lab/.local/stage4-ui-20261015/11-long-result-edit.jpg`）
 
 ### 9. 专业API共用输入
 
 同一表单；completed历史提示仍出现取消/退款说明，值得按状态整理。随后恢复本地来源及A视图。
 
-![9 API共用输入](/Users/tinadong7036/Documents/开发项目/dsh-lab/.local/stage4-ui-20261015/12-api-shared-input.jpg)
+9 API共用输入（原本机图片 `$HOME/Documents/开发项目/dsh-lab/.local/stage4-ui-20261015/12-api-shared-input.jpg`）

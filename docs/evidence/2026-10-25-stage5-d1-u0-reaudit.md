@@ -6,7 +6,7 @@ U0仍为`COMPLETE_WITH_BLOCKERS`；PDF、DOCX均未达到`READY_FOR_OFFLINE_PROO
 
 ## 1. 复审输入与保全
 
-逻辑根`/Users/tinadong7036/Documents/开发项目/dsh-lab`仍链接实际根`/Users/tinadong7036/Documents/开发项目/DSH-Oasis`，git顶层同实际根；分支`mac/continuity-v2`，HEAD `035fe82b3f97b983bb561fbefff9ae1ea9d42862`。未建/迁移仓库，链接事实不豁免未来Workspace读取授权或A→B→A校验。
+逻辑根`$HOME/Documents/开发项目/dsh-lab`仍链接实际根`$HOME/Documents/开发项目/DSH-Oasis`，git顶层同实际根；分支`mac/continuity-v2`，HEAD `035fe82b3f97b983bb561fbefff9ae1ea9d42862`。未建/迁移仓库，链接事实不豁免未来Workspace读取授权或A→B→A校验。
 
 审阅[部署材料核对](../business-baseline/v340-material-extraction-deployment.md)、[逐格式清单](2026-10-25-stage5-d1-unblocking-checklist.md)、[U0收口](2026-10-25-stage5-d1-u0-closeout.md)，对照[冻结合同](../business-baseline/v340-material-extraction-contract.md)、[D0候选](../business-baseline/v340-material-extraction-candidates.md)、[U0计划](../plans/2026-10-24-stage5-d1-unblocking-plan.md)、[D1接线计划](../plans/2026-10-23-stage5-d1-material-extraction-plan.md)及当前索引。
 

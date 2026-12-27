@@ -18,7 +18,7 @@
 
 ## 新鲜验证与证据
 
-以下私有证据统一位于 `/Users/tinadong7036/Documents/开发项目/DSH-Oasis/.local/m06-nofee-repair-20261030/`，不进入分发；[结构化核验](2026-10-30-m06-nofee-repair-verification.json)记录路径与哈希。
+以下私有证据统一位于 `$HOME/Documents/开发项目/DSH-Oasis/.local/m06-nofee-repair-20261030/`，不进入分发；[结构化核验](2026-10-30-m06-nofee-repair-verification.json)记录路径与哈希。
 
 | 验证 | 本轮结果 |
 | --- | --- |

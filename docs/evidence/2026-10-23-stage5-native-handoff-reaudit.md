@@ -1,6 +1,6 @@
 # 阶段5第1批原生操作接续全面复审
 
-日期：2026-10-23，Asia/Shanghai。项目根目录 `/Users/tinadong7036/Documents/开发项目/dsh-lab`，分支 `mac/continuity-v2`，HEAD `84c0cc5bd103a1860e2490494f3f50a1be8404d1`。
+日期：2026-10-23，Asia/Shanghai。项目根目录 `$HOME/Documents/开发项目/dsh-lab`，分支 `mac/continuity-v2`，HEAD `84c0cc5bd103a1860e2490494f3f50a1be8404d1`。
 
 **结论：发现2项P2，不能确认本批没有遗漏或回归。** 原有正式回归998/998、Mac26/26、配对候选合同9/9及Chrome组件3/3在本轮重新通过；16项私有补充探针11通过、5个业务断言失败，归并为以下2项缺陷。未修改产品源码或正式测试，未修复这两项；原收口报告保留为历史证据，由本报告更新其“未遗留已知P1/P2”结论。
 

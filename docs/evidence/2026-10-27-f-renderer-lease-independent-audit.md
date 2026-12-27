@@ -1,6 +1,6 @@
 # F跨Document租约与固定装配v4独立审计
 
-审计日期：2026-10-27。审计席位：用户指定的GPT6.1 Max独立审计代理，单人完成，未派生代理。工作目录 `/Users/tinadong7036/Documents/开发项目/DSH-Oasis`，zsh。审计只读源码、具名原件及冻结证据，在新系统临时目录运行无网络探针；工作树仅新增本报告。没有启动Desktop、Host、Contender或浏览器，没有执行实际Profile seed/clone、读取或迁移认证、真实上传、原生retry/Send、模型/专业API/费用操作，也没有Git暂存、提交、改HEAD或推送。
+审计日期：2026-10-27。审计席位：用户指定的GPT6.1 Max独立审计代理，单人完成，未派生代理。工作目录 `$HOME/Documents/开发项目/DSH-Oasis`，zsh。审计只读源码、具名原件及冻结证据，在新系统临时目录运行无网络探针；工作树仅新增本报告。没有启动Desktop、Host、Contender或浏览器，没有执行实际Profile seed/clone、读取或迁移认证、真实上传、原生retry/Send、模型/专业API/费用操作，也没有Git暂存、提交、改HEAD或推送。
 
 ## Strengths
 

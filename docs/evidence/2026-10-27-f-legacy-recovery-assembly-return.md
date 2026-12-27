@@ -1,6 +1,6 @@
 # F旧孤立附件归属恢复与开发装配接续返回
 
-日期2026-10-27；zsh；根目录 `/Users/tinadong7036/Documents/开发项目/DSH-Oasis`，分支 `mac/continuity-v2`，HEAD `035fe82b3f97b983bb561fbefff9ae1ea9d42862`。用户本轮要求继续完整F、优先旧孤儿附件/正式装配、保留失败、无新增真实模型/API/费用，结束由GPT6.1 Max独立审计。本返回先冻结待审实现与证据；实际审计结论另报告接续。
+日期2026-10-27；zsh；根目录 `$HOME/Documents/开发项目/DSH-Oasis`，分支 `mac/continuity-v2`，HEAD `035fe82b3f97b983bb561fbefff9ae1ea9d42862`。用户本轮要求继续完整F、优先旧孤儿附件/正式装配、保留失败、无新增真实模型/API/费用，结束由GPT6.1 Max独立审计。本返回先冻结待审实现与证据；实际审计结论另报告接续。
 
 ## 1. 旧附件的准确归属与不可恢复部分
 

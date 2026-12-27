@@ -1,12 +1,12 @@
 # P2修复及全量回归全面复审
 
-日期：2026-10-21。根目录 `/Users/tinadong7036/Documents/开发项目/dsh-lab`，分支 `mac/continuity-v2`，HEAD `84c0cc5bd103a1860e2490494f3f50a1be8404d1`。依据用户本次审计要求，单代理审阅上轮P2修改、全量回归及范围边界，重新执行验证。本次仅审计，不修改产品或正式测试。
+日期：2026-10-21。根目录 `$HOME/Documents/开发项目/dsh-lab`，分支 `mac/continuity-v2`，HEAD `84c0cc5bd103a1860e2490494f3f50a1be8404d1`。依据用户本次审计要求，单代理审阅上轮P2修改、全量回归及范围边界，重新执行验证。本次仅审计，不修改产品或正式测试。
 
 **裁定：A1/P2保持关闭。两项测试确已执行，原断言没有削弱；本审计范围未发现新的遗漏或P1/P2回归。活跃及本次新建干净树均905/905通过、0失败、0跳过；Mac相关26/26通过。此结论不包含Windows实机、当前Desktop安装包、真实生成及发行验收。**
 
 ## 一 两项测试的执行及断言有效性
 
-审阅文件：[native-offline-runtime.test.mjs](/Users/tinadong7036/Documents/开发项目/dsh-lab/packages/oasis-professional-service/test/native-offline-runtime.test.mjs)，重点18行及28行。
+审阅文件：[native-offline-runtime.test.mjs](../../packages/oasis-professional-service/test/native-offline-runtime.test.mjs)，重点18行及28行。
 
 1. 上轮保存的修复前原件与Git HEAD该文件逐字一致，核验了原始比较基准。将原件仅施加声明的改动——删除existsSync导入及两处条件skip、替换两处旧路径、增加批准路径常量和说明——所得文件与当前文件逐字一致，没有其他隐藏修改。
 2. 原四个测试、全部8行assert代码（含四项服务循环）、预期值、服务名称、Host导入及环境变量try/finally恢复均相同。没有包裹在不可达分支、空函数或吞错逻辑中，没有mock产品门禁。
@@ -52,7 +52,7 @@ Mac路径由import.meta.url定位，匹配产品现有精确隔离目录合同�
 | 非文本材料支持 | 明确PDF/DOCX/图片等逐格式合同，实施实际正文解析、来源定位、编码/容量/越界/损坏拒绝及合成材料回归。当前实现只支持UTF-8 md/txt。 | 具体格式和依赖选择按既有范围审阅；不能把哈希登记或文件URL当正文已参与生成。 |
 | 阶段6离线准备及候选差异审阅 | 汇总当前源码、资源、lib与旧准入的差异和待绑定清单；明确可交付范围、包清单/排除项、旧数据兼容与合成迁移、回退说明。 | 源码差异审阅可先做，但不得重算旧pin放行；真实装配、安装升级恢复及发行仍有独立验收条件。 |
 
-依据为[阶段5执行计划](/Users/tinadong7036/Documents/开发项目/dsh-lab/docs/plans/2026-10-21-stage5-v340-expansion.md)、[阶段5首批证据](/Users/tinadong7036/Documents/开发项目/dsh-lab/docs/evidence/2026-10-21-stage5-v340-foundation.md)及[项目路线图](/Users/tinadong7036/Documents/开发项目/dsh-lab/docs/plans/2026-10-13-oasis-development-roadmap.md)。这些事项“不依赖恢复件”不等于“已具备所有业务输入”；实际API证据、新设计、具体解析合同和真实调用预算仍按各自条件处理。本次仅列明，不开始后续开发。
+依据为[阶段5执行计划](../plans/2026-10-21-stage5-v340-expansion.md)、[阶段5首批证据](2026-10-21-stage5-v340-foundation.md)及[项目路线图](../plans/2026-10-13-oasis-development-roadmap.md)。这些事项“不依赖恢复件”不等于“已具备所有业务输入”；实际API证据、新设计、具体解析合同和真实调用预算仍按各自条件处理。本次仅列明，不开始后续开发。
 
 ## 四 继续保留的真实阻塞与审计限制
 
@@ -60,4 +60,4 @@ Mac路径由import.meta.url定位，匹配产品现有精确隔离目录合同�
 
 本次只新增审计报告和状态前置摘要，未修改正式测试、产品、活跃lib/依赖/锁、应用/Profile或准入；未启动Desktop、真实模型/API、认证、上传、发送对话、提交/推送或发布。单代理复审，未声称独立第三方审计；“未发现遗漏或回归”限于本次修复及已执行验证范围，不外推为整个阶段5或产品发行完成。
 
-全部本轮原始证据：`/Users/tinadong7036/Documents/开发项目/dsh-lab/.local/p2-mac-paths-reaudit-20261021/`；前轮修复及失败材料保留原字节。
+全部本轮原始证据：`$HOME/Documents/开发项目/dsh-lab/.local/p2-mac-paths-reaudit-20261021/`；前轮修复及失败材料保留原字节。

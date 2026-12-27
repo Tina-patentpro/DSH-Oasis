@@ -1,6 +1,6 @@
 # 阶段5三项P2修复及复审补修全面复审
 
-日期：2026-10-23，Asia/Shanghai。绑定项目 `/Users/tinadong7036/Documents/开发项目/dsh-lab`，分支 `mac/continuity-v2`，HEAD `84c0cc5bd103a1860e2490494f3f50a1be8404d1`。
+日期：2026-10-23，Asia/Shanghai。绑定项目 `$HOME/Documents/开发项目/dsh-lab`，分支 `mac/continuity-v2`，HEAD `84c0cc5bd103a1860e2490494f3f50a1be8404d1`。
 
 **结论：确认1项P2（RW-A1），包含一个新增静默成功丢页回归和同根的CI-R3覆盖遗漏。不能维持上一轮“本轮明确范围未遗留已确认P1/P2”的收口结论。** 原项目移出排空、公开及旧页面flush、同步重入、关闭期限的指定正式回归通过，未确认第二项独立问题；这不抵消条件建页反例。阶段5整体未完成。
 

@@ -1,6 +1,6 @@
 # 阶段5 D0样式类型缺省修复全面复审
 
-2026-10-24，Asia/Shanghai。仓库`/Users/tinadong7036/Documents/开发项目/dsh-lab`，`mac/continuity-v2`，HEAD `035fe82b3f97b983bb561fbefff9ae1ea9d42862`。起点保留前轮未提交复审/修复成果，本轮单代理审计；不修改实现、正式测试、合同或D1计划。
+2026-10-24，Asia/Shanghai。仓库`$HOME/Documents/开发项目/dsh-lab`，`mac/continuity-v2`，HEAD `035fe82b3f97b983bb561fbefff9ae1ea9d42862`。起点保留前轮未提交复审/修复成果，本轮单代理审计；不修改实现、正式测试、合同或D1计划。
 
 ## 结论与范围
 

@@ -34,11 +34,11 @@
 
 **冻结来源：** oasis-professional-service 0.1.0-rc.1，123成员；归档SHA256 `a7cf9a5dd59db1da2c7fe34fb4eac413c3dbb0d2baad7ab88147c7bfaab63bc3`；bundle `061d3e6eb6dafb6183f0f1b3e85255010ddc741360913db997f93b17df701c9c`。固定宿主Desktop2.0.17／DSH0.2.0-rc.2／Sidebar0.24.1／Cordis4.0.4、checkpoint3及Node24.21.0／pnpm11.8.0/原锁不升级。
 
-原SDK根：`/Users/tinadong7036/Documents/开发项目/DSH-Oasis/.dsh-test/m06-rc1-business-recovery-offline-20261107-r1`，仍只保全原字节。工作区rc1-recovery-a、任务rc1-recovery-task、run `v340-18c30218-54f7-4d73-a0fb-18ccca8b6ae7`、V1 `revision-0c324380-1be7-459a-b737-b0afc184f521`只作来源身份，不伪装成原生注册对象。
+原SDK根：`$HOME/Documents/开发项目/DSH-Oasis/.dsh-test/m06-rc1-business-recovery-offline-20261107-r1`，仍只保全原字节。工作区rc1-recovery-a、任务rc1-recovery-task、run `v340-18c30218-54f7-4d73-a0fb-18ccca8b6ae7`、V1 `revision-0c324380-1be7-459a-b737-b0afc184f521`只作来源身份，不伪装成原生注册对象。
 
 原业务JSON SHA256 `c911b85a99981d671d4a9c51607bc4033e0b89da201dbf4d19c7ee9c7333e36b`；固定审核V1 `a18c75504f2609cf579540e80533424eaac54b0870e770b42453ce11f52b599b`；当前显式修改后的MD `4d486f429f5802215e0e546cc2dfc9431243a528a28038bf1d206c0231c6eed0`。三者都不改；原初次断言exit1、一次合成执行及后续接续证据保留。
 
-**拟用新根：** `/Users/tinadong7036/Documents/开发项目/DSH-Oasis/.dsh-test/m06-native-business-recovery-20261108-r1`，本轮未创建。新包版本、归档、bundle、安装ID和新业务ID均须由实际产物/公共服务产生，现为null，不预填rc.2或重用旧hash。
+**拟用新根：** `$HOME/Documents/开发项目/DSH-Oasis/.dsh-test/m06-native-business-recovery-20261108-r1`，本轮未创建。新包版本、归档、bundle、安装ID和新业务ID均须由实际产物/公共服务产生，现为null，不预填rc.2或重用旧hash。
 
 **数据准备推荐路径：** 在后续获准的离线准备中，先以固定版公开WorkspaceRegistry及实际安装Domain/JSON/writer，在新根创建/取回`data/workspace-a`的权威ID；验证其持久化与公开get/path一致。只能用真实公开设施；不以伪造get、手写Workspace表或复制旧认证替代。第二工作区B同样由权威创建，专用于归属负例。
 
@@ -92,7 +92,7 @@ Host在恢复模式不构造原生M06执行器、localGeneration、账户或导�
 
 ## 5. 后续最小实现落点（本轮均未修改）
 
-路径基准：`/Users/tinadong7036/Documents/开发项目/DSH-Oasis/`。实现继续使用现有结构，不建通用权限/Provider/迁移平台。
+路径基准：`$HOME/Documents/开发项目/DSH-Oasis/`。实现继续使用现有结构，不建通用权限/Provider/迁移平台。
 
 | 文件 | 必要变化 |
 |---|---|

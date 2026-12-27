@@ -1,6 +1,6 @@
 # F随包入口与离线安装布局独立审计
 
-审计日期：2026-10-29，Asia/Shanghai。执行者：本批独立审计子代理，用户指定 GPT6.1 Max；未另派代理。基底为 `/Users/tinadong7036/Documents/开发项目/DSH-Oasis` 的 `main/f01aa95f5af161ad9efe666685b7f2b485964cd8`，本批送审源码尚未提交。
+审计日期：2026-10-29，Asia/Shanghai。执行者：本批独立审计子代理，用户指定 GPT6.1 Max；未另派代理。基底为 `$HOME/Documents/开发项目/DSH-Oasis` 的 `main/f01aa95f5af161ad9efe666685b7f2b485964cd8`，本批送审源码尚未提交。
 
 **结论：FAIL，新增 Critical 0 / P1 0 / P2 1 / Minor 0。** 必改项 F-IN-A01 是新增控制器测试依赖未跟踪历史目录，干净源码副本无法复现该组测试。未发现第二项应阻本批具名运行子集的缺陷；已核验的 R3 离线目录安装、受支持随包入口及同根 checkpoint3→4→原3 数据保持证据成立，但本增量在 A01 关闭前不作无条件接受。此结论不关闭完整F。
 
@@ -12,7 +12,7 @@
 
 实际绝对路径、完整原始字节SHA256、读取范围、版本/锚点、首次审计身份与授权边界记录于：
 
-- `/Users/tinadong7036/Documents/开发项目/DSH-Oasis/.local/f-installed-layout-audit-20261029/execution-preflight.json`，SHA256 `4231165e2011fb1eee11fb4c4d00ec4522f4f7881ba3ced44b813ee03daff3bb`。
+- `$HOME/Documents/开发项目/DSH-Oasis/.local/f-installed-layout-audit-20261029/execution-preflight.json`，SHA256 `4231165e2011fb1eee11fb4c4d00ec4522f4f7881ba3ced44b813ee03daff3bb`。
 - 整体计划 SHA256 `12ad32e7d9aeeed8453682dcb8da7d67c865b8bcb7ddbbffa19c4ab76329fa4d`；本项目总计划 SHA256 `750f7d84c5755b9eda8bb66c5a2f44b6028f1a90ff0bb7f89b535326694b4992`。
 - 原作者前置记录及其中心导航漂移追加已比对；本次审计开始至最终核验，上述输入无新增字节变化，未补造“已批准”或重新签署历史结果。
 
@@ -35,15 +35,15 @@
 
 ### F-IN-A01 / P2：控制器合同测试依赖未跟踪历史夹具，干净检出8项全失败
 
-位置：[f-installed-runtime.test.mjs:20](/Users/tinadong7036/Documents/开发项目/DSH-Oasis/scripts/tests/f-installed-runtime.test.mjs:20)，影响其 `bundle()` 夹具和全部8项运行时测试。
+位置：[f-installed-runtime.test.mjs:20](../../scripts/tests/f-installed-runtime.test.mjs#L20)，影响其 `bundle()` 夹具和全部8项运行时测试。
 
 该行从 `.local/f-process-recovery-20261027/extension-r3/index.mjs` 读取旧provider，目录被Git忽略且不随本批源码交付。因此当前机器虽然两解释器测试通过，干净检出没有该文件时，8项在构建夹具阶段全部以 `ENOENT` 失败，尚未触及应验证的安装、互斥、升级、回退和失败恢复合同。这是本批新增测试的可复现性缺陷，不是要求把旧运行目录纳入Git。
 
 已独立确认：当前已跟踪的 `patches/storage-json-single-owner/index.mjs` 与该历史文件逐字节相同，SHA256均为 `9d1c8da0ed70accc2b679bccbfc72c9a353f96573155fbef0951ff4df5c71bdc`。在新审计目录复制原始四份必要源码/测试，未复制任何旧.local，运行：
 
 ```zsh
-cd '/Users/tinadong7036/Documents/开发项目/DSH-Oasis/.local/f-installed-layout-audit-20261029/clean-checkout-original'
-'/Users/tinadong7036/Documents/开发项目/DSH-Oasis/tools/node-v24.21.0-darwin-arm64/bin/node' --test --test-reporter=tap scripts/tests/f-installed-runtime.test.mjs
+cd "$HOME/Documents/开发项目/DSH-Oasis/.local/f-installed-layout-audit-20261029/clean-checkout-original"
+'$HOME/Documents/开发项目/DSH-Oasis/tools/node-v24.21.0-darwin-arm64/bin/node' --test --test-reporter=tap scripts/tests/f-installed-runtime.test.mjs
 ```
 
 实际 **0/8通过、8失败、exit1**。原样副本继续保留，源测试SHA与送审相同。日志为 `.local/f-installed-layout-audit-20261029/clean-checkout-original-repro.log`，独立argv/退出码/源hash为同名前缀JSON。
@@ -54,7 +54,7 @@ cd '/Users/tinadong7036/Documents/开发项目/DSH-Oasis/.local/f-installed-layo
 
 ## 3. 已核验的代码与运行子集
 
-租约机制属于协作入口协议。[installed-lease.mjs:66](/Users/tinadong7036/Documents/开发项目/DSH-Oasis/patches/storage-json-single-owner/installed-lease.mjs:66)在backend构造前校验根、current、gate、双锁相同记录、nonce、owner PID/启动时间及存储路径；builder固定provider原hash及投影后hash，注入位置位于原JSON所有权与backend构造之前。[f-installed-runtime.mjs:151](/Users/tinadong7036/Documents/开发项目/DSH-Oasis/scripts/f-installed-runtime.mjs:151)让四角色共用两层准入；维护还取得原JSON根SQLite排他。恢复失败保留 `RECOVERY_REQUIRED`，不会自动删除遗留锁或重新派发UNKNOWN。
+租约机制属于协作入口协议。[installed-lease.mjs:66](../../patches/storage-json-single-owner/installed-lease.mjs#L66)在backend构造前校验根、current、gate、双锁相同记录、nonce、owner PID/启动时间及存储路径；builder固定provider原hash及投影后hash，注入位置位于原JSON所有权与backend构造之前。[f-installed-runtime.mjs:151](../../scripts/f-installed-runtime.mjs#L151)让四角色共用两层准入；维护还取得原JSON根SQLite排他。恢复失败保留 `RECOVERY_REQUIRED`，不会自动删除遗留锁或重新派发UNKNOWN。
 
 独立探针直接导入R3包内实际provider，在全新公开临时根证明：无租约/错误nonce时backend构造0且不创建存储根；有效租约仍保持原SQLite第二backend排他，成功drain后才可再次构造；owner进程已退出但锁文件仍在时拒绝构造且保留锁。两解释器均 **3/3、exit0**。这不是任意未受控旧SDK或OS级排他的证明。
 
@@ -66,7 +66,7 @@ builder从明确source2 release及195pin接续，排除旧node_modules/运行数
 |---|---|
 | R3 v3 manifest `f926b6857e23fbbcdb5dbd18ba2b26d0afe12b38452b6701c201021e493d9dd1` | 27,174文件/14链接完整匹配；source2 release `724ec489-d9db-4256-8eb1-fa1dde091f1f` |
 | R3 v4 manifest `dde6842ebb0f62039fd6cfc866c0296dda26773d91d314eae72ae4491ade9df9` | 27,174文件/14链接完整匹配；source2 release `c5c61a34-3999-429f-8ab3-e448766c2245` |
-| 当前安装根 | `/Users/tinadong7036/Documents/开发项目/DSH-Oasis/.dsh-test/f-installed-20261028/accepted r3 root ' public`；只读check退出0，current为原v3，v3/v4两receipt均存在 |
+| 当前安装根 | `$HOME/Documents/开发项目/DSH-Oasis/.dsh-test/f-installed-20261028/accepted r3 root ' public`；只读check退出0，current为原v3，v3/v4两receipt均存在 |
 | 两版安装App | 实际 `codesign --verify --deep --strict`及Team `UM3Z9G5DNH`要求退出0，版本2.0.17；只证明vendor App完整性 |
 | 升级前→v4未启动；v4新增编辑→回退v3未启动 | 两组各三JSON＋六IDB，9/9逐字节一致 |
 
@@ -78,7 +78,7 @@ R0/R1缺Sidebar的原FAIL、R2双conversation Host失败/exit1、旧stock绕过�
 
 ## 4. 新鲜命令与证据
 
-所有新日志、探针和临时路径只写入 `/Users/tinadong7036/Documents/开发项目/DSH-Oasis/.local/f-installed-layout-audit-20261029`。实际argv、cwd、解释器及退出码见 `test-results.json`、`independent-probe-results.json`；内置解释器以 `ELECTRON_RUN_AS_NODE=1` 运行Node测试模式，未启动GUI。
+所有新日志、探针和临时路径只写入 `$HOME/Documents/开发项目/DSH-Oasis/.local/f-installed-layout-audit-20261029`。实际argv、cwd、解释器及退出码见 `test-results.json`、`independent-probe-results.json`；内置解释器以 `ELECTRON_RUN_AS_NODE=1` 运行Node测试模式，未启动GUI。
 
 | 本审操作 | 新鲜结果 |
 |---|---|

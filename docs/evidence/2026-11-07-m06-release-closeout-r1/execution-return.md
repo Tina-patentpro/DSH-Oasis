@@ -12,7 +12,7 @@
 | [同版首发清单](../../release/m06-first-release-r1/RELEASE-CHECKLIST.md) | RL01—09分别绑定资源、规则试行、原固定稿受限接受、示例/公开范围、许可、包/版本、原生限定验收、费用及发布；已有接受和实际新组合UI不再写“尚未提供” |
 | [21成员审阅文件清单](../../release/m06-first-release-r1/public-review-files.json) | 许可候选、10资源投影/映射、原MIT通知、四件原公开自编示例输入及准确说明；没有模型输出、评价答案、客户材料、Profile、运行回执或宿主/依赖。不是可安装/可导入/可运行包，也没有把111件源码复制成完整运行源码分发 |
 
-本地审阅ZIP：`/Users/tinadong7036/Documents/开发项目/DSH-Oasis/.local/m06-first-release-review-20261107-r1/oiw-m06-public-review-r1.zip`；SHA256 `cadf07dca01d5ace8cb204cac9650d8ddcec5c8efaeef6d7c2afbd8c7d847ce1`。
+本地审阅ZIP：`$HOME/Documents/开发项目/DSH-Oasis/.local/m06-first-release-review-20261107-r1/oiw-m06-public-review-r1.zip`；SHA256 `cadf07dca01d5ace8cb204cac9650d8ddcec5c8efaeef6d7c2afbd8c7d847ce1`。
 
 许可候选SHA256：`5127ea772ba201b71404949456ebf43a193f79d1b0161f8e65172873d6ffc1f4`。140成员覆盖清单SHA256：`5e067f4344211995803e7154fbde312b31319311e5b1ca157c6abb6f8cd29ab8`。三者在[采用快照](adoption-snapshot.json)冻结；不通过后续改expected重签原包。
 

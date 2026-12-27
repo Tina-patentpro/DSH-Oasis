@@ -31,7 +31,7 @@
 | tgz SHA256 | `b54454a5de8d18851288e73aae7d186c5e4562f029674f0f7ef615f430fa60b6` |
 | bundle SHA256 | `f03100c7f31b5100e886374e61aac07132421a5107365cfc2baa38996bec58bc` |
 | 派生控制器SHA256 | `0398b0c882b3a78186239ab43872a3b67944d65fa60b886a84a27cf3b23fa085` |
-| 候选根 | `/Users/tinadong7036/Documents/开发项目/DSH-Oasis/.local/m06-recovery-ui-gap-20261108-r1` |
+| 候选根 | `$HOME/Documents/开发项目/DSH-Oasis/.local/m06-recovery-ui-gap-20261108-r1` |
 
 相对rc.2归档836f658e，119成员原字节相同；只变更两处UI源码、client.js/map、package.json和PUBLIC-RELEASE.json共6成员。资源、Community License正文/采用文件和第三方通知保持。rc.2内部PUBLIC-RELEASE的packageVersion仍为历史rc.1；旧包保持冻结，新rc.3已与package.json对齐，并将111个历史正式选择来源的计数明确标为原口径（本次归档125成员，src内115文件），不冒称重获权利方采用或扩张原140成员范围。source map仍为本地构建相对路径，未声称满足发布规范化。
 

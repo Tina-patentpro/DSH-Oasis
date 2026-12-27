@@ -1,6 +1,6 @@
 # 阶段5 C反引号围栏P2修复全面复审
 
-日期：2026-10-23。仓库：`/Users/tinadong7036/Documents/开发项目/dsh-lab`。分支`mac/continuity-v2`，HEAD保持`68a3264ff917afd1194259e96aa02699329b6d00`。本轮按用户重新提供的AGENTS单代理复审；这是本轮代码、离线合同及反例复核，不提供独立新上下文背书或Desktop/真实调用验收。
+日期：2026-10-23。仓库：`$HOME/Documents/开发项目/dsh-lab`。分支`mac/continuity-v2`，HEAD保持`68a3264ff917afd1194259e96aa02699329b6d00`。本轮按用户重新提供的AGENTS单代理复审；这是本轮代码、离线合同及反例复核，不提供独立新上下文背书或Desktop/真实调用验收。
 
 ## 结论
 

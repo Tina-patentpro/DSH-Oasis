@@ -15,18 +15,18 @@
 - 复用 git-closeout-20261011-01/verification.json 的同输入验证：build/test/pack 退出 0、856 通过/2 既有条件跳过、110 包文件、client.js/map 字节一致。本轮不重跑完整测试或构建。
 - 当前 pin 仍为 Desktop 2.0.17 / DSH 0.2.0-rc.2 / Sidebar 0.24.1 + safe-native-files-3 / Cordis 4.0.4；pin/准入控制哈希未变。实际安装 dsh-llm 的版本和公开 prepareCall、PreparedLlmCall、BlockAssembler、createUserMessage 合同另作只读核对，不拿全局 CLI 替代。
 
-原始证据根：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\dsh-upgrade-20261007。
+原始证据根：%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\dsh-upgrade-20261007。
 
 ## 只补一处实际缺口：原生消息/组装器互操作
 
 已有 dsh-generation-adapter.test.mjs 使用 TestAssembler 和消息替身，没有覆盖当前实际 0.2.0 原生消息构造器及组装器。此项可不启动 DSH、不用材料或凭据、不开网络补证，不需要重新生成。
 
-新增一次性纯合成离线检查位于 D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\program-closeout-20261011-01\native-helpers.mjs。使用私有 Node v24.19.0、实际已装 dsh-llm 0.2.0-rc.2 的 BlockAssembler/createUserMessage、当前主源 createDshGenerationAdapter；llm.prepareCall/stream 是内存替身，没有实例化原生 LlmRuntime、注册提供方或调用真实模型/API。
+新增一次性纯合成离线检查位于 %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\program-closeout-20261011-01\native-helpers.mjs。使用私有 Node v24.19.0、实际已装 dsh-llm 0.2.0-rc.2 的 BlockAssembler/createUserMessage、当前主源 createDshGenerationAdapter；llm.prepareCall/stream 是内存替身，没有实例化原生 LlmRuntime、注册提供方或调用真实模型/API。
 
 运行命令（shell=powershell、login=false）：
 
 ```powershell
-& 'D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\isolated-dev-20260913\runtime\node.exe' 'D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\program-closeout-20261011-01\native-helpers.mjs'
+& '%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\isolated-dev-20260913\runtime\node.exe' '%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\program-closeout-20261011-01\native-helpers.mjs'
 ```
 
 2026-10-11T02:23:04Z 退出 0，两个断言场景通过：原生消息/组装器正确返回合成文本且不发布 reasoning；max-tokens 不发布部分成功产物。fetch 尝试 0，每场景内存 prepare/stream 各 1，无真实提供方。没有修复行为，所以没有虚构 RED→GREEN。原生模块 SHA-256 为 9132c8a8053ee82b9fb1ded4f98c85cf557f288a15a85c552c6b1fb319ead120，与 candidate-pin 的该成员一致；适配器 SHA-256 为 1a21654b829f66d0d5efb67d8d101b2ee8bd9c45ed6fcbcd1754b6f773e4f512。结果仅为原生 helper 的离线互操作，不上推为当前完整生成或 Desktop 运行证明。
@@ -54,7 +54,7 @@
 
 ## 本轮停止点
 
-最终文档及保全复核：2026-10-11T02:27:20Z，shell=powershell、login=false，退出0；同一786项仍差异0，9份必要证据文件存在，已跟踪/未跟踪变更严格限定本记录、当前状态、升级tasks共3份文档；实际原生helper模块同时匹配本轮运行SHA及pin。新增结果以CreateNew保存于D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\program-closeout-20261011-01\verification.json。git diff --check退出0；原仓库autocrlf提示保留，不更改Git设置或无关文件换行。
+最终文档及保全复核：2026-10-11T02:27:20Z，shell=powershell、login=false，退出0；同一786项仍差异0，9份必要证据文件存在，已跟踪/未跟踪变更严格限定本记录、当前状态、升级tasks共3份文档；实际原生helper模块同时匹配本轮运行SHA及pin。新增结果以CreateNew保存于%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\program-closeout-20261011-01\verification.json。git diff --check退出0；原仓库autocrlf提示保留，不更改Git设置或无关文件换行。
 
 当前没有具体源码缺陷或失效测试要求修正；完成必要文档对齐后结束本轮，不为清单齐整新增调用或界面操作。源码、依赖、安装、Profile、用户产物及原未发送草稿未主动修改；只新增上述合成证据和最小文档变更。不声称整批、当前双来源真实运行或正式发行已完成。结论范围不包含生成内容质量，历史内容关注保留而不作程序阻塞。
 
@@ -65,15 +65,15 @@
 本节为独立的后续执行记录，覆盖上文“尚未实例化原生 LlmRuntime”的当前性，不改写旧检查的边界。批准范围仅无网络、内存提供方/存储和纯合成材料，不操作现有 Desktop/Profile/未发送草稿；发现具体产品缺陷才修改源码。本轮离线互操作目标 **PASS**，整个当前首模板双来源实际运行仍 **STATIC_ONLY**。
 
 一次性检查与结果：
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\program-native-runtime-20261011-01\check.mjs
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\program-native-runtime-20261011-01\result.json
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\program-native-runtime-20261011-01\check.mjs
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\program-native-runtime-20261011-01\result.json
 
 执行技能沿用 superpowers:executing-plans → 项目 dsh-plugin-development 的实际合同核对 → superpowers:verification-before-completion；单代理。计划为匹配当前源码/固定包与保护基线，在新 Context 中绑定真实 LlmRuntime，通过内存上下文走原有 claims-v2 确认/运行/回写，然后退出服务并复核。停止条件为必要断言通过或发现不能由内存证明的真实接线缺口，不启动宿主、增建诊断平台或反复完整测试。
 
 命令（shell=powershell、login=false/NoProfile）：
 
 ```powershell
-& 'D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\isolated-dev-20260913\runtime\node.exe' 'D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\program-native-runtime-20261011-01\check.mjs'
+& '%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\isolated-dev-20260913\runtime\node.exe' '%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\program-native-runtime-20261011-01\check.mjs'
 ```
 
 2026-10-11T02:35:35Z 最终运行退出0，四项断言场景通过：
@@ -99,14 +99,14 @@ fetch 与 socket connect 在独立检查进程中拒绝网络，成功运行记�
 - 实际进程命令（shell=powershell，login=false/NoProfile）退出0：Win32_Process确认开发主35996、Host监听52300；Get-NetTCPConnection确认127.0.0.1:43120。Computer Use返回唯一开发窗口395664，初次只读观察因最小化拒绝，正常激活该已返回窗口后刷新成功，不启动新实例。实际UI显示A项目5967c480-f400-4083-b650-9176dade70d1、旧API/v2已审核结果、防覆盖提示、原生DeepSeek-V41-Flash/High。初次树观察含正文，后续仅提取长度/哈希，不把正文另存至证据。
 - 当前业务存储只读摘要：A revision40、B revision6，两既有任务均为workflow2/oasis-api。本轮不切来源、不编辑业务、不调用task/prepare-local，因为其正式合同会拒绝API来源；直接预览验证需要有限业务来源变更，不能假装只读。
 - 从固定pin实际定位app/resources/app/node_modules中的Session Controller、session-projection、agent-default-model及workspace/session/llm，不以Profile仅链接包或全局CLI代替。13项原生入口/manifest和私有Node匹配pin。当前原生Session Controller.selectionFor与本插件的pending→requestHeader→default选择/adapterDefaults规则对应；原生projection原始state为pending/lastUsed，wire为next/lastUsed，二者未混用。原生公开session/list不激活Agent，projections使用sessionQuery观察；listProviders仅列已登记提供方，不调用模型发现。这些源码事实不等于实例运行证据。
-- 新一次性检查脚本D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\program-host-wiring-20261011-01\check.mjs严格限制回环origin和4个只读方法，不允许创建/发送/API/模型动作。首次误用不带session-前缀的历史目录UUID，归属断言退出1且Host请求0；按真实workspace注册记录纠正为session-6379a4c7-291d-4a39-8a48-a6c4af76ab49，不修改产品。
+- 新一次性检查脚本%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\program-host-wiring-20261011-01\check.mjs严格限制回环origin和4个只读方法，不允许创建/发送/API/模型动作。首次误用不带session-前缀的历史目录UUID，归属断言退出1且Host请求0；按真实workspace注册记录纠正为session-6379a4c7-291d-4a39-8a48-a6c4af76ab49，不修改产品。
 - 第二次执行（私有Node、shell=powershell/login=false）退出1：唯一workflow/catalog读取HTTP403，未取得业务结果，其后的native列表/投影调用没有执行。实际Connection源码有Host/Origin围栏和浏览器认证准入；不把无认证外部进程当作已有浏览器，也不读取/复制令牌、cookie或改变信任配置。未重试同一路径、伪造认证或放宽安全。
 - 在现有Desktop正常浏览器上下文打开开发者菜单→开发工具5179906→Console，拟用fetch读取上述4个公开接口，不用私有store、DOM、Host注入或shell命令。输入后初次即时树为空；下一次刷新明确出现DevTools“Don’t paste code…”安全提示，prompt仍空。**表达式未执行，没有按Enter、输入allow-pasting或绕过提示**。所有实时返回仍未验。恢复原Network页签和127.0.0.1:10209/batch1-safe-html-20261009/过滤，日志未清、缓存/安全设置未改，然后只关闭本轮DevTools。
 - 开发工具既有Console包含连接丢失、ERR_NETWORK_IO_SUSPENDED、remote.mux失败和旧oasis-professional/bootstrap HTTP400记录；未清除，也不凭旧记录认定本次新产品缺陷或真实外部API调用。没有重新载入页面、调用professional/bootstrap或模型catalog来追查，避免扩大授权。
 - Computer Use前后草稿逐字相等：949规范化字符、SHA-256 790d628fc7df17dbf5ab6df31bb3787a1c40dbf8fb46d5c670927bd7edc8707b。原项目/API/v2/防覆盖状态保持；没有发送、引用、输入修改、创建运行、来源切换、真实模型/专业API或上传下载动作。不声称整个活跃宿主后台绝无任何网络。
 - 最终2026-10-11T03:25:35Z有限保护复核（shell=powershell/login=false）退出0：201仓库、494安装、4入口、46保护、12日常、29Workspace共786项与基线无差异，业务JSON SHA一致；原生13项及私有Node再次匹配pin。仅有限范围证明，不声称DevTools正常UI缓存/偏好或全Profile/userdata绝无事务。
 
-原始记录：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\program-host-wiring-20261011-01\ui-result.json、verification.json。新脚本保留失败，不存在成功result.json，不把预编写的成功分支当已执行结果。调查中workbench-rpc-runtime.js、Profile下@dsh及@deepseek-ai/dsh不存在、一次引号参数错误均明确失败；按真实imports/pin/app包定位，无安装或新建旧路径，失败不是绿色证据。
+原始记录：%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\program-host-wiring-20261011-01\ui-result.json、verification.json。新脚本保留失败，不存在成功result.json，不把预编写的成功分支当已执行结果。调查中workbench-rpc-runtime.js、Profile下@dsh及@deepseek-ai/dsh不存在、一次引号参数错误均明确失败；按真实imports/pin/app包定位，无安装或新建旧路径，失败不是绿色证据。
 
 **人工决定/下一步精确边界**：已询问是否允许仅把现有任务从API切到本地Skills、打开生成前确认预览，再还原API。该操作会改变业务来源/revision，须获此有限许可；不得按确认生成或发送，草稿必须前后逐字一致。按已核对prepare-local合同，预览只解析上下文/本地资源与输入，不调用LlmRuntime.prepareCall/stream或专业API。若获批且成功，可证明当前真实owner接线，不认证提供方凭据、网络或生成；若仍失败按实际代码/返回诊断，不扩大权限。现阶段不执行该来源变更、不修源码、不重装重启/提交推送/晋升基线。
 
@@ -122,11 +122,11 @@ fetch 与 socket connect 在独立检查进程中拒绝网络，成功运行记�
 - 这次不是合成fixture、外部无认证HTTP探针或DevTools表达式：当前固定业务包的真实客户端仅在native-model能力可用时进入prepare-local，服务实际解析当前Workspace/Session归属/cwd、模型选择和本地Skill/材料。能显示预览证明此预检路径接通，不证明LlmRuntime.prepareCall/stream、凭据、提供方连接或专业API派发。未取得单独原生list/projection接口返回，不将前次未执行探针标绿。
 - 随即恢复专业API，revision41→42，恢复原v2已审核结果视图。前、中、后949规范化UIA字符逐字相同，SHA-256 790d628fc7df17dbf5ab6df31bb3787a1c40dbf8fb46d5c670927bd7edc8707b；防覆盖按钮仍禁用。没有发送、引用、运行创建、真实模型/专业API/上传下载动作。不声称活跃宿主后台完全无网络。
 
-保全命令（shell=powershell、login=false/NoProfile）：私有node.exe执行D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\program-host-preview-20261011-01\snapshot.mjs，分别参数before、skills、restored，2026-10-11T03:36:17Z、03:38:44Z、03:39:16Z退出0。每次核对201仓库/494安装/4入口/46保护/12日常/29Workspace，共786项；初始差异0，后两次仅home/storages/oasis_workbench.json哈希不同。业务逐叶哈希仅允许来源、revision及两级updatedAt；最终来源已还原，只有revision/时间戳三叶不同，所有材料、运行、审核、产物、回写及B记录保持。实际app内六原生包manifest/lib共12项再次匹配pin。是有限范围，不宣称全Profile/userdata不变。无需改源码/重建/重复856项测试。
+保全命令（shell=powershell、login=false/NoProfile）：私有node.exe执行%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\program-host-preview-20261011-01\snapshot.mjs，分别参数before、skills、restored，2026-10-11T03:36:17Z、03:38:44Z、03:39:16Z退出0。每次核对201仓库/494安装/4入口/46保护/12日常/29Workspace，共786项；初始差异0，后两次仅home/storages/oasis_workbench.json哈希不同。业务逐叶哈希仅允许来源、revision及两级updatedAt；最终来源已还原，只有revision/时间戳三叶不同，所有材料、运行、审核、产物、回写及B记录保持。实际app内六原生包manifest/lib共12项再次匹配pin。是有限范围，不宣称全Profile/userdata不变。无需改源码/重建/重复856项测试。
 
 **仅保留一个新关注：模型选择显示一致性。** 原生选择器前后显示DeepSeek-V41-Flash/High，实际预览显示deepseek-official/deepseek-flash且没有推理等级；当前UnifiedGenerationPage会显示返回route.reasoningEffort（若有），所以不能归因为该组件静默隐藏等级。名称可能是显示别名，不能仅凭字符串判定选错模型。只读追溯确认getGenerationSession来自公开mainView保留者，resolveDshGenerationContext按pending→requestHeader→agentDefaultModel；A持久化投影缓存pending/lastUsed均null，但缓存不等于实时值，尚不足定位根因。Profile cordis.yml仅3字节、patch不含这两个模型名称；未打印配置/凭据，不猜测新owner、不改变配置或扩大到真实调用。下一步只读取得原生显示名与实际模型ID/推理选择的权威对应，若不一致再提出定向修正；本轮不宣布模型选择完全一致或程序故障。
 
-证据根：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\program-host-preview-20261011-01；before.json、skills.json、restored.json、ui-result.json仅保存摘要/哈希与预览非敏感元数据，不复制材料/草稿正文或凭据。源码、安装、启动入口、设置、日常及远端均未主动修改；仅追加原三份文档和本轮新证据，不提交/推送或晋升AGENTS/Skill基线。
+证据根：%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\program-host-preview-20261011-01；before.json、skills.json、restored.json、ui-result.json仅保存摘要/哈希与预览非敏感元数据，不复制材料/草稿正文或凭据。源码、安装、启动入口、设置、日常及远端均未主动修改；仅追加原三份文档和本轮新证据，不提交/推送或晋升AGENTS/Skill基线。
 
 ## 后续只读对应核对与本次记录收口
 
@@ -138,13 +138,13 @@ fetch 与 socket connect 在独立检查进程中拒绝网络，成功运行记�
 - dsh-client-ui-model-selection/lib/client.js:561–564、811–818采用currentChoice.model.name和显式等级或reasoning.defaultEffort显示；dsh-llm-deepseek/lib/index.js:468–470、517–522提供high/High默认能力（未配置off/low/max且未禁用thinking时）。所以未显式传等级也能显示High。
 - dsh-llm/lib/index.js:2180–2186补齐requested或defaultEffort，prepareCall使用此配置并标明adapterDefaults；业务dsh-generation-adapter.js:173–180以prepared.config派发，不丢弃原生补齐等级。这是源码合同核对，本次没有调用resolveModel/prepareCall/stream，没有读取凭据、实例化/注册真实提供方，也不声称取得新的能力RPC。
 
-2026-10-11T06:02:15Z（本地14:02:15）只读断言成功：9个原生manifest/lib/装配输入匹配candidate-pin，5装配文件保持，786项相对上次还原后基线无新增差异。无须修改程序或重复生成证明本映射。上一回合未写文件；本次用户继续后仅将该已获证据摘要CreateNew保存至D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\program-model-mapping-20261011-01\result.json，并同步本记录、当前状态与tasks，不建立新诊断脚本。摘要区分observed_at/recorded_at，重新核对上述包/配置/786项后保存；草稿观察明确来自前次只读回合，不声称本次再次捕获。
+2026-10-11T06:02:15Z（本地14:02:15）只读断言成功：9个原生manifest/lib/装配输入匹配candidate-pin，5装配文件保持，786项相对上次还原后基线无新增差异。无须修改程序或重复生成证明本映射。上一回合未写文件；本次用户继续后仅将该已获证据摘要CreateNew保存至%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\program-model-mapping-20261011-01\result.json，并同步本记录、当前状态与tasks，不建立新诊断脚本。摘要区分observed_at/recorded_at，重新核对上述包/配置/786项后保存；草稿观察明确来自前次只读回合，不声称本次再次捕获。
 
 停止扩大本项：缺少显式reasoningEffort可由原生默认解释，不凭此构造修复或新UI需求。未来模型能力/默认配置若变更须重新确认，当前预览不冻结或证明未来提供方能力。完整双来源真实派发、提供方凭据/网络与正式发行仍另列；历史调用许可不复用。只读核对当前launch.mjs仍为回环代理、网站443显式NO_PROXY，不能把泛称继续视为新增模型网络放行或一次真实生成授权。当前记录收口后不再重复此映射、预览、UI草稿或全量测试。
 
 ## 新授权执行：单次真实本地 Skills（当前目标 FAIL）
 
-用户明确批准材料外传、可能费用、网络准备及执行；最终“已完整退出”后新鲜进程0/43120无监听。不重复索取同范围许可，按executing-plans、项目Skill、TDD、Computer Use与verification执行；超时后使用systematic-debugging仅只读追溯。范围/停止条件已在D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\openspec\changes\upgrade-dsh-test-20261007\local-model-test.md记录，单代理自审，无独立审查。
+用户明确批准材料外传、可能费用、网络准备及执行；最终“已完整退出”后新鲜进程0/43120无监听。不重复索取同范围许可，按executing-plans、项目Skill、TDD、Computer Use与verification执行；超时后使用systematic-debugging仅只读追溯。范围/停止条件已在%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\openspec\changes\upgrade-dsh-test-20261007\local-model-test.md记录，单代理自审，无独立审查。
 
 ### 网络准备与启动
 
@@ -162,4 +162,4 @@ Computer Use核对同一A任务及949字符未发送草稿；切本地后实际�
 
 退出前最近授权状态业务SHA7f9d0ec5.../revision42；首次786项复验只有这一已解释历史差异。最终同786项与本次before相比，仅launch.mjs、admission.json、oasis_workbench.json三个预期差异；业务逐叶变更限唯一新运行/激活指针/来源、revision42→45及两级时间戳。旧输入/professionalDraft/引用/三个旧运行/审核/产物/回写/所有API执行与其他Workspace精确保持。29个旧Workspace文件哈希和完整相对路径库存保持、新文件0。949字符原生草稿逐字不变，SHA790d628fc7df17dbf5ab6df31bb3787a1c40dbf8fb46d5c670927bd7edc8707b；原生消息日志等有限保护无变，不声称整个Profile/userdata或后台完全无网络。
 
-一次库存断言因slash/backslash表示不同失败，统一键表示后所有原SHA精确一致；可选REPL纯哈希模块导入因zod解析缺失未完成、未安装依赖，不当作Desktop故障。输入快照字段精确比较完成，记录原生输入SHA但不冒充本次独立重算。一次截图/树不一致时未输入，经新鲜重选精确开发窗口/激活恢复匹配，未操作Codex或日常窗口。新建证据D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\program-local-generation-20261011-01\result.json、before/after.json、preview.json、dispatch-intent.json、network-preparation.json；记录保留，不建立常驻诊断器。无新专业API生成、源包安装升级、依赖下载、远端改写、提交推送发布或AGENTS/Skill整体验收晋升。本轮成功响应验收失败，完整双来源仍未收口；下一步优先只读定位此次流阶段超时，而非重复已过UI/测试或新付费调用。
+一次库存断言因slash/backslash表示不同失败，统一键表示后所有原SHA精确一致；可选REPL纯哈希模块导入因zod解析缺失未完成、未安装依赖，不当作Desktop故障。输入快照字段精确比较完成，记录原生输入SHA但不冒充本次独立重算。一次截图/树不一致时未输入，经新鲜重选精确开发窗口/激活恢复匹配，未操作Codex或日常窗口。新建证据%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\program-local-generation-20261011-01\result.json、before/after.json、preview.json、dispatch-intent.json、network-preparation.json；记录保留，不建立常驻诊断器。无新专业API生成、源包安装升级、依赖下载、远端改写、提交推送发布或AGENTS/Skill整体验收晋升。本轮成功响应验收失败，完整双来源仍未收口；下一步优先只读定位此次流阶段超时，而非重复已过UI/测试或新付费调用。

@@ -126,7 +126,7 @@ P2网站记录显式快照导入、P3异步、P4流式/结构化引用、超1500
 实施时从实际根以zsh运行受影响命令；以下为未来入口，本轮未运行：
 
 ```zsh
-cd /Users/tinadong7036/Documents/开发项目/DSH-Oasis
+cd $HOME/Documents/开发项目/DSH-Oasis
 tools/bin/node --test packages/oasis-professional-service/test/oasis-api-contract.test.mjs packages/oasis-professional-service/test/oasis-workspace-binding.test.mjs
 tools/bin/node --test scripts/tests/f-user-recovery.test.mjs scripts/tests/f-installer-recovery.test.mjs scripts/tests/f-native-lifecycle.test.mjs
 tools/bin/node --test packages/oasis-professional-service/test/v340-preparation.test.mjs packages/oasis-professional-service/test/v340-snapshot-admission.test.mjs
@@ -136,16 +136,16 @@ tools/bin/node --test packages/oasis-professional-service/test/v340-preparation.
 
 ## 本次读取与差异证据
 
-实际根 `/Users/tinadong7036/Documents/开发项目/DSH-Oasis`；本次编制基线 `main` / `7972fea810436c0a62e2a5192d60808d1292eb5a`，初始工作区干净。README/旧计划的 `mac/continuity-v2` 是历史描述，本轮不切分支、不修改历史或推断分支转换授权。
+实际根 `$HOME/Documents/开发项目/DSH-Oasis`；本次编制基线 `main` / `7972fea810436c0a62e2a5192d60808d1292eb5a`，初始工作区干净。README/旧计划的 `mac/continuity-v2` 是历史描述，本轮不切分支、不修改历史或推断分支转换授权。
 
 完整27项绝对路径、实际读取范围、原始字节SHA256、读取时间及修改前快照见[输入身份清单](../evidence/2026-10-29-project-summary-plan-inputs.json)。只算hash的条目标明identity only；未通读Windows历史，不宣称全仓业务审计。文件内NS1/R1、P28均绑定其父文件完整原始字节hash，没有虚构独立版本。
 
 | 实际输入绝对路径 | 本轮采用修订与SHA256 |
 |---|---|
-| `/Users/tinadong7036/Documents/开发项目/docs/superpowers/plans/2026-10-25-independent-projects-and-compatibility.md` | 1.3.1／NS1-R1／P28；`12ad32e7d9aeeed8453682dcb8da7d67c865b8bcb7ddbbffa19c4ab76329fa4d` |
-| `/Users/tinadong7036/Documents/开发项目/docs/coordination/compatibility/2026-10-25-project-compatibility.md` | 1.3.1及具名草案接续；`5a4049f6c0355b44e4c30d0dd5cc344c7495c70d075b144e6f053c68771af761` |
-| `/Users/tinadong7036/Documents/开发项目/docs/coordination/CONTRACTS.md` | 协同1.2.1；`2f04f96b62610e80563ebbb7769726694ce3687d8d6fd4f4ba111dc8a809b67b` |
-| `/Users/tinadong7036/Documents/开发项目/DSH-Oasis/docs/plans/2026-10-25-dsh-oasis-master-plan.md` | 1.3.1／NS1-R1／P28，新增本轮导航前；`750f7d84c5755b9eda8bb66c5a2f44b6028f1a90ff0bb7f89b535326694b4992` |
+| `$HOME/Documents/开发项目/docs/superpowers/plans/2026-10-25-independent-projects-and-compatibility.md` | 1.3.1／NS1-R1／P28；`12ad32e7d9aeeed8453682dcb8da7d67c865b8bcb7ddbbffa19c4ab76329fa4d` |
+| `$HOME/Documents/开发项目/docs/coordination/compatibility/2026-10-25-project-compatibility.md` | 1.3.1及具名草案接续；`5a4049f6c0355b44e4c30d0dd5cc344c7495c70d075b144e6f053c68771af761` |
+| `$HOME/Documents/开发项目/docs/coordination/CONTRACTS.md` | 协同1.2.1；`2f04f96b62610e80563ebbb7769726694ce3687d8d6fd4f4ba111dc8a809b67b` |
+| `$HOME/Documents/开发项目/DSH-Oasis/docs/plans/2026-10-25-dsh-oasis-master-plan.md` | 1.3.1／NS1-R1／P28，新增本轮导航前；`750f7d84c5755b9eda8bb66c5a2f44b6028f1a90ff0bb7f89b535326694b4992` |
 
 符合项：DS-01—05职责/交付不变；资源/规则→Skill、后台→前端分别核对；账户财务归workarea；候选先交、实际消费后验；不设所有项目统一等待。
 

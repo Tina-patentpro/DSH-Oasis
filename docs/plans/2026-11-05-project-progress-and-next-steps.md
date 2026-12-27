@@ -8,7 +8,7 @@
 
 **Tech Stack：** 复用现有DSH-Oasis工程、固定工具和隔离Profile；Dify采用固定DSL及代码节点，现后台使用已核Python源切片。当前不升级依赖、安装解释器、启动服务或变更Profile。
 
-**Spec：** [当前总计划](/Users/tinadong7036/Documents/开发项目/DSH-Oasis/docs/plans/2026-10-25-dsh-oasis-master-plan.md)、[原最小修复计划](/Users/tinadong7036/Documents/开发项目/DSH-Oasis/docs/plans/2026-11-05-fast39-minimal-repair-plan.md)、[Task0 R2返回](/Users/tinadong7036/Documents/开发项目/DSH-Oasis/docs/evidence/2026-11-05-fast39-task0-r2-return.md)、[新结果合同候选1](/Users/tinadong7036/Documents/开发项目/DSH-Oasis/docs/business-baseline/fast39-result-contract-candidate-1/CONTRACT.md)。本计划只接续进展和顺序，不替换上述技术合同或补认采用。
+**Spec：** [当前总计划](2026-10-25-dsh-oasis-master-plan.md)、[原最小修复计划](2026-11-05-fast39-minimal-repair-plan.md)、[Task0 R2返回](../evidence/2026-11-05-fast39-task0-r2-return.md)、[新结果合同候选1](../business-baseline/fast39-result-contract-candidate-1/CONTRACT.md)。本计划只接续进展和顺序，不替换上述技术合同或补认采用。
 
 ## 1. 当前进展
 
@@ -26,7 +26,7 @@
 | 新结果合同 | 候选1已冻结，含schema、合成示例、16项验证规格、disabled交付绑定；原文hash／UTF-16、权项映射、按权项覆盖及错误行为已明确 | 未获具体技术接受、未实施；完整JSON Schema引擎未运行；未来DSL／后台／客户端／服务交付指纹仍null |
 | 正式接入及发行 | 原限定成果、失败、未知及审核版本均保留 | 正式M06 API派发、共同界面、G0、专业／用户接受和发布仍开放；后续模板及升级恢复不能由首个样例推定通过 |
 
-依据：[本地实际闭环](/Users/tinadong7036/Documents/开发项目/DSH-Oasis/docs/evidence/2026-10-31-m06-public-r2-local-loop-return.md)、[JTTI真实复测](/Users/tinadong7036/Documents/开发项目/DSH-Oasis/docs/evidence/2026-11-05-fast39-jtti-retest-return.md)、[Task0源码固定](/Users/tinadong7036/Documents/开发项目/DSH-Oasis/docs/evidence/2026-11-05-fast39-task0-return.md)及Task0 R2具名证据。当前状态入口仍为原project-current-state和stage5进展；本文件不另建业务状态台账。
+依据：[本地实际闭环](../evidence/2026-10-31-m06-public-r2-local-loop-return.md)、[JTTI真实复测](../evidence/2026-11-05-fast39-jtti-retest-return.md)、[Task0源码固定](../evidence/2026-11-05-fast39-task0-return.md)及Task0 R2具名证据。当前状态入口仍为原project-current-state和stage5进展；本文件不另建业务状态台账。
 
 ## 2. 优先级及范围
 
@@ -69,7 +69,7 @@ BM1-R1保持：Codex负责开发、蒸馏、Skills及工作流制作；WorkBuddy
 
 ### P3：后台mock投影，接续原B1
 
-复用 `/Users/tinadong7036/Documents/开发项目/绿洲慧写-后台4.0/.local/fast39-shared-api-task0-20261105/source`。测试准确路径为同根 `tests/test_fast39_result_contract.py`，当前不存在，实施时才创建；未来helper为source下 `app/services/fast39_result_contract.py`。
+复用 `$HOME/Documents/开发项目/绿洲慧写-后台4.0/.local/fast39-shared-api-task0-20261105/source`。测试准确路径为同根 `tests/test_fast39_result_contract.py`，当前不存在，实施时才创建；未来helper为source下 `app/services/fast39_result_contract.py`。
 
 - [ ] 先以真实handler函数体及fake依赖复现“六输出只剩旧正文”和增强对象缺失，再修改实际投影／详情返回点；禁止真实HTTP、DB或执行真实扣费任务。
 - [ ] 覆盖V4/V6及C10/C12/C15：旧answer_text/file_url逐值兼容、正文不重复，工作流调用及原保存扣费排队次数不增加，其他服务不受影响。
@@ -115,6 +115,6 @@ BM1-R1保持：Codex负责开发、蒸馏、Skills及工作流制作；WorkBuddy
 
 ## 6. 本轮核对及交付边界
 
-规划输入实际读取范围、完整原字节SHA256、修订／适用关系及与Task0 R2差异见[输入记录](/Users/tinadong7036/Documents/开发项目/DSH-Oasis/docs/evidence/2026-11-05-project-progress-next-steps-inputs.json)。本轮20项具名输入；当前根协同1.2.2，整体1.3.1／NS1-R1及P28/P30适用范围保留，明确接续BM1-R1。当前整体与本项目计划均按登记路径／anchor解析，不按mtime选版本。相对于Task0 R2可比入口未见hash变化；新增本地首发准备和远程接续顺序只属建议，不新增执行许可。
+规划输入实际读取范围、完整原字节SHA256、修订／适用关系及与Task0 R2差异见[输入记录](../evidence/2026-11-05-project-progress-next-steps-inputs.json)。本轮20项具名输入；当前根协同1.2.2，整体1.3.1／NS1-R1及P28/P30适用范围保留，明确接续BM1-R1。当前整体与本项目计划均按登记路径／anchor解析，不按mtime选版本。相对于Task0 R2可比入口未见hash变化；新增本地首发准备和远程接续顺序只属建议，不新增执行许可。
 
-本轮只新增本计划、输入记录及[文档校验记录](/Users/tinadong7036/Documents/开发项目/DSH-Oasis/docs/evidence/2026-11-05-project-progress-next-steps-verification.json)。不改旧计划勾选、冻结合同、业务源码、历史接受、当前状态原件或中心导航；不调用远端、不安装／构建／测试业务、不部署、不提交推送。未来执行前重新按R1／EXEC-R2复核，沿实际明确授权推进。
+本轮只新增本计划、输入记录及[文档校验记录](../evidence/2026-11-05-project-progress-next-steps-verification.json)。不改旧计划勾选、冻结合同、业务源码、历史接受、当前状态原件或中心导航；不调用远端、不安装／构建／测试业务、不部署、不提交推送。未来执行前重新按R1／EXEC-R2复核，沿实际明确授权推进。

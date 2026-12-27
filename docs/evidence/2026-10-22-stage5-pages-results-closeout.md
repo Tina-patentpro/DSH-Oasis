@@ -1,6 +1,6 @@
 # 阶段5共同页面及编辑、审核、保存闭环
 
-日期：2026-10-22，Asia/Shanghai。用户明确继续阶段5，优先共同页面及编辑、审核、保存，暂不启动Desktop或新增真实模型/API调用。开发根目录 `/Users/tinadong7036/Documents/开发项目/dsh-lab`，沿用 `mac/continuity-v2`，HEAD保持 `84c0cc5bd103a1860e2490494f3f50a1be8404d1`。
+日期：2026-10-22，Asia/Shanghai。用户明确继续阶段5，优先共同页面及编辑、审核、保存，暂不启动Desktop或新增真实模型/API调用。开发根目录 `$HOME/Documents/开发项目/dsh-lab`，沿用 `mac/continuity-v2`，HEAD保持 `84c0cc5bd103a1860e2490494f3f50a1be8404d1`。
 
 **本轮结论：上述闭环在源码、真实RPC/store、React DOM组件及临时磁盘合成范围完成；未装配运行Desktop，未验证真实模型/API来源，阶段5整体仍未完成。**
 

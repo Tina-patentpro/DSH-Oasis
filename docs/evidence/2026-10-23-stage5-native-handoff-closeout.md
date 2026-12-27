@@ -1,6 +1,6 @@
 # 阶段5第1批：已审核版本原生操作接续及复审
 
-日期：2026-10-23，Asia/Shanghai。根目录 `/Users/tinadong7036/Documents/开发项目/dsh-lab`，分支 `mac/continuity-v2`，HEAD保持 `84c0cc5bd103a1860e2490494f3f50a1be8404d1`。
+日期：2026-10-23，Asia/Shanghai。根目录 `$HOME/Documents/开发项目/dsh-lab`，分支 `mac/continuity-v2`，HEAD保持 `84c0cc5bd103a1860e2490494f3f50a1be8404d1`。
 
 **结论：已完成本批原生文件打开、固定审核版本资料准备及Markdown导出接续的代码和合成验证。新增17项正式回归、主包998/998、Mac26/26、配对候选合同9/9通过，作者复审未遗留本范围已知P1/P2。** 实际Sidebar/对话宿主动作由合成接口承接，未启动Desktop；本结论不代替真实宿主验收或阶段5整体完成。
 

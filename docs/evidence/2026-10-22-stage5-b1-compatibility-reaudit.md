@@ -4,12 +4,12 @@
 
 ## 1. 范围、基线与方法
 
-- 根目录：`/Users/tinadong7036/Documents/开发项目/dsh-lab`；实际shell为zsh，单代理审计。
+- 根目录：`$HOME/Documents/开发项目/dsh-lab`；实际shell为zsh，单代理审计。
 - 分支`mac/continuity-v2`，HEAD `84c0cc5bd103a1860e2490494f3f50a1be8404d1`。
 - 对象：[B1修复、回归及作者复审](2026-10-22-stage5-b1-compatibility-closeout.md)、一处产品改动、10项新增正式测试、三份固定旧记录及来源README，连同相关运行/仓库/RPC合同。
 - 起点3271份Git跟踪或未忽略文件与上轮修复后清单完全一致；另冻结前两轮忽略目录中59份顶层历史证据，防止探针复跑覆盖旧日志/映像。
 - 本轮不修改实现、正式测试或夹具；仅新增本报告、前置更新状态。全部探针/变异在本轮忽略目录运行，实际存储写入只在临时测试目录。
-- 原始证据：`/Users/tinadong7036/Documents/开发项目/dsh-lab/.local/stage5-b1-compat-reaudit-20261022/`；`commands.jsonl`含完整argv、cwd、UTC及退出码，`verification-summary.json`含逐项执行、hash、pin及构建核验，最终保全见`preservation.json`、`final-checks.json`。
+- 原始证据：`$HOME/Documents/开发项目/dsh-lab/.local/stage5-b1-compat-reaudit-20261022/`；`commands.jsonl`含完整argv、cwd、UTC及退出码，`verification-summary.json`含逐项执行、hash、pin及构建核验，最终保全见`preservation.json`、`final-checks.json`。
 
 ## 2. 三态兼容与证据保全
 
@@ -80,7 +80,7 @@
 
 本轮只列明，未启动这些下游实现。B1没有未关闭的修复项，阶段5整体仍未完成，新版人工审核/物理保存/导出/原生引用未接入。生产V340仍没有执行器/运行创建RPC，两种真实来源保持禁用。
 
-仍受2.0.17恢复件/安装候选限制：指定旧恢复路径及旁置应用仍不存在，F1/R1可信2.0.17恢复及完整候选准入、R6/F3/F4实际Desktop编辑/审核/键盘/窗口/原生文件/对话草稿/正常重启，以及后续安装升级回退和发行验收未完成。两种check均在`/Users/tinadong7036/Applications/DSH Desktop.app/Contents/MacOS/DSH Desktop`报`Pinned file drift`并退出1，不放行2.0.18或替换pin。
+仍受2.0.17恢复件/安装候选限制：指定旧恢复路径及旁置应用仍不存在，F1/R1可信2.0.17恢复及完整候选准入、R6/F3/F4实际Desktop编辑/审核/键盘/窗口/原生文件/对话草稿/正常重启，以及后续安装升级回退和发行验收未完成。两种check均在`$HOME/Applications/DSH Desktop.app/Contents/MacOS/DSH Desktop`报`Pinned file drift`并退出1，不放行2.0.18或替换pin。
 
 真实模型/API另外受当前用户禁令及独立数据/费用授权条件约束。合成执行器、临时JSON存储及RPC夹具不能替代实际DSH安装包、真实业务库迁移、真实生成或跨进程排他验收。本轮未启动Desktop/实际DSH，未新增真实模型/API、认证/登录/上传/费用/对话发送，未改Profile/应用/准入，未提交/推送/发布。
 

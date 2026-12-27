@@ -1,6 +1,6 @@
 # 阶段5关闭隔离及同步重入P2修复收口
 
-日期：2026-10-23，Asia/Shanghai。项目：`/Users/tinadong7036/Documents/开发项目/dsh-lab`。分支：`mac/continuity-v2`；HEAD保持`84c0cc5bd103a1860e2490494f3f50a1be8404d1`。
+日期：2026-10-23，Asia/Shanghai。项目：`$HOME/Documents/开发项目/dsh-lab`。分支：`mac/continuity-v2`；HEAD保持`84c0cc5bd103a1860e2490494f3f50a1be8404d1`。
 
 **结论：本轮复审确认的两项P2已修复；本轮独立复审发现的一项项目移出回归也已修复并定点确认。最终正式主包1029/1029通过，含本轮新增17项；本范围未遗留已确认P1/P2。** 同项目顺序、共享关闭期限、容量保护、旧数据兼容及上一轮路径/hash绑定保持。本结论限于源码、本地合成RPC与临时磁盘验证，不等同Desktop实机、真实输入框或阶段5整体验收。
 

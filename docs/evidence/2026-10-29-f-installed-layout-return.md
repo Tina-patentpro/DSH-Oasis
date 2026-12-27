@@ -19,7 +19,7 @@
 | v3 | f926b6857e23fbbcdb5dbd18ba2b26d0afe12b38452b6701c201021e493d9dd1 | 724ec489-d9db-4256-8eb1-fa1dde091f1f |
 | v4 | dde6842ebb0f62039fd6cfc866c0296dda26773d91d314eae72ae4491ade9df9 | c5c61a34-3999-429f-8ab3-e448766c2245 |
 
-包位于本仓库`.local/f-installed-layout-20261028/bundles/delivery-r3-v3`和`delivery-r3-v4`。实际新安装根为`/Users/tinadong7036/Documents/开发项目/DSH-Oasis/.dsh-test/f-installed-20261028/accepted r3 root ' public`，包含空格和单引号；安装由移动后包内自己的Node/controller执行，之后使用安装根control入口。精确参数与原回执见[执行单](2026-10-29-f-installed-layout-execution.json)。这证明程序布局不再依赖源码/日常App路径，不代跨机器或任意位置迁移后的运行接受。
+包位于本仓库`.local/f-installed-layout-20261028/bundles/delivery-r3-v3`和`delivery-r3-v4`。实际新安装根为`$HOME/Documents/开发项目/DSH-Oasis/.dsh-test/f-installed-20261028/accepted r3 root ' public`，包含空格和单引号；安装由移动后包内自己的Node/controller执行，之后使用安装根control入口。精确参数与原回执见[执行单](2026-10-29-f-installed-layout-execution.json)。这证明程序布局不再依赖源码/日常App路径，不代跨机器或任意位置迁移后的运行接受。
 
 ## 新鲜验证
 

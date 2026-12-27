@@ -12,7 +12,7 @@
 
 ## 当前直接证据
 
-工作目录：`/Users/tinadong7036/Documents/开发项目/DSH-Oasis/.local/f-user-recovery-20261029`。唯一新公开验证根：`.dsh-test/f-user-recovery-20261029/public R3 U1 ' root`，UID501。没有修改日常App/Profile或认证。
+工作目录：`$HOME/Documents/开发项目/DSH-Oasis/.local/f-user-recovery-20261029`。唯一新公开验证根：`.dsh-test/f-user-recovery-20261029/public R3 U1 ' root`，UID501。没有修改日常App/Profile或认证。
 
 | 动作 | 包SHA256 | 系统Installer |
 |---|---|---|

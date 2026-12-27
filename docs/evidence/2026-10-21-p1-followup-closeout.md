@@ -4,25 +4,25 @@
 
 **裁定：两项P1在代码、无网络原生运行库/持久化合同及真实浏览器组件范围内均已修复，并取得失败→修复→通过证据。本次范围内复审未发现新增P1/P2；当前Desktop、原生对话/文件接线与重启验收没有执行，供应链干净恢复仍未关闭。不能据此宣布整体候选或发行通过。**
 
-根目录 `/Users/tinadong7036/Documents/开发项目/dsh-lab`；复用分支 `mac/continuity-v2`，HEAD保持 `84c0cc5bd103a1860e2490494f3f50a1be8404d1`。按项目规则单代理执行与复审，不宣称独立评审；没有提交、推送或发布。
+根目录 `$HOME/Documents/开发项目/dsh-lab`；复用分支 `mac/continuity-v2`，HEAD保持 `84c0cc5bd103a1860e2490494f3f50a1be8404d1`。按项目规则单代理执行与复审，不宣称独立评审；没有提交、推送或发布。
 
 ## 一 两项修复与关闭证据
 
 ### A1：终态前本地校验失败保持未决
 
-修改[原生生成适配器](/Users/tinadong7036/Documents/开发项目/dsh-lab/packages/oasis-professional-service/src/dsh-generation-adapter.js)。文本消费者记录是否收到有效stop/max-tokens/tool-calls终态；已派发后在有效终态之前发生本地INVALID_OUTPUT，返回unknown。原有ECONNRESET、无finish截断、TIMEOUT/ABORTED及迟到响应保护保持。
+修改[原生生成适配器](../../packages/oasis-professional-service/src/dsh-generation-adapter.js)。文本消费者记录是否收到有效stop/max-tokens/tool-calls终态；已派发后在有效终态之前发生本地INVALID_OUTPUT，返回unknown。原有ECONNRESET、无finish截断、TIMEOUT/ABORTED及迟到响应保护保持。
 
 没有放宽100000字符/1024块限制，没有延长120000ms期限、自动换源或重试。完整stop后的空正文/不合格输出、明确max-tokens/tool-calls终态及明确认证/额度拒绝仍为已知失败。SDK包装的GENERATION_FAILED仍不能作为提供方停止或退款的证据。新增内部终态标记不进入持久化schema，原始错误与部分正文不保存为成功产物。
 
 回归：
 
-- 在[adapter测试](/Users/tinadong7036/Documents/开发项目/dsh-lab/packages/oasis-professional-service/test/dsh-generation-adapter.test.mjs)加入9组状态断言：超长、工具包、非法索引、超块数、伪终态均保持unknown；stop后空文本、max-tokens、tool-calls及stop后晚到无效数据保持已知失败。
-- 在[原生生命周期测试](/Users/tinadong7036/Documents/开发项目/dsh-lab/packages/oasis-professional-service/test/dsh-stream-lifecycle.test.mjs)加入local-text-limit。使用当前固定Cordis/LLM运行库和实际Workbench服务；提供方只返回100001字符，后续终态不被消费。运行持久化为unknown/INVALID_OUTPUT、无result/finishKind；序列化重开后，同key只观察，新key被WORKSPACE_GENERATION_ACTIVE拒绝，原生替身prepare/stream各1次。
+- 在[adapter测试](../../packages/oasis-professional-service/test/dsh-generation-adapter.test.mjs)加入9组状态断言：超长、工具包、非法索引、超块数、伪终态均保持unknown；stop后空文本、max-tokens、tool-calls及stop后晚到无效数据保持已知失败。
+- 在[原生生命周期测试](../../packages/oasis-professional-service/test/dsh-stream-lifecycle.test.mjs)加入local-text-limit。使用当前固定Cordis/LLM运行库和实际Workbench服务；提供方只返回100001字符，后续终态不被消费。运行持久化为unknown/INVALID_OUTPUT、无result/finishKind；序列化重开后，同key只观察，新key被WORKSPACE_GENERATION_ACTIVE拒绝，原生替身prepare/stream各1次。
 - 所有原生替身禁止fetch外传。先看到unit及原生服务均错误failed的红测，修复后相关31项全部通过。
 
 ### A2：冲突及错误态可取回草稿并明确恢复
 
-修改[完整页面](/Users/tinadong7036/Documents/开发项目/dsh-lab/packages/oasis-professional-service/src/client/PanelPages.js)、[草稿store](/Users/tinadong7036/Documents/开发项目/dsh-lab/packages/oasis-professional-service/src/client/workbench-store.js)及[Surface回调](/Users/tinadong7036/Documents/开发项目/dsh-lab/packages/oasis-professional-service/src/client/OasisWorkbenchSurface.js)。沿用既有冲突提示区域，复用已有放弃动作，不增加独立产品入口、依赖或持久化协议。
+修改[完整页面](../../packages/oasis-professional-service/src/client/PanelPages.js)、[草稿store](../../packages/oasis-professional-service/src/client/workbench-store.js)及[Surface回调](../../packages/oasis-professional-service/src/client/OasisWorkbenchSurface.js)。沿用既有冲突提示区域，复用已有放弃动作，不增加独立产品入口、依赖或持久化协议。
 
 conflict/error页面列出当前Workspace全部任务的dirty结果草稿，包括非活动任务；显示任务、版本和baseArtifact身份。逐字正文以可选中的只读textarea提供保全，生成内容不会执行为HTML。用户可先选中复制，再逐项点击“放弃此结果编辑”。草稿未处理完时禁用重新载入；全部明确处理后，才由用户另行点击“重新载入服务端版本（舍弃本地输入草稿）”。store原有dirty reload保护保持，不借UI修复清空或绕过。
 
@@ -30,11 +30,11 @@ conflict/error页面列出当前Workspace全部任务的dirty结果草稿，包�
 
 回归：
 
-- 新增[完整页面与store回归](/Users/tinadong7036/Documents/开发项目/dsh-lab/packages/oasis-professional-service/test/result-conflict-recovery.test.mjs)，纳入标准test/*.test.mjs。覆盖conflict/error两态、多任务逐字草稿、跨Workspace隔离、HTML惰性、逐项放弃、reload保护/恢复、过期草稿快照及保存中禁止放弃；4项通过。
-- 扩展[实际DOM夹具](/Users/tinadong7036/Documents/开发项目/dsh-lab/packages/oasis-professional-service/test/result-panel.browser.mjs)，通过createRoot/StrictMode挂载完整PanelPages，执行“取回正文→逐项放弃→显式reload”。error场景另覆盖reload失败后再明确恢复。旧4项版本/项目切换及固定审核场景继续执行，合计6/6通过。
+- 新增[完整页面与store回归](../../packages/oasis-professional-service/test/result-conflict-recovery.test.mjs)，纳入标准test/*.test.mjs。覆盖conflict/error两态、多任务逐字草稿、跨Workspace隔离、HTML惰性、逐项放弃、reload保护/恢复、过期草稿快照及保存中禁止放弃；4项通过。
+- 扩展[实际DOM夹具](../../packages/oasis-professional-service/test/result-panel.browser.mjs)，通过createRoot/StrictMode挂载完整PanelPages，执行“取回正文→逐项放弃→显式reload”。error场景另覆盖reload失败后再明确恢复。旧4项版本/项目切换及固定审核场景继续执行，合计6/6通过。
 - 实际浏览器红测为旧4项通过、完整conflict/error两项失败；修复后6项全部通过。未改系统剪贴板，仅从用户可选中的实际textarea读取逐字正文，未宣称原生复制/保存或Desktop验收。
 
-![六项真实浏览器组件回归通过](/Users/tinadong7036/Documents/开发项目/dsh-lab/.local/p1-repair-20261021/browser-green.png)
+六项真实浏览器组件回归通过（原本机图片 `$HOME/Documents/开发项目/dsh-lab/.local/p1-repair-20261021/browser-green.png`）
 
 ## 二 命令、结果及失败保留
 

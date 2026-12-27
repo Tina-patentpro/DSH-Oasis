@@ -36,7 +36,7 @@
 
 ## 新根生命周期与证据
 
-精确新根为 `/Users/tinadong7036/Documents/开发项目/DSH-Oasis/.dsh-test/f-profile-lifecycle-20261028-r2`；没有旧管理根迁移或userdata/认证复制。
+精确新根为 `$HOME/Documents/开发项目/DSH-Oasis/.dsh-test/f-profile-lifecycle-20261028-r2`；没有旧管理根迁移或userdata/认证复制。
 
 | 新根版本 | 准入SHA256 | 独立核对 |
 |---|---|---|
@@ -61,7 +61,7 @@
 | `python3 .local/f-profile-lifecycle-20261028/audit-independent/repair/run-repair-tests.py tool` | exit0；Node24.21.0，新2的11合同＋3独立测试，共14 pass/0 fail。 |
 | 同runner参数`embedded` | exit0；实际内置Node24.18.1，同14 pass/0 fail。 |
 | `python3 .local/f-profile-lifecycle-20261028/audit-independent/repair/verify-repair.py` | 最终exit0；109成员/21链接、3×195pin、三阶段三文件及6个公开IDB成员一致。 |
-| 固定工具Node `scripts/f-profile-lifecycle-2.mjs --check /Users/tinadong7036/Documents/开发项目/DSH-Oasis/.dsh-test/f-profile-lifecycle-20261028-r2` | exit0；由证据核验器记录完整argv/输出，不启动Desktop。 |
+| 固定工具Node `scripts/f-profile-lifecycle-2.mjs --check $HOME/Documents/开发项目/DSH-Oasis/.dsh-test/f-profile-lifecycle-20261028-r2` | exit0；由证据核验器记录完整argv/输出，不启动Desktop。 |
 
 实际Node测试argv为 `--test --test-reporter=tap scripts/tests/f-profile-lifecycle-2.test.mjs` 加本次独立 `repair/independent-repair.test.mjs`；没有重跑source1原测试或全scripts。作者新增119/119×两解释器日志与2条旧行为RED原样可核，本审计不把119计数当作全产品完成。
 

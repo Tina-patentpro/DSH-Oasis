@@ -6,7 +6,7 @@
 
 ## 执行前绑定
 
-实际目录 `/Users/tinadong7036/Documents/开发项目/DSH-Oasis`，分支main，HEAD `7972fea810436c0a62e2a5192d60808d1292eb5a`。原4项未提交规划文件已逐字节保全；本轮不切分支或顺手提交。生产源码不变，新增诊断夹具均在 `.local/m06-f-interruption-20261029`，使用zsh调用固定Node。
+实际目录 `$HOME/Documents/开发项目/DSH-Oasis`，分支main，HEAD `7972fea810436c0a62e2a5192d60808d1292eb5a`。原4项未提交规划文件已逐字节保全；本轮不切分支或顺手提交。生产源码不变，新增诊断夹具均在 `.local/m06-f-interruption-20261029`，使用zsh调用固定Node。
 
 [EXEC-R2记录](2026-10-29-m06-f-execution-preflight.json)绑定根/项目AGENTS、协同1.2.1、整体1.3.1／NS1-R1／P28、准确项目入口和本次用户范围；15项输入的完整字节hash及实际读取范围分别记录。相对上轮规划，原总计划仅有已知导航增量，其他对应身份未漂移。适用兼容矩阵读取与M06/F有关合同，旧研究/迁移补充只核身份，不宣称本轮通读或新增生产采用。
 
@@ -56,7 +56,7 @@ Fast39返回一个`output`正文声明，当前尚无已确认的转换把实际
 
 ### 后台R6与网站入口
 
-已定位并读取后台独立工作树的[完整产品R6技术交付](/Users/tinadong7036/.codex/worktrees/backend-unblocking-dev/绿洲慧写-后台4.0/docs/superpowers/execution/2026-10-29-full-product-adoption-r6/README.md)及其准确合同补充：有原生SDK/Fetch/RPC、隔离文件展示/ACK和UNKNOWN原查证据。它修正了旧BP28“完整产品接线未做”的技术起点；主登记README仍保留旧接续，不能据其旧句断言隔离工作从未发生。
+已定位并读取后台独立工作树的完整产品R6技术交付（原本机文件 `$HOME/.codex/worktrees/backend-unblocking-dev/绿洲慧写-后台4.0/docs/superpowers/execution/2026-10-29-full-product-adoption-r6/README.md`）及其准确合同补充：有原生SDK/Fetch/RPC、隔离文件展示/ACK和UNKNOWN原查证据。它修正了旧BP28“完整产品接线未做”的技术起点；主登记README仍保留旧接续，不能据其旧句断言隔离工作从未发生。
 
 R6仍是另一个固定隔离组合：formal_version=null、DB0/B00和N3原门未关闭，原独立R3 FAIL保留，修复为实施者验证；补丁仅在原工程`git apply --check`，没有实际应用到本DSH目录。R6的六个protected原生端点及循环回放运输不等于新版M06业务服务/schema、账户/资金接受或当前主目录采用。本轮仅消费其技术交付信息，不启动冷目标、不应用补丁。
 

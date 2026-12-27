@@ -8,7 +8,7 @@
 
 ## G02：装机、当前指针与指定原稿
 
-**装机观察 12:37:12.521–12:37:17.919 +08:00。** 隔离安装根为 `/Users/tinadong7036/Documents/开发项目/DSH-Oasis/.dsh-test/m06-native-business-recovery-20261108-r1`；安装登记 `current` 为 `2339cca5a2711bf7851443af5ec144312c0eff84372094e8b6f456e91dedf0e4`，checkpoint 3。安装登记原字节 SHA256 `9a7085ec31ebdc08fe066a4ace4da848519505c80f1848b8cf8893abf282deab`，该 release 的收据 `f931563d873baf8b63407912baf3f04e187c1f18e2fc569093a0af63939a4466` 与登记一致。[装机观察：原件绝对路径、完整 SHA256 和全条目差异](installation-observation.json)
+**装机观察 12:37:12.521–12:37:17.919 +08:00。** 隔离安装根为 `$HOME/Documents/开发项目/DSH-Oasis/.dsh-test/m06-native-business-recovery-20261108-r1`；安装登记 `current` 为 `2339cca5a2711bf7851443af5ec144312c0eff84372094e8b6f456e91dedf0e4`，checkpoint 3。安装登记原字节 SHA256 `9a7085ec31ebdc08fe066a4ace4da848519505c80f1848b8cf8893abf282deab`，该 release 的收据 `f931563d873baf8b63407912baf3f04e187c1f18e2fc569093a0af63939a4466` 与登记一致。[装机观察：原件绝对路径、完整 SHA256 和全条目差异](installation-observation.json)
 
 - 用只读遍历比对收据，程序 27,814 条、活动 Profile 16 条、release Profile 快照 16 条全部相符；普通文件核原字节及模式，符号链接核目标字面值。7 个 Profile 组件链接实际解析到当前 release。App Info.plist 为 Desktop 2.0.17；c0–c6 的准确包名、版本和 package.json 摘要见观察记录。业务组件 c3 为 `0.1.0-rc.5`。控制器 SHA256 `8338fec253a916eb780a8fc739f6d973ba22475772db98698543758a408ad405`，两个配套控制文件及 control/node 均和登记匹配。
 - 选择状态原件在 `data/userdata/profile-selection/state.json`，值为 `version=2, active=desktop`；磁盘 Profile 为 `data/home/profiles/desktop`，其业务组件链接解析至当前 release 的 `components/c3`。同一观察窗的进程可执行路径列表未匹配 DSH Desktop.app 或 deepseek-harness；不据此推断该窗之外的运行状态。本轮未执行安装控制器、签名验证或原生准入测试。
@@ -38,8 +38,8 @@
 
 AR7-G01 沿 [R03 限定核收][r03]，二十项文档意见原范围有效。原 [R01][r01]、历史 FAIL／UNKNOWN、九项缺件和前轮 [G02/G03][previous] 继续各按原记录。专业审阅、用户接受、发行及原费用授权彼此独立；历史 R7-02 真实调用余量为 0。本轮只新增证据文档，未启动应用或测试，未切换、审核、保存、重启、调用业务服务、联调、投递或提交。
 
-[dispatch]: </Users/tinadong7036/Documents/开发项目/docs/coordination/execution/2026-11-11-interface-r2-ar7-host-followup/dispatch-preflight.json>
-[r03]: </Users/tinadong7036/Documents/开发项目/docs/coordination/execution/2026-11-11-interface-r03-ar7-review/closeout.md>
-[r01]: </Users/tinadong7036/Documents/开发项目/docs/coordination/execution/2026-10-30-interface-stage1-closeout/closeout.md>
+[dispatch]: <$HOME/Documents/开发项目/docs/coordination/execution/2026-11-11-interface-r2-ar7-host-followup/dispatch-preflight.json>
+[r03]: <$HOME/Documents/开发项目/docs/coordination/execution/2026-11-11-interface-r03-ar7-review/closeout.md>
+[r01]: <$HOME/Documents/开发项目/docs/coordination/execution/2026-10-30-interface-stage1-closeout/closeout.md>
 [r702]: ../2026-11-10-r7-02-live-16384-r1/verification.json
 [previous]: ../2026-11-11-interface-r2-ar7-g02-g03/adoption-record.md

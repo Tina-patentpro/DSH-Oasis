@@ -30,7 +30,7 @@
 
 ## 1. 审计边界与准确身份
 
-实际根：`/Users/tinadong7036/Documents/开发项目/DSH-Oasis`；`dsh-lab`是兼容链接。分支`mac/continuity-v2`，HEAD `035fe82b3f97b983bb561fbefff9ae1ea9d42862`。项目与根AGENTS、协同README、projects.json、当前状态已读取；协同1.2.1、规划1.3.1。本轮只读核验源文件及材料，仅新增本报告，不修改作者证据、生产文件、原件或提供方资料。
+实际根：`$HOME/Documents/开发项目/DSH-Oasis`；`dsh-lab`是兼容链接。分支`mac/continuity-v2`，HEAD `035fe82b3f97b983bb561fbefff9ae1ea9d42862`。项目与根AGENTS、协同README、projects.json、当前状态已读取；协同1.2.1、规划1.3.1。本轮只读核验源文件及材料，仅新增本报告，不修改作者证据、生产文件、原件或提供方资料。
 
 开审读取及哈希核对时点：**2026-10-26T10:53:49.497059Z（上海18:53:49）**。以下是本报告的冻结对象；行号均指这组字节，后续同路径修订须另行复审。
 

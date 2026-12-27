@@ -1,6 +1,6 @@
 # F 固定审核引用与附件恢复：首轮审计修复返回
 
-日期：2026-10-27；根目录 `/Users/tinadong7036/Documents/开发项目/DSH-Oasis`，zsh；分支 `mac/continuity-v2`、HEAD `035fe82b3f97b983bb561fbefff9ae1ea9d42862`。本返回冻结修复候选，等待同一 GPT6.1 Max 独立子代理复审；不预写审计接受。
+日期：2026-10-27；根目录 `$HOME/Documents/开发项目/DSH-Oasis`，zsh；分支 `mac/continuity-v2`、HEAD `035fe82b3f97b983bb561fbefff9ae1ea9d42862`。本返回冻结修复候选，等待同一 GPT6.1 Max 独立子代理复审；不预写审计接受。
 
 首轮返回、执行清单、独立审计保持原字节。首轮结论仍是“固定审核引用具名无模型子集可接受，附件恢复两项 P2 不接受”；本轮不覆盖失败记录。逐成员关系、原版备份/重建说明、R7 pin、命令和退出证据见同名 `-repair-execution.json`。
 

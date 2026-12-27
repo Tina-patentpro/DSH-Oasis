@@ -28,7 +28,7 @@
 
 ## 准确私有候选及保全
 
-归档：`/Users/tinadong7036/Documents/开发项目/DSH-Oasis/.local/m06-zero-preview-20261107-r1/archive/oasis-professional-service-0.0.1.tgz`。
+归档：`$HOME/Documents/开发项目/DSH-Oasis/.local/m06-zero-preview-20261107-r1/archive/oasis-professional-service-0.0.1.tgz`。
 
 SHA256：`5160c4e910018e71cdd3f46452a2cc80b1cab6aab810bd4ae23dc5b5a7a89785`，140成员；[完整成员/解包指纹](package-member-inspection.json)。从d2b9a4b7/138成员父归档旁置衍生，只替换12个源码及同次客户端、增加2个源码；包仍private/0.0.1，许可元数据/第三方通知沿原内部候选，不代表Community License正式采用或首发投影。
 

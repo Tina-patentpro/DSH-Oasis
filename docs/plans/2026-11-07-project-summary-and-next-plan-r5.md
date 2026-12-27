@@ -32,8 +32,8 @@
 |---|---|
 | 公开候选 | oasis-professional-service 0.1.0-rc.1，private，123成员；归档SHA256 `a7cf9a5dd59db1da2c7fe34fb4eac413c3dbb0d2baad7ab88147c7bfaab63bc3` |
 | 当前bundle | SHA256 `061d3e6eb6dafb6183f0f1b3e85255010ddc741360913db997f93b17df701c9c`；已验证受控入口 `./m06-controlled-host-013`，其他入口不扩大声明 |
-| 原生预览已验根 | `/Users/tinadong7036/Documents/开发项目/DSH-Oasis/.dsh-test/m06-public-installed-20261107-r1` |
-| SDK恢复已验新根 | `/Users/tinadong7036/Documents/开发项目/DSH-Oasis/.dsh-test/m06-rc1-business-recovery-offline-20261107-r1`；同bundle/归档，独立安装身份f7315f31 |
+| 原生预览已验根 | `$HOME/Documents/开发项目/DSH-Oasis/.dsh-test/m06-public-installed-20261107-r1` |
+| SDK恢复已验新根 | `$HOME/Documents/开发项目/DSH-Oasis/.dsh-test/m06-rc1-business-recovery-offline-20261107-r1`；同bundle/归档，独立安装身份f7315f31 |
 | 公开资源 | `0.1.3-public.1`，容器e06aa152／manifest254a685f；本次SDK结果的catalog资源6858c8ed另列，不能相互代证 |
 | SDK业务稿 | `rc1-recovery-a`／`rc1-recovery-task`，记录revision9，业务JSON c911b85a；活跃任务字段为null，任务列表含该任务，尚未验UI选择/展示 |
 | 审核稿与当前文件 | 固定审核V1 a18c7550；显式修改后的磁盘稿4d486f42，matchesReviewed=false；固定版本资料未含磁盘新增标记，未发送 |

@@ -37,11 +37,11 @@
 
 | 输入/关系 | 本次采用及适用要求 |
 |---|---|
-| 整体计划 | `/Users/tinadong7036/Documents/开发项目/docs/superpowers/plans/2026-10-25-independent-projects-and-compatibility.md`；1.3.1 / NS1-R1 / P28 / P30；本次完整原始字节 SHA256 `99fbb471debe2cecd0dd7961577a7a9a900b14032c8bf508158abc63efc7382d` |
+| 整体计划 | `$HOME/Documents/开发项目/docs/superpowers/plans/2026-10-25-independent-projects-and-compatibility.md`；1.3.1 / NS1-R1 / P28 / P30；本次完整原始字节 SHA256 `99fbb471debe2cecd0dd7961577a7a9a900b14032c8bf508158abc63efc7382d` |
 | 机器索引 | `projects.json` 的master_plan与独立索引DSH path一致；状态沿两项 `role=current_entry`。整体 `current_followup` 解析到同对象P30，本项目解析到总计划 `oasis-plan-progress-p30` |
 | 适用补充 | NS1-R1保留任务/局部顺序；P28复用已验成果；P30明确既有API消费路线。研究补充的29目标/T01单列、规则进入制作继续适用，旧协同1.1/迁移观察由整体1.3.1及协同1.2.1接续 |
 | 兼容与合同 | 兼容矩阵1.3.1、交付合同1.2.1；适用 IC-RULES/SKILL/API/ACCOUNT/ACCOUNT-ENTRY/ARTIFACT。接口文档修订仍为草案，本次未核全部签收，不将其当已部署协议或统一启动门 |
-| 项目计划 | `/Users/tinadong7036/Documents/开发项目/DSH-Oasis/docs/plans/2026-10-25-dsh-oasis-master-plan.md`；1.3.1 / P30；修改前 SHA256 `c0657d2dcf3c55b6decdbce6790750b21e738be82dce8f393a5f312a8b4a573e`，原件已保全；完整路径/hash见输入记录 |
+| 项目计划 | `$HOME/Documents/开发项目/DSH-Oasis/docs/plans/2026-10-25-dsh-oasis-master-plan.md`；1.3.1 / P30；修改前 SHA256 `c0657d2dcf3c55b6decdbce6790750b21e738be82dce8f393a5f312a8b4a573e`，原件已保全；完整路径/hash见输入记录 |
 | 代码身份 | 当前实际分支 `codex/pdf-m06-minimal-20261029`，HEAD `7972fea810436c0a62e2a5192d60808d1292eb5a`，存在128份预存修改/未跟踪文件。与AGENTS历史 `mac/continuity-v2` 描述不同；保留实际分支，不切换或顺手提交。HEAD不代表全部当前源码 |
 
 **符合项：** 首模板不变；双来源共用输入/审核/产物；账户财务页面归workarea；本地文字不等待PDF、后台整体或网站页面；各格式独立准入；保留原G/H顺序及历史FAIL/UNKNOWN。

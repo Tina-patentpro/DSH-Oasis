@@ -6,7 +6,7 @@
 |---|---|
 | 业务包 | oasis-professional-service 0.1.0-rc.1，123成员归档a7cf9a5d；与原公开候选相同，未重建/重包 |
 | bundle | `061d3e6eb6dafb6183f0f1b3e85255010ddc741360913db997f93b17df701c9c` |
-| 新根 | `/Users/tinadong7036/Documents/开发项目/DSH-Oasis/.dsh-test/m06-rc1-business-recovery-offline-20261107-r1` |
+| 新根 | `$HOME/Documents/开发项目/DSH-Oasis/.dsh-test/m06-rc1-business-recovery-offline-20261107-r1` |
 | task / run | rc1-recovery-task／`v340-18c30218-54f7-4d73-a0fb-18ccca8b6ae7`，workspace rc1-recovery-a，evidenceKind=synthetic |
 | 修订版 | `revision-0c324380-1be7-459a-b737-b0afc184f521`；持久化record revision9 |
 | 审核版MD SHA256 | `a18c75504f2609cf579540e80533424eaac54b0870e770b42453ce11f52b599b` |

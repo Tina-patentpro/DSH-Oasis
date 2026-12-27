@@ -12,7 +12,7 @@
 
 ## 最小改动
 
-仅在既有[`m06-workarea-material-packet.js`](/Users/tinadong7036/Documents/开发项目/DSH-Oasis/packages/oasis-professional-service/src/m06-workarea-material-packet.js)追加两个纯函数，没有改R1原函数、普通Host/共同界面/来源挂接、账户/项目绑定、底层API路径或收费逻辑：
+仅在既有[`m06-workarea-material-packet.js`](../../packages/oasis-professional-service/src/m06-workarea-material-packet.js)追加两个纯函数，没有改R1原函数、普通Host/共同界面/来源挂接、账户/项目绑定、底层API路径或收费逻辑：
 
 1. `prepareM06WorkareaConstrainedCalibration`生成独立的`m06-workarea-material-packet-2`。保留原共同values、receipts、inputHash、缺项状态和手动指令；材料文件新增完整Host输入警示、事实来源与要求角色、明确的语义约束。User_input保留手动指令并显式附加校准指令，不塞入交底或要求正文，不把要求转成技术事实。六个legacy段落字段仍为空。
 2. `inspectM06WorkareaCalibrationResult`只检查归一化响应身份、有界正文、三节内容及已知缺项确认行，保留原正文和SHA256。文件结果不能冒充本次纯正文合同，UNKNOWN、错误key、无效Unicode和超限输入不产生批准或重试。没有网络、上传、创建、审核写入或派发能力。
@@ -39,9 +39,9 @@ R2指令明确：
 | 原文离线检查 | `contract-mismatch`：缺三节及`未提供：upstream_md_file`确认行；原工程审阅的材料一致性FAIL保持 |
 | 伪装反例 | 在同一补造结构正文外补齐三节、警示和来源声称，仍为`requires-source-review`，不批准、不宣称支持成立 |
 
-实际归一化响应作为公开自编材料的测试夹具保存在[`m06-fast39-r1-calibration-20261031.json`](/Users/tinadong7036/Documents/开发项目/DSH-Oasis/packages/oasis-professional-service/test/fixtures/m06-fast39-r1-calibration-20261031.json)，仅供回归，不导入生成材料。缺前序、警示或要求文字没有被替换为合成技术事实，未使用结构关键词黑名单假装完整来源审核。
+实际归一化响应作为公开自编材料的测试夹具保存在[`m06-fast39-r1-calibration-20261031.json`](../../packages/oasis-professional-service/test/fixtures/m06-fast39-r1-calibration-20261031.json)，仅供回归，不导入生成材料。缺前序、警示或要求文字没有被替换为合成技术事实，未使用结构关键词黑名单假装完整来源审核。
 
-当前可审的[完整R2提案](/Users/tinadong7036/Documents/开发项目/DSH-Oasis/.local/m06-fast39-semantics-20261031/proposal.json)、[材料包](/Users/tinadong7036/Documents/开发项目/DSH-Oasis/.local/m06-fast39-semantics-20261031/m06-materials-r2.txt)及[离线回放](/Users/tinadong7036/Documents/开发项目/DSH-Oasis/.local/m06-fast39-semantics-20261031/offline-replay.json)均已落盘，未上传。文件输入仅记为等待全新授权后的实际上传回执，不复用旧URL、不形成可直接提交的创建请求。共同inputHash相同不表示旧确认可复用：R2材料和指令指纹已改变，未来须冻结这组新传输内容及当前服务/价格/归属，旧一次许可已消费。
+当前可审的完整R2提案（原本机文件 `$HOME/Documents/开发项目/DSH-Oasis/.local/m06-fast39-semantics-20261031/proposal.json`）、材料包（原本机文件 `$HOME/Documents/开发项目/DSH-Oasis/.local/m06-fast39-semantics-20261031/m06-materials-r2.txt`）及离线回放（原本机文件 `$HOME/Documents/开发项目/DSH-Oasis/.local/m06-fast39-semantics-20261031/offline-replay.json`）均已落盘，未上传。文件输入仅记为等待全新授权后的实际上传回执，不复用旧URL、不形成可直接提交的创建请求。共同inputHash相同不表示旧确认可复用：R2材料和指令指纹已改变，未来须冻结这组新传输内容及当前服务/价格/归属，旧一次许可已消费。
 
 ## 验证
 

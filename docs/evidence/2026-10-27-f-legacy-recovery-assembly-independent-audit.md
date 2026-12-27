@@ -8,7 +8,7 @@
 
 ## 1. 审计对象与权限
 
-根目录 `/Users/tinadong7036/Documents/开发项目/DSH-Oasis`，zsh，分支 `mac/continuity-v2`，BASE=HEAD=`035fe82b3f97b983bb561fbefff9ae1ea9d42862`。审计的是本批具名未提交文件及准确冻结清单，不把整个既有脏工作区归为本批。
+根目录 `$HOME/Documents/开发项目/DSH-Oasis`，zsh，分支 `mac/continuity-v2`，BASE=HEAD=`035fe82b3f97b983bb561fbefff9ae1ea9d42862`。审计的是本批具名未提交文件及准确冻结清单，不把整个既有脏工作区归为本批。
 
 | 对象 | 本轮独立复算SHA256 |
 |---|---|
@@ -29,7 +29,7 @@
 
 ### F-LA-A01 / P2：准入没有把实际App和Node重新绑定到已审来源
 
-位置：[f-development-assembly.mjs:59](/Users/tinadong7036/Documents/开发项目/DSH-Oasis/scripts/f-development-assembly.mjs:59)，实际启动使用该文件95–102行。
+位置：[f-development-assembly.mjs:59](../../scripts/f-development-assembly.mjs#L59)，实际启动使用该文件95–102行。
 
 `baseFor()`验证了R7原件，`composition()`重新推导了依赖/配置，但`verifyFAssembly()`没有要求`pin.app`、`pin.node`与R7相同。`verifyPins(pin)`只验证清单中已有条目；原App被正确验证，并不证明`--start`最终选用的就是该App。95–98行随后直接采用可改写的`pin.app/node`。
 
@@ -41,7 +41,7 @@
 
 ### F-LA-A02 / P2：物化冻结只信布尔及文件存在，实际解析可以偏离
 
-位置：[f-development-assembly.mjs:73](/Users/tinadong7036/Documents/开发项目/DSH-Oasis/scripts/f-development-assembly.mjs:73)、同文件76–88行。
+位置：[f-development-assembly.mjs:73](../../scripts/f-development-assembly.mjs#L73)、同文件76–88行。
 
 `requireMaterialized`只读取`pin.materialized`；seal只确认四个metadata文件存在、记录其hash，并在seal当时检查三个强制依赖的realpath。后续verify没有要求完整物化pin集合、metadata结构/固定解析闭包或当前依赖link目标仍正确。
 
@@ -57,7 +57,7 @@
 
 ### F-LA-A03 / P2：临时恢复slot有检查后覆盖窗口
 
-位置：[recovery-client-template.js:13](/Users/tinadong7036/Documents/开发项目/DSH-Oasis/.local/f-orphan-assembly-20261027/recovery-client-template.js:13)，15–21行；实际`proof/lib/client.js`中的同一seed代码。
+位置：recovery-client-template.js:13（原本机文件 `$HOME/Documents/开发项目/DSH-Oasis/.local/f-orphan-assembly-20261027/recovery-client-template.js:13`），15–21行；实际`proof/lib/client.js`中的同一seed代码。
 
 seed在13行检查checkpoint/fence为空，随后逐文件异步计算SHA，21行直接写fence并`store.put()`。异步期间产生的新草稿checkpoint/fence没有再次参与原子拒绝条件，可能被旧恢复包覆盖。原生checkpoint控制器自己的非覆盖保护，不能保护另一个直接写IDB的seed操作。
 

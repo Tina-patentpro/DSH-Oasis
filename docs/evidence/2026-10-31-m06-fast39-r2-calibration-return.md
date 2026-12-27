@@ -47,7 +47,7 @@
 
 ## 原文、保存与恢复
 
-[R2校准原文](/Users/tinadong7036/Documents/开发项目/DSH-Oasis/.dsh-test/m06-live-20261030-r2/workspace-a/claims_fast39_r2_calibration_20261031210121_OIW.md)逐字无覆盖保存，SHA256 `48f619c5b6de781235b9b24a31dbafe0e8f2903864807b6152be89d625105b55`。同目录`.calibration.json`为失败工程审阅旁注，不是V3.4.0批准快照。实际在原生文件预览打开，并在恢复普通候选后确认原文预览重启恢复。
+R2校准原文（原本机文件 `$HOME/Documents/开发项目/DSH-Oasis/.dsh-test/m06-live-20261030-r2/workspace-a/claims_fast39_r2_calibration_20261031210121_OIW.md`）逐字无覆盖保存，SHA256 `48f619c5b6de781235b9b24a31dbafe0e8f2903864807b6152be89d625105b55`。同目录`.calibration.json`为失败工程审阅旁注，不是V3.4.0批准快照。实际在原生文件预览打开，并在恢复普通候选后确认原文预览重启恢复。
 
 原文未修写为合格稿，未批准、未制造编辑再审通过或对话引用通过记录。原本地已审核固定版本的完整未发送草稿保持，未发送对话。普通业务Workspace记录、本地已审Markdown及快照、原失败运行、R1原文/回执与历史证据保持原样。
 

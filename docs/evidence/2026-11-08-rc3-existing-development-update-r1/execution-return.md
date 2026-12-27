@@ -8,7 +8,7 @@
 
 | 项目 | 实际身份 |
 | --- | --- |
-| 原有开发安装根 | `/Users/tinadong7036/Documents/开发项目/DSH-Oasis/.dsh-test/m06-native-business-recovery-20261108-r1`；保留历史路径名，不另建安装根 |
+| 原有开发安装根 | `$HOME/Documents/开发项目/DSH-Oasis/.dsh-test/m06-native-business-recovery-20261108-r1`；保留历史路径名，不另建安装根 |
 | 当前业务包 | `0.1.0-rc.3`，125成员；归档SHA256 `b54454a5de8d18851288e73aae7d186c5e4562f029674f0f7ef615f430fa60b6` |
 | 当前bundle | `f03100c7f31b5100e886374e61aac07132421a5107365cfc2baa38996bec58bc` |
 | 当前控制器 | `0398b0c882b3a78186239ab43872a3b67944d65fa60b886a84a27cf3b23fa085` |

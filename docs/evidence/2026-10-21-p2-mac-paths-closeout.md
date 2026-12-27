@@ -1,12 +1,12 @@
 # P2旧路径测试修复、全量回归与复审
 
-日期：2026-10-21。根目录 `/Users/tinadong7036/Documents/开发项目/dsh-lab`；分支 `mac/continuity-v2`；HEAD保持 `84c0cc5bd103a1860e2490494f3f50a1be8404d1`。依据用户本次明确修复指令，关闭[供应链与Mac测试复审](/Users/tinadong7036/Documents/开发项目/dsh-lab/docs/evidence/2026-10-21-supply-chain-mac-tests-reaudit.md)的A1/P2；单代理实施及复审。
+日期：2026-10-21。根目录 `$HOME/Documents/开发项目/dsh-lab`；分支 `mac/continuity-v2`；HEAD保持 `84c0cc5bd103a1860e2490494f3f50a1be8404d1`。依据用户本次明确修复指令，关闭[供应链与Mac测试复审](2026-10-21-supply-chain-mac-tests-reaudit.md)的A1/P2；单代理实施及复审。
 
 **裁定：A1/P2在正式测试范围关闭。两项旧路径测试均实际执行，活跃主包与本次新建干净树分别905/905通过、0失败、0跳过；Mac安全与启动26/26通过。未发现本次范围新增P1/P2回归。真实Desktop、正常重启与发行验收仍未完成。**
 
 ## 修复内容与断言保全
 
-仅修改[正式测试文件](/Users/tinadong7036/Documents/开发项目/dsh-lab/packages/oasis-professional-service/test/native-offline-runtime.test.mjs)：移除两处依赖stage2-desktop存在性的skip；将两处执行路径统一为显式批准的当前平台隔离Home。Mac为基于import.meta.url定位的 `.dsh-test/mac-dev/home`，不依赖cwd；Windows分支使用当前产品已有的isolated-dev-20260913/home批准路径。本次仅在Mac执行，未宣称完成Windows实机复测。
+仅修改[正式测试文件](../../packages/oasis-professional-service/test/native-offline-runtime.test.mjs)：移除两处依赖stage2-desktop存在性的skip；将两处执行路径统一为显式批准的当前平台隔离Home。Mac为基于import.meta.url定位的 `.dsh-test/mac-dev/home`，不依赖cwd；Windows分支使用当前产品已有的isolated-dev-20260913/home批准路径。本次仅在Mac执行，未宣称完成Windows实机复测。
 
 原四个测试、全部8行assert断言代码（含四项inject循环）、预期值、服务名单及环境变量try/finally恢复均保留。机器比对记录 `assertion-preservation.json`；没有mock环境判定、删除原断言、放宽产品门禁或创建假运行回执。测试注释明确：干净测试树只需准备空的批准Home目录，缺失时失败，不自动跳过；测试本身不创建或读取Profile内容、不调用插件apply。
 
@@ -45,4 +45,4 @@
 
 不受恢复件影响的A1正式测试遗漏已经关闭；其他阶段5业务合同、页面、资源及API映射等工作仍按各自计划和前置条件推进，本报告不宣称这些独立范围完成。前轮905/903/2及P2未修复报告保留为历史，本报告和最新状态更新其当前结论。
 
-全部本轮证据：`/Users/tinadong7036/Documents/开发项目/dsh-lab/.local/p2-mac-paths-20261021/`。
+全部本轮证据：`$HOME/Documents/开发项目/dsh-lab/.local/p2-mac-paths-20261021/`。

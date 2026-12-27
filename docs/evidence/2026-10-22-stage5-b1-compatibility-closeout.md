@@ -29,9 +29,9 @@
 
 ## 3. 新鲜验证命令与结果
 
-根目录`/Users/tinadong7036/Documents/开发项目/dsh-lab`，实际shell为zsh；Node固定为`tools/node-v24.21.0-darwin-arm64/bin/node`。主包工作目录为根下`packages/oasis-professional-service`。所有调用使用私有构建HOME/缓存、合成开关和固定工具，代理指向本机不可用端口；未安装依赖。
+根目录`$HOME/Documents/开发项目/dsh-lab`，实际shell为zsh；Node固定为`tools/node-v24.21.0-darwin-arm64/bin/node`。主包工作目录为根下`packages/oasis-professional-service`。所有调用使用私有构建HOME/缓存、合成开关和固定工具，代理指向本机不可用端口；未安装依赖。
 
-原始账本：`/Users/tinadong7036/Documents/开发项目/dsh-lab/.local/stage5-b1-compat-repair-20261022/commands.jsonl`，含完整argv/cwd/UTC/退出码；各日志和验证汇总位于同目录。
+原始账本：`$HOME/Documents/开发项目/dsh-lab/.local/stage5-b1-compat-repair-20261022/commands.jsonl`，含完整argv/cwd/UTC/退出码；各日志和验证汇总位于同目录。
 
 | 命令/日志 | 本次结果 | 退出码 |
 | --- | --- | --- |
@@ -71,6 +71,6 @@ B1在本批代码/合同/合成持久化范围关闭，当前范围没有发现�
 
 后续可继续按已确认设计推进共同页面及审核/保存接线、业务资源/原生适配器的无模型接线、逐节点API精确映射与已有绑定证据、非文本解析，以及候选包清单/合成迁移回退准备；重大UI变化、真实调用和发布仍需各自明确条件。本批没有开始这些下游实现。
 
-指定2.0.17旧恢复路径及旁置应用仍缺失。F1/R1固定恢复与完整候选准入、R6/F3/F4实际Desktop编辑/审核/原生文件/对话草稿/正常重启、安装升级回退和发行仍待验；两种check继续在`/Users/tinadong7036/Applications/DSH Desktop.app/Contents/MacOS/DSH Desktop`报`Pinned file drift`并退出1，不替换pin或放行2.0.18。
+指定2.0.17旧恢复路径及旁置应用仍缺失。F1/R1固定恢复与完整候选准入、R6/F3/F4实际Desktop编辑/审核/原生文件/对话草稿/正常重启、安装升级回退和发行仍待验；两种check继续在`$HOME/Applications/DSH Desktop.app/Contents/MacOS/DSH Desktop`报`Pinned file drift`并退出1，不替换pin或放行2.0.18。
 
 本批未启动Desktop或实际DSH进程，未新增真实模型/API、认证/登录/上传/费用/对话发送，未改日常HOME/Profile/应用/准入，未提交/推送/发布。真实调用继续受当前用户禁令及独立数据/费用预算条件限制。

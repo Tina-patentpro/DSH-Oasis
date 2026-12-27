@@ -12,7 +12,7 @@
 
 | 项目 | 本次实际对象 |
 |---|---|
-| 安装根 | `/Users/tinadong7036/Documents/开发项目/DSH-Oasis/.dsh-test/m06-zero-preview-installed-20261107-r1` |
+| 安装根 | `$HOME/Documents/开发项目/DSH-Oasis/.dsh-test/m06-zero-preview-installed-20261107-r1` |
 | bundle SHA256 | `7aca55e9d5ccf7be21d20a3a33a7a02cbac256b7e725e69bca913ae03d624af5` |
 | 业务归档 SHA256 | `5160c4e910018e71cdd3f46452a2cc80b1cab6aab810bd4ae23dc5b5a7a89785` |
 | 固定组合 | Desktop2.0.17／DSH0.2.0-rc.2／Sidebar0.24.1／Cordis4.0.4／Node24.21.0／pnpm11.8.0，checkpoint3 |

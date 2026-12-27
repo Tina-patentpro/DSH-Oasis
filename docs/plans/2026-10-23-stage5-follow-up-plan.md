@@ -466,7 +466,7 @@ B尚未执行，C—H仍未完成。下一批继续B：冻结14节点×2来源�
 
 每批执行时先冻结当前HEAD、既有修改与历史证据，写正式失败回归，再实现最小变更；先受影响组，集成收口再运行全量。保留红/绿/装配失败与撤回反例，不删断言、skip缺陷或改pin让测试过。无变化不重复全量。
 
-基础命令均在`/Users/tinadong7036/Documents/开发项目/dsh-lab`以zsh执行；以下只列供未来实施，本轮不运行：
+基础命令均在`$HOME/Documents/开发项目/dsh-lab`以zsh执行；以下只列供未来实施，本轮不运行：
 
 ```sh
 tools/bin/node --test --test-concurrency=1 packages/oasis-professional-service/test/v340-*.test.mjs

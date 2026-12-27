@@ -1,6 +1,6 @@
 # 阶段5 D0默认样式布尔修复全面复审
 
-2026-10-24，Asia/Shanghai。仓库`/Users/tinadong7036/Documents/开发项目/dsh-lab`，`mac/continuity-v2`，HEAD `035fe82b3f97b983bb561fbefff9ae1ea9d42862`。起点工作区干净，本轮单代理审计，不实施修复或新增正式测试；此前修复、FAIL和提交/推送事实不回写。
+2026-10-24，Asia/Shanghai。仓库`$HOME/Documents/开发项目/dsh-lab`，`mac/continuity-v2`，HEAD `035fe82b3f97b983bb561fbefff9ae1ea9d42862`。起点工作区干净，本轮单代理审计，不实施修复或新增正式测试；此前修复、FAIL和提交/推送事实不回写。
 
 ## 结论：布尔修复成立，确认1项相邻P2遗漏
 

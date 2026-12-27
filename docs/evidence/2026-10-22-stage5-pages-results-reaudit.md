@@ -1,6 +1,6 @@
 # 阶段5共同页面及编辑、审核、保存闭环全面审计
 
-日期：2026-10-22，Asia/Shanghai。根目录：`/Users/tinadong7036/Documents/开发项目/dsh-lab`。分支`mac/continuity-v2`，HEAD `84c0cc5bd103a1860e2490494f3f50a1be8404d1`。
+日期：2026-10-22，Asia/Shanghai。根目录：`$HOME/Documents/开发项目/dsh-lab`。分支`mac/continuity-v2`，HEAD `84c0cc5bd103a1860e2490494f3f50a1be8404d1`。
 
 **结论：确认5项P2，均未修复；本切片不能按“无遗留问题”收口。** 常规编辑、明确审核、文件不覆盖保存及重开路径仍通过，未发现本次已审范围的P0/P1。阶段5整体仍未完成。此结论更新上轮闭环完成的适用边界，保留上轮报告及全部失败材料。
 

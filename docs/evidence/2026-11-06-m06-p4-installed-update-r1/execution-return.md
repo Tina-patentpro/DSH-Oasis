@@ -4,7 +4,7 @@
 
 ## 准确对象与结果
 
-业务归档`6f2f16e771cb56bf5514b35de87bbf0903d6bd4faabad36cfef4f4ac327504bb`已装配到新内部安装bundle `1c5baba6844b1b9e28e3cfd0c0a8913cf68bb1857f317d68096851c0eefe4bef`。新根：`/Users/tinadong7036/Documents/开发项目/DSH-Oasis/.dsh-test/m06-p4-unknown-update-20261106-r1`。相对旧db673f66包仅3件业务源码和新template归档身份变化；App/固定运行时、客户端、业务资源及原2个guard不改，没有重写旧bundle/收据/expected hash。
+业务归档`6f2f16e771cb56bf5514b35de87bbf0903d6bd4faabad36cfef4f4ac327504bb`已装配到新内部安装bundle `1c5baba6844b1b9e28e3cfd0c0a8913cf68bb1857f317d68096851c0eefe4bef`。新根：`$HOME/Documents/开发项目/DSH-Oasis/.dsh-test/m06-p4-unknown-update-20261106-r1`。相对旧db673f66包仅3件业务源码和新template归档身份变化；App/固定运行时、客户端、业务资源及原2个guard不改，没有重写旧bundle/收据/expected hash。
 
 实际控制器完成旧基线新装→新包升级→旧包回退→重新选择已封存新目标。新目标目前为active；实际Desktop配置准备及两个解析锚点核得604内部链接、Host/客户端/bundle同组件、唯一M06受控入口、57619/loopback、无需迁移、warnings为空，五项Profile元数据重准备不变。目标134业务成员逐字节绑定原归档，实际完整安装检查通过。没有App/Host启动或端口实际监听证据。
 

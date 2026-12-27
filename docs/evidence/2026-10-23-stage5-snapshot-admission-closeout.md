@@ -1,6 +1,6 @@
 # 阶段5长稿输入快照准入修复及复审
 
-日期：2026-10-23，Asia/Shanghai。开发根目录 `/Users/tinadong7036/Documents/开发项目/dsh-lab`，分支 `mac/continuity-v2`，HEAD保持 `84c0cc5bd103a1860e2490494f3f50a1be8404d1`。
+日期：2026-10-23，Asia/Shanghai。开发根目录 `$HOME/Documents/开发项目/dsh-lab`，分支 `mac/continuity-v2`，HEAD保持 `84c0cc5bd103a1860e2490494f3f50a1be8404d1`。
 
 **结论：已修复重复全文导致合法长稿被2MiB输入快照准入拒绝的问题。两种来源标签的约817KB实际临时保存稿均通过相邻节点createV340Run准入、内部合成执行、客户端RPC投影及审核保存、仓库重开。原容量保护及历史数据读取保持，单代理作者复审未遗留本范围已知P1/P2。** 不代表真实模型/API或Desktop验收，阶段5整体仍未完成。
 

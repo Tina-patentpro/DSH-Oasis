@@ -1,6 +1,6 @@
 # R2–R4修复内容与测试结果复审
 
-日期：2026-10-21。审计对象为[修复计划](../plans/2026-10-21-audit-remediation-plan.md)的R2–R4实现、[修复收口报告](2026-10-21-audit-remediation-closeout.md)及其测试回执。根目录 `/Users/tinadong7036/Documents/开发项目/dsh-lab`，分支 `mac/continuity-v2`，HEAD `84c0cc5bd103a1860e2490494f3f50a1be8404d1`。
+日期：2026-10-21。审计对象为[修复计划](../plans/2026-10-21-audit-remediation-plan.md)的R2–R4实现、[修复收口报告](2026-10-21-audit-remediation-closeout.md)及其测试回执。根目录 `$HOME/Documents/开发项目/dsh-lab`，分支 `mac/continuity-v2`，HEAD `84c0cc5bd103a1860e2490494f3f50a1be8404d1`。
 
 **结论：仍有两项P1，不能确认本轮修复完整或无回归。F2因终态前本地校验中断仍错误解锁而重开；F3因冲突页面与新增草稿保护组合形成恢复死路而重开。F4在本次源码检查、节点测试与浏览器组件范围未发现新增回归，Desktop验收仍待执行。** 原收口报告及旧成功/失败回执保留为历史，以本报告作为较新的审计裁定。
 
@@ -10,7 +10,7 @@
 
 ### A1 / P1：终态前的本地流校验失败仍错误解除未决保护
 
-位置：[本地文本上限校验](/Users/tinadong7036/Documents/开发项目/dsh-lab/packages/oasis-professional-service/src/dsh-generation-adapter.js:118)、[异常分类](/Users/tinadong7036/Documents/开发项目/dsh-lab/packages/oasis-professional-service/src/dsh-generation-adapter.js:206)。属于R2遗漏，不能将已修复的ECONNRESET/正常耗尽但无finish场景推广为所有不确定中断均已修复。
+位置：[本地文本上限校验](../../packages/oasis-professional-service/src/dsh-generation-adapter.js#L118)、[异常分类](../../packages/oasis-professional-service/src/dsh-generation-adapter.js#L206)。属于R2遗漏，不能将已修复的ECONNRESET/正常耗尽但无finish场景推广为所有不确定中断均已修复。
 
 触发：原生运行库已派发请求，提供方输出超过100000字符；客户端在消费text-delta时立即抛出 `INVALID_OUTPUT`，尚未读到权威finish。该异常没有uncertain标记，catch只对GENERATION_FAILED或显式truncated保持unknown，最终返回failed。finally中的本地abort/iterator.return没有提供方取消或停止计费的回执。
 
@@ -37,7 +37,7 @@
 
 ### A2 / P1：保存冲突后草稿保留在内存，但界面无法取回或放弃
 
-位置：[新增reloadWorkspace草稿保护](/Users/tinadong7036/Documents/开发项目/dsh-lab/packages/oasis-professional-service/src/client/workbench-store.js:744)、[冲突页面提前返回](/Users/tinadong7036/Documents/开发项目/dsh-lab/packages/oasis-professional-service/src/client/PanelPages.js:78)。这是R3与既有冲突UI组合产生的回归。
+位置：[新增reloadWorkspace草稿保护](../../packages/oasis-professional-service/src/client/workbench-store.js#L744)、[冲突页面提前返回](../../packages/oasis-professional-service/src/client/PanelPages.js#L78)。这是R3与既有冲突UI组合产生的回归。
 
 触发步骤：
 
@@ -52,7 +52,7 @@
 
 修复方向：在冲突/错误态提供可访问的原草稿保全及显式放弃入口，区分结果编辑草稿与输入草稿，保持项目/任务/run/baseArtifact身份；不能通过自动清空dirty或绕过保护恢复reload。补完整页面的保存冲突→取回/复制→明确处理→重新载入测试，并覆盖其他任务存在dirty草稿的情况。
 
-![完整页面冲突恢复复现](/Users/tinadong7036/Documents/开发项目/dsh-lab/.local/remediation-reaudit-20261021/browser.png)
+完整页面冲突恢复复现（原本机图片 `$HOME/Documents/开发项目/dsh-lab/.local/remediation-reaudit-20261021/browser.png`）
 
 ## 二 新鲜测试与构建
 

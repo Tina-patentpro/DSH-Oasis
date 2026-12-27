@@ -156,7 +156,7 @@ PDF：目标已明确，G1余项、G2原件/许可闭包、G4硬内存/隔离等
 
 ## 1. 绑定、核对窗口与证据层
 
-用户指定逻辑路径`/Users/tinadong7036/Documents/开发项目/dsh-lab`现为指向`DSH-Oasis`的符号链接；实际根及git顶层均为`/Users/tinadong7036/Documents/开发项目/DSH-Oasis`。分支`mac/continuity-v2`，HEAD `035fe82b3f97b983bb561fbefff9ae1ea9d42862`。这不是新建/迁移仓库；原未提交修改保留。逻辑/实际根的关系仅是本次观察，不作为未来读取授权；D1仍须按当前权威Workspace身份绑定。
+用户指定逻辑路径`$HOME/Documents/开发项目/dsh-lab`现为指向`DSH-Oasis`的符号链接；实际根及git顶层均为`$HOME/Documents/开发项目/DSH-Oasis`。分支`mac/continuity-v2`，HEAD `035fe82b3f97b983bb561fbefff9ae1ea9d42862`。这不是新建/迁移仓库；原未提交修改保留。逻辑/实际根的关系仅是本次观察，不作为未来读取授权；D1仍须按当前权威Workspace身份绑定。
 
 私有证据根为`.local/stage5-d1-u0-20261025/`：`binding.json`、`runtime.json`、`packages.json`、`artifact-scope.json`、`development-parser-presence.json`、`native-links.json`、`resource-reference.json`、`inputs.json`。它们是本机核对记录，不进入分发包。正文中的“已见”仅指这些固定路径及本轮读取字节。
 
@@ -206,7 +206,7 @@ PDF：目标已明确，G1余项、G2原件/许可闭包、G4硬内存/隔离等
 本轮只读核对7个既有lxml `.cpython-312-darwin.so`文件及其`otool -L`；etree文件SHA256 `bbaace26c7e134c5d6941e72c8a1003d2422f49377dc0307fdd7679507d56031`。WHEEL声明universal2，链接显示x86_64/arm64两片；**架构包含arm64并不解决CPython ABI差异**。开发解释器需要cpython-314；D0真实加载失败原文仍为：
 
 ```text
-ImportError: cannot import name 'etree' from 'lxml' (/Users/tinadong7036/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/lxml/__init__.py)
+ImportError: cannot import name 'etree' from 'lxml' ($HOME/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/lxml/__init__.py)
 ```
 
 本轮不重复导入。7个扩展的动态链接输出只显示系统libSystem；这不能证明没有静态包含的libxml2/libxslt及其它代码，也不能证明这些版本/许可证已闭合。它们的构建来源、静态组成、版本、许可/通知及所选分发件对应关系仍缺。开发Python可执行的系统框架/库链接也已记录，尚未枚举整套stdlib扩展的闭包。

@@ -6,7 +6,7 @@
 
 ## 1. 绑定、G1决定与执行边界
 
-逻辑`/Users/tinadong7036/Documents/开发项目/dsh-lab`链接实际`/Users/tinadong7036/Documents/开发项目/DSH-Oasis`，git顶层同实际根；mac/continuity-v2，HEAD `035fe82b3f97b983bb561fbefff9ae1ea9d42862`。既有未提交内容保全，原件和私有证据留`.local/stage5-d1-acquisition-20261025/`，原件不进Git/产品包。
+逻辑`$HOME/Documents/开发项目/dsh-lab`链接实际`$HOME/Documents/开发项目/DSH-Oasis`，git顶层同实际根；mac/continuity-v2，HEAD `035fe82b3f97b983bb561fbefff9ae1ea9d42862`。既有未提交内容保全，原件和私有证据留`.local/stage5-d1-acquisition-20261025/`，原件不进Git/产品包。
 
 用户已选PDF先行、macOS arm64、独立Python3.14.8，DOCX独立解阻。执行中按该目标选定Astral python-build-standalone固定发行20261003作为**工程候选原件来源**，原始发布commit为`5e46737f6480fc315ebfea83866910cbfcc772f0`，release元数据标immutable。此技术选择不改变Python版本、平台或原pin，不等于用户/发行验收。
 
