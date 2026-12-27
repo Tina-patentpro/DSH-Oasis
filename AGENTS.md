@@ -1,30 +1,31 @@
 # AGENTS.md — 绿洲统一专业工作台项目规则
 
-> 当前传播工作线：[BM1-R1／S2-R1](<../docs/coordination/plans/2026-11-05-open-source-business-mode-bm1.md#bm1-public-channels-s2-r1>)；落地页复用Frontpage，公众号由WorkBuddy运营，workarea保留作业及账户财务职责。
+> **公开阅读说明**　本页保留该预览版的开发约定。文中的“当前”指原记录时点，产品范围请看[桌面工作台说明](README.md)。书名号中的跨项目资料由维护者另行保管，公开仓库不提供这些文件。涉及内部步骤时，请向负责人核对原件和权限。历史操作记录不授予新权限。
 
-> 当前测试集资产用途：[BM1-R1／S1](<../docs/coordination/plans/2026-11-05-open-source-business-mode-bm1.md#bm1-test-assets-s1>)；规则用于Skills/Dify制作输入，样例用于开发测试及公众号/网站素材，评价答案保持隔离。
+> 当前传播工作线：《BM1-R1／S2-R1》；落地页复用Frontpage，公众号由WorkBuddy运营，workarea保留作业及账户财务职责。
 
-> 当前执行分工以 [BM1-R1](<../docs/coordination/plans/2026-11-05-open-source-business-mode-bm1.md#bm1-roles-r1>) 为准：WorkBuddy采集与内容运营，Codex全部开发及Skills/工作流制作；旧阶段目标和历史证据保持。
+> 当前测试集资产用途：《BM1-R1／S1》；规则用于Skills/Dify制作输入，样例用于开发测试及公众号/网站素材，评价答案保持隔离。
+
+> 当前执行分工以 《BM1-R1》 为准：WorkBuddy采集与内容运营，Codex全部开发及Skills/工作流制作；旧阶段目标和历史证据保持。
 
 ## 1. 范围与优先级
 
-适用根目录：
-/Users/tinadong7036/Documents/开发项目/dsh-lab
+适用范围为当前仓库根目录 `.`，旧项目名为 `dsh-lab`。
 
-本文保留的 Windows 绝对路径用于追溯；当前开发位置及入口以末尾 2026-10-13 根目录补充为准。
+项目文件以当前仓库根目录为起点。原开发机上的旧目录和跨项目资料只用于追溯。
 
 系统/开发者指令优先；本文件不能降低上级安全、远端保全、用户变更保全或人工授权要求。
 同级项目指引有冲突时，以用户最新明确决定及本文为准；旧 PRD、旧计划、开发 Skill 的过时版本/产品描述只作历史，不自动恢复旧实现路线。
 
 主计划：
-D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\plans\2026-09-05-oasis-unified-workbench-implementation-plan.md
+`docs/plans/2026-09-05-oasis-unified-workbench-implementation-plan.md`
 
 ## 按任务读取与当前状态
 
-- 本文件只保留持续有效的规则。继续阶段工作、判断已有授权或当前故障时，读取 D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\project-current-state.md 中相关状态，再定向核对其证据；普通解释不读取项目历史。
-- 完整旧文位于 D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\governance\agents-history-2026-09-12.md，只用于追溯，不构成当前授权。已消费的一次调用许可不重置，不由本次指引维护授权新调用。
+- 本文件只保留持续有效的规则。继续阶段工作、判断已有授权或当前故障时，读取 `docs/project-current-state.md` 中相关状态，再定向核对其证据；普通解释不读取项目历史。
+- 完整旧文位于 `docs/governance/agents-history-2026-09-12.md`，只用于追溯，不构成当前授权。已消费的一次调用许可不重置，不由本次指引维护授权新调用。
 - 开发 Skill 只在 DSH 开发/维护目标需要时加载；纯文档不启动 DSH、不安装依赖、不修改 Profile。按受影响合同验证，不将测试数量当作产品进度。
-- 本次维护记录：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\plans\2026-09-12-refine-development-instructions.md。
+- 本次维护记录：`docs/plans/2026-09-12-refine-development-instructions.md`。
 
 ## 2. 产品范围
 
@@ -47,7 +48,7 @@ D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\plans\2026-09-05-oas
 | 开发副本 Better Sidebar | 0.19.1 + safe-native-files-2 |
 | Cordis | 4.0.2 |
 
-这是已批准的隔离开发组合，不是自动更新日常安装的指令。全局 CLI 历史基线为 0.1.2-rc.1，本任务未修改；日常 DSH 由用户独立升级并报告为 2.0.10 / 0.1.5-rc.2 / Sidebar 0.19.1，不用它替代开发目标的验证。固定候选 pin 与补丁入口见 D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\plans\2026-09-15-promote-isolated-dsh-source.md。
+这是已批准的隔离开发组合，不是自动更新日常安装的指令。全局 CLI 历史基线为 0.1.2-rc.1，本任务未修改；日常 DSH 由用户独立升级并报告为 2.0.10 / 0.1.5-rc.2 / Sidebar 0.19.1，不用它替代开发目标的验证。固定候选 pin 与补丁入口见 `docs/plans/2026-09-15-promote-isolated-dsh-source.md`。
 
 上游来源：
 - https://github.com/anywhere-labs/dsh-desktop/tree/v2.0.9
@@ -116,7 +117,7 @@ Desktop 内置运行时必须独立核对，不拿全局 CLI 版本替代。
 ## 8. API 与安全底线
 
 业务权威：
-D:\OneDrive\4、董娣相关\3、绿洲慧写3.0\绿洲前端\API接口文档-用户端.md
+绿洲前端仓库的 `API接口文档-用户端.md`。请依据下方摘要核对历史版本。
 
 基线 SHA-256：
 429357F3E60E39AEAAE1C879C475D629633E88F5A1F71975C618C6899768FEB1
@@ -172,30 +173,30 @@ D:\OneDrive\4、董娣相关\3、绿洲慧写3.0\绿洲前端\API接口文档-�
 
 ## 名称与跨项目职责补充（2026-10-24）
 
-- 用户将本项目由 `dsh-lab` 更名为 `DSH-Oasis`；当前根目录为 `/Users/tinadong7036/Documents/开发项目/DSH-Oasis`，旧路径保留兼容链接。历史原件、证据、Git历史、依赖锁与包标识不批量改写。
+- 用户将本项目由 `dsh-lab` 更名为 `DSH-Oasis`；当前根目录为 `DSH-Oasis`，旧路径保留兼容链接。历史原件、证据、Git历史、依赖锁与包标识不批量改写。
 - 两个用户前端以DSH-Oasis为主，本项目提供Skills与来自Dify服务器的专业服务；远程专业服务通过 `绿洲慧写-后台4.0` 接入。全部用户账户管理和财务服务统一由 `workarea` 提供；现有身份认证接入合同不在本次更名中改造，不新增账户中心或财务页面。
 - DSH所需Skills由 `专利知识库/patent-distillery` 蒸馏知识库中的知识制作，相关知识生产在WorkBuddy进行；后续资源接入须明确版本和验证结果，不据此替换当前固定资源或声明已交付。
 - 测试集库用于测试Skills和Dify，其规则可用于Skills制作；Dify工作流在Skills基础上制作，仍须独立验证。Codex与WorkBuddy通过连接器衔接指令和返回信息，Computer Use、文档及Git可以辅助。
-- 总体分工见[开发项目目录约定](../AGENTS.md)；这些职责说明不变更已有实际完成状态，不启动真实调用、安装、提交、推送或发布。
+- 总体分工见《开发项目目录约定》；这些职责说明不变更已有实际完成状态，不启动真实调用、安装、提交、推送或发布。
 
 <!-- oasis-coordination:start -->
 <!-- oasis-coordination:project=dsh-oasis -->
 ## 跨项目协同入口
 
-项目ID：`dsh-oasis`。先读[统一协同约定](../docs/coordination/README.md)及[项目登记表](../docs/coordination/projects.json)，再按本项目规则与实际状态执行。当前协同版本以中心为准；本入口建立于2026-10-25。
+项目ID：`dsh-oasis`。先读《统一协同约定》及《项目登记表》，再按本项目规则与实际状态执行。当前协同版本以中心为准；本入口建立于2026-10-25。
 
 本项目职责：由Codex开发主要用户作业入口，提供Skills与经后台衔接Dify的专业服务；全部用户账户管理与财务页面归workarea，GitHub说明由WorkBuddy撰写。
 
 进度仍以本项目原状态入口和具名证据为准；本挂接不启动业务任务、不改变历史结论或原有运行/验收边界。
 
-本项目总计划导航（规划入口，实际进度另核）：[本项目总计划](docs/plans/2026-10-25-dsh-oasis-master-plan.md)；[跨项目兼容目标](../docs/coordination/compatibility/2026-10-25-project-compatibility.md)。
+本项目总计划导航（规划入口，实际进度另核）：[本项目总计划](docs/plans/2026-10-25-dsh-oasis-master-plan.md)；《跨项目兼容目标》。
 <!-- oasis-coordination:end -->
 
 
 ## 每次制定计划前的整体要求（2026-10-27，审计R1）
 
 <!-- oasis-planning-read-before-plan:2026-10-27 -->
-- 每次新建、重制、修订、拆分或续接本项目计划前，重新读取[根AGENTS全文及规划必读规则](../AGENTS.md#oasis-planning-read-before-plan)与[项目登记表](../docs/coordination/projects.json)，按根规则解析当前整体计划、独立计划索引、明确接续的适用补充、兼容矩阵、交付合同及本项目总计划；状态按`progress_sources`的`role=current_entry`定位。
+- 每次新建、重制、修订、拆分或续接本项目计划前，重新读取《根AGENTS全文及规划必读规则》与《项目登记表》，按根规则解析当前整体计划、独立计划索引、明确接续的适用补充、兼容矩阵、交付合同及本项目总计划；状态按`progress_sources`的`role=current_entry`定位。
 - 记录实际读取的整体计划路径、版本/修订及SHA256、适用要求、符合项、差异和缺件；与本项目原规则共同核对目标、职责、内容、依赖、交付、验收和顺序，定稿前复核相关输入变动。中心不可访问或实质冲突只阻受影响结论，其他独立准备可继续；不凭旧摘要声称已核对，不由计划生成执行许可。
 - 上文Windows主计划、旧版本表及历史阶段授权按其原时点保留；Mac当前计划/候选沿登记入口和实际状态定向核对。本条不改变首模板、DSH公共能力、双来源合同、日常Profile保全、费用及原阶段验收要求。
 
@@ -203,8 +204,8 @@ D:\OneDrive\4、董娣相关\3、绿洲慧写3.0\绿洲前端\API接口文档-�
 ## 每次开始或恢复执行既有计划前的整体复核（2026-10-28，审计EXEC-R2）
 
 <!-- oasis-execution-preflight:2026-10-28 -->
-- 每次开始或恢复执行既有计划（含直接执行旧计划、跨会话/换执行者续接、暂停或中断后恢复），在首个实质动作前重新读取[根AGENTS全文及EXEC-R2规则](../AGENTS.md#oasis-execution-preflight)、[统一协同约定](../docs/coordination/README.md)和[登记表](../docs/coordination/projects.json)，按根规则解析整体最新版、next_steps_supplement/current_followup及本项目path/anchor，逐项核适用补充与相关兼容矩阵/交付合同；无字段不猜替代，审计不代实际计划/接受。
-- 状态从progress_sources中role=current_entry及具名证据定位，本项目原读取顺序和更严格条件继续适用。在原允许的执行/交接位置追加复核记录，关联有效执行/批准基线；记录时间/时区、执行者、项目/现有步骤、整体与本项目计划、适用补充的绝对路径、版本/修订、SHA256及适用理由。文件内补充另记章节/锚点、绑定父文件完整原始字节hash；未声明版本、无Git、首次/缺基线和仅身份核对如实标明，不伪造已读或无差异。可用[EXEC-R2记录模板](../docs/coordination/templates/plan-execution-preflight.md)。
+- 每次开始或恢复执行既有计划（含直接执行旧计划、跨会话/换执行者续接、暂停或中断后恢复），在首个实质动作前重新读取《根AGENTS全文及EXEC-R2规则》、《统一协同约定》和《登记表》，按根规则解析整体最新版、next_steps_supplement/current_followup及本项目path/anchor，逐项核适用补充与相关兼容矩阵/交付合同；无字段不猜替代，审计不代实际计划/接受。
+- 状态从progress_sources中role=current_entry及具名证据定位，本项目原读取顺序和更严格条件继续适用。在原允许的执行/交接位置追加复核记录，关联有效执行/批准基线；记录时间/时区、执行者、项目/现有步骤、整体与本项目计划、适用补充的绝对路径、版本/修订、SHA256及适用理由。文件内补充另记章节/锚点、绑定父文件完整原始字节hash；未声明版本、无Git、首次/缺基线和仅身份核对如实标明，不伪造已读或无差异。可用《EXEC-R2记录模板》。
 - 按原身份→现身份列差异、内容/效力影响、受影响步骤和依据，区分可在既有授权内继续、调整后执行受影响步骤或受阻准备；相关入口/输入变动有界重读并另留记录。固定包hash失配按原合同处理，不只换expected hash、不重签/覆盖旧证据或并行修改。沿用仍有效同范围授权，保留原来源/许可、阶段/事务、资金/权限、专业/用户接受及发布门；复核不产生许可、不重做成果、不形成循环依赖或全局等待。未知运行先只读核对原回执，不自动重派。
 - 本节仅修订原EXEC-R1追加块，前置原规则及EXEC-R1快照/审计保持；记录不等新会话加载或业务通过。本轮为文档审计，不开始或恢复业务实施；其他任务范围仍按各自实际授权核对。
 
@@ -212,7 +213,7 @@ D:\OneDrive\4、董娣相关\3、绿洲慧写3.0\绿洲前端\API接口文档-�
 <!-- oasis-business-mode:BM1 -->
 ## 当前业务模式与规划约束（2026-11-05，BM1）
 
-- 每次规划及开始/恢复执行，沿根R1/EXEC-R2、projects.json的business_mode_reference及独立索引current_followup读取[BM1整体补充](<../docs/coordination/plans/2026-11-05-open-source-business-mode-bm1.md>)和[本项目BM1](<docs/plans/2026-10-25-dsh-oasis-master-plan.md#oasis-business-mode-bm1>)；登记实际版本、完整原字节hash与适用差异，不以本硬编码链接代替未来登记解析。BM1仅接续冲突商业方向/优先级，原职责、读取顺序、合同、批次、接受及历史保持。
+- 每次规划及开始/恢复执行，沿根R1/EXEC-R2、projects.json的business_mode_reference及独立索引current_followup读取《BM1整体补充》和[本项目BM1](<docs/plans/2026-10-25-dsh-oasis-master-plan.md#oasis-business-mode-bm1>)；登记实际版本、完整原字节hash与适用差异，不以本硬编码链接代替未来登记解析。BM1仅接续冲突商业方向/优先级，原职责、读取顺序、合同、批次、接受及历史保持。
 - 本项目重点：以DSH插件优先交付可用业务Skills，保留后发收费专业服务入口；与WorkBuddy用户插件共享业务合同，后者的机制/目录/实现归属待绑定。
 - Skills优先上线；收费专业能力约1—2个月、全自制开源后台替换约2—3个月为目标窗口，准确起算点/日期待确定，不默认采用此前助手提出的Skills上线日T0。近期复用阿里云青岛第三方开发版；旧按次/充值/余额暂保留降优先级。 用户账户财务页面仍归workarea，事实仍归实际后台；本地Skills不等网站或自制后台整体完成。
 - WorkBuddy用户插件为待绑定计划组件；连接器兼具内部效率、对外专业展示和GitHub Star/咨询线索价值。两者分别定义产物/状态，不由静态、fake、源码公开或Star推定真实运行、专业接受或用户插件已上线。
@@ -234,14 +235,14 @@ WorkBuddy负责从微信公众号、腾讯IMA和大型专利所定期采集信�
 
 **兼容与历史：** BM1的全面开源、DSH/WorkBuddy插件入口、Skills优先、收费能力约1—2个月、青岛第三方后台过渡与自制替换约2—3个月、旧财务保留及连接器双重定位保持；起算点/准确日期未定。WorkBuddy用户插件开发执行者已明确为Codex，具体机制/实现项目和目录待核。当前协同1.2.2，基础规划1.3.1／NS1-R1＋BM1-R1；旧执行者分工冲突由本节接续，原阶段、来源/许可/资金/接受/FAIL/UNKNOWN不重置。
 
-读取入口：[BM1整体职责补充](<../docs/coordination/plans/2026-11-05-open-source-business-mode-bm1.md#bm1-roles-r1>)／[简洁总计划](<../docs/coordination/plans/2026-11-05-overall-plan-brief-bm1-r1.md>)；准确读取/原始完整字节hash、差异及修改前证据见[本轮记录](<../docs/coordination/execution/2026-11-05-bm1-roles-r1/修订说明.md>)。每次规划/开始或恢复执行仍按R1/EXEC-R2解析登记当前followup，不仅凭本链接或旧摘要。本轮仅文档和必要治理结构核验，不制作产品、不采集发文、不投递、不部署/收费、不安装/构建/提交/推送/发布。
+读取入口：《BM1整体职责补充》／《简洁总计划》；准确读取/原始完整字节hash、差异及修改前证据见《本轮记录》。每次规划/开始或恢复执行仍按R1/EXEC-R2解析登记当前followup，不仅凭本链接或旧摘要。本轮仅文档和必要治理结构核验，不制作产品、不采集发文、不投递、不部署/收费、不安装/构建/提交/推送/发布。
 
 
 <!-- oasis-test-assets:BM1-R1-S1 -->
 <a id="oasis-test-assets-bm1-r1-s1"></a>
 ## 测试集规则与样例用途补充（BM1-R1／S1，2026-11-05）
 
-用途补充接续BM1-R1；协同仍1.2.2，原角色和业务阶段不变。详见[整体用途补充](<../docs/coordination/plans/2026-11-05-open-source-business-mode-bm1.md#bm1-test-assets-s1>)。
+用途补充接续BM1-R1；协同仍1.2.2，原角色和业务阶段不变。详见《整体用途补充》。
 
 - 测试集规则中适用且制作可见的部分，作为Codex制作Skills和Dify工作流的信息输入与规则基础，记录准确版本/原始SHA256、效力/用途、采用落点、条件及例外；不将全部规则自动生效或全部样例自动纳入生成。
 - 样例用于各项目开发过程中的适配测试，也作为WorkBuddy撰写公众号、网站推文的素材；Codex负责全部开发、测试及技术事实校核，WorkBuddy负责选材、撰稿和按实际范围发布。样例/测试结果/已发布文章分别留证。
@@ -250,7 +251,7 @@ WorkBuddy负责从微信公众号、腾讯IMA和大型专利所定期采集信�
 - 本项目适用：Codex按所选业务Skill的规则采用范围与目标Host合同复用样例做开发测试，固定Skill/规则/输入/结果版本；本地Skills与远程专业服务分别验证。测试材料不自动变成首发包或产品生成输入，宣传只引用同版已核事实，不新增模板或调用。
 - 本次仅文档维护，不选择/制作新规则或样例，不运行产品/业务测试、调用模型/API/Dify/数据库/支付、投递WorkBuddy、撰写或发布推文；原FAIL/UNKNOWN、冻结与接受保持。
 
-实际读取/完整原始字节hash、差异及修改前原件见[本轮修订记录](<../docs/coordination/execution/2026-11-05-bm1-r1-test-assets-s1/修订说明.md>)；这些文档不证明其他会话已经加载新要求。
+实际读取/完整原始字节hash、差异及修改前原件见《本轮修订记录》；这些文档不证明其他会话已经加载新要求。
 
 
 <!-- oasis-public-channels:BM1-R1-S2 -->
@@ -258,7 +259,7 @@ WorkBuddy负责从微信公众号、腾讯IMA和大型专利所定期采集信�
 <a id="oasis-public-channels-bm1-r1-s2-r1"></a>
 ## 网站落地页与微信公众号工作线（BM1-R1／S2）
 
-落地页复用现有Frontpage工程；微信公众号为内容运营工作线。详见[整体S2](<../docs/coordination/plans/2026-11-05-open-source-business-mode-bm1.md#bm1-public-channels-s2>)、[落地页总计划](<../Frontpage/docs/plans/2026-11-05-frontpage-master-plan.md>)及[公众号总计划](<../docs/coordination/plans/2026-11-05-wechat-official-account-workstream-plan.md>)。
+落地页复用现有Frontpage工程；微信公众号为内容运营工作线。详见《整体S2》、《落地页总计划》及《公众号总计划》。
 
 - Codex负责网站/必要工具开发、集成、获准技术动作与事实校核；WorkBuddy负责选题、文案、稿件、GitHub说明及公众号/网站内容发布。静态部署可同时形成一次公开事件，两角色分别引用同一回执，不要求重复发布；原仅人工激活及专业/法律审核门不因分工被替代。
 - Frontpage承担品牌/开源产品/案例/文章/咨询与私有部署入口；workarea承担用户作业、专业服务、账户与财务。复用现有页面/路由及内容机制，源码存在不等当前线上部署或发布接口已验证，不复制网站、账户、钱包、CMS或后台。
@@ -267,13 +268,13 @@ WorkBuddy负责从微信公众号、腾讯IMA和大型专利所定期采集信�
 - 每次规划及开始/恢复执行，按根R1/EXEC-R2从登记current_followup解析S2、S1及适用合同，记录实际版本/hash和差异；不以本链接或旧摘要代替本次读取。
 - 本轮仅文档维护，未建设网站、生成推文、投递、登录公众号、配置定时发布、运行业务测试、调用模型/API/数据库/支付、部署、提交/推送或发布。旧计划/收据/FAIL/UNKNOWN及历史字节保持。
 
-修改前原件、版本/hash、差异与本轮验证见[修订记录](<../docs/coordination/execution/2026-11-05-bm1-r1-public-channels-s2/修订说明.md>)；不推定其他会话或WorkBuddy已经加载。
+修改前原件、版本/hash、差异与本轮验证见《修订记录》；不推定其他会话或WorkBuddy已经加载。
 
-S2-R1审计接续：静态公开事件只发生一次，LP-03准备/事后核验分开，原人工激活及专业/法律门保持；版本/hash、差异和修改前字节见[本轮审计](<../docs/coordination/execution/2026-11-05-bm1-r1-s2-audit-r1/审计与修订记录.md>)。原S2交付记录保持原字节，本段不宣称业务运行或其他会话已加载。
+S2-R1审计接续：静态公开事件只发生一次，LP-03准备/事后核验分开，原人工激活及专业/法律门保持；版本/hash、差异和修改前字节见《本轮审计》。原S2交付记录保持原字节，本段不宣称业务运行或其他会话已加载。
 
 
 ## 2026-11-07 WorkBuddy用户入口准备绑定（R3-07）
 
-本轮执行用户明确同意的R3：WorkBuddy本地原生Skill准备路线落在本项目`packages/oasis-workbuddy-user-entry`，消费适配由Codex负责。准确绑定沿[中心planned_components](../docs/coordination/projects.json)及[采用记录](packages/oasis-workbuddy-user-entry/ADOPTION.md)，本段接续旧文的机制/目录待核，不改业务Skill的patent-distillery制作归属或DSH自定义Host加载方式。
+本轮执行用户明确同意的R3：WorkBuddy本地原生Skill准备路线落在本项目`packages/oasis-workbuddy-user-entry`，消费适配由Codex负责。准确绑定沿《中心planned_components》及[采用记录](packages/oasis-workbuddy-user-entry/ADOPTION.md)，本段接续旧文的机制/目录待核，不改业务Skill的patent-distillery制作归属或DSH自定义Host加载方式。
 
 已交固定M06八输入/七输出/资源角色及权限、费用、审核/保存/恢复差异合同；当前另有私有静态候选，实际可导入性/行为未验证，没有安装或运行接受。应用启动、真实调用、源CI/B/A、权利/专业/用户与发布门保持；不从WorkBuddy元数据/原生Skill提示推定一次llm或DSH存储保证。原计划/收据/FAIL/UNKNOWN保留，见[本轮执行记录](docs/evidence/2026-11-07-workbuddy-m06-consumption-r1/execution-ledger.md)。
