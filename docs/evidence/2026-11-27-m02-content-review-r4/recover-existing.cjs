@@ -7,7 +7,7 @@ const {resolve,join}=require('node:path')
 const {pathToFileURL}=require('node:url')
 const [scope,phase]=process.argv.slice(2),root=resolve(scope),data=join(root,'dsh-home'),profile=join(data,'profiles/desktop')
 assert(['draft','edit-save','recover'].includes(phase))
-const app='/Users/tinadong7036/Applications/DSH NEXT.app',archive=join(app,'Contents/Resources/app.asar')
+const app='$HOME/Applications/DSH NEXT.app',archive=join(app,'Contents/Resources/app.asar')
 const sha=v=>createHash('sha256').update(v).digest('hex'),read=p=>JSON.parse(readFileSync(p,'utf8'))
 const write=(name,v)=>writeFileSync(join(root,name),JSON.stringify(v,null,2)+'\n',{flag:'wx',mode:0o600})
 const binding=read(join(root,'binding.json')),out=phase+'-return.json'

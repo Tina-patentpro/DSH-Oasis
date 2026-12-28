@@ -419,7 +419,7 @@ node:internal/modules/esm/resolve:272
     throw new ERR_MODULE_NOT_FOUND(
           ^
 
-Error [ERR_MODULE_NOT_FOUND]: Cannot find module '/Users/tinadong7036/Applications/DSH Desktop.app/Contents/Resources/app/node_modules/@deepseek-ai/dsh-llm-deepseek/lib/index.js' imported from /Users/tinadong7036/Documents/开发项目/DSH-Oasis/packages/oasis-professional-service/test/m06-sdk-token-cap.test.mjs
+Error [ERR_MODULE_NOT_FOUND]: Cannot find module '$HOME/Applications/DSH Desktop.app/Contents/Resources/app/node_modules/@deepseek-ai/dsh-llm-deepseek/lib/index.js' imported from $HOME/Documents/开发项目/DSH-Oasis/packages/oasis-professional-service/test/m06-sdk-token-cap.test.mjs
     at finalizeResolution (node:internal/modules/esm/resolve:272:11)
     at moduleResolve (node:internal/modules/esm/resolve:879:10)
     at defaultResolve (node:internal/modules/esm/resolve:1006:11)
@@ -431,7 +431,7 @@ Error [ERR_MODULE_NOT_FOUND]: Cannot find module '/Users/tinadong7036/Applicatio
     at node:internal/modules/esm/loader:636:32
     at TracingChannel.tracePromise (node:diagnostics_channel:362:14) {
   code: 'ERR_MODULE_NOT_FOUND',
-  url: 'file:///Users/tinadong7036/Applications/DSH%20Desktop.app/Contents/Resources/app/node_modules/@deepseek-ai/dsh-llm-deepseek/lib/index.js'
+  url: 'file:///USER_HOME/Applications/DSH%20Desktop.app/Contents/Resources/app/node_modules/@deepseek-ai/dsh-llm-deepseek/lib/index.js'
 }
 
 Node.js v24.21.0
@@ -450,13 +450,13 @@ Node.js v24.21.0
 ✔ ambiguous duplicate inherited row identity refuses replacement (0.753125ms)
 ✔ structured edits cannot be applied to a different business node (0.40125ms)
 Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
-    at OasisWorkbenchSurface (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/src/client/OasisWorkbenchSurface.js:141:3)
+    at OasisWorkbenchSurface (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/src/client/OasisWorkbenchSurface.js:141:3)
 Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
-    at OasisWorkbenchSurface (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/src/client/OasisWorkbenchSurface.js:141:3)
+    at OasisWorkbenchSurface (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/src/client/OasisWorkbenchSurface.js:141:3)
 Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
-    at OasisWorkbenchSurface (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/src/client/OasisWorkbenchSurface.js:141:3)
+    at OasisWorkbenchSurface (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/src/client/OasisWorkbenchSurface.js:141:3)
 Warning: useLayoutEffect does nothing on the server, because its effect cannot be encoded into the server renderer's output format. This will lead to a mismatch between the initial, non-hydrated UI and the intended UI. To avoid this, useLayoutEffect should only be used in components that render exclusively on the client. See https://reactjs.org/link/uselayouteffect-ssr for common fixes.
-    at OasisWorkbenchSurface (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/src/client/OasisWorkbenchSurface.js:141:3)
+    at OasisWorkbenchSurface (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/src/client/OasisWorkbenchSurface.js:141:3)
 ✔ embedded workbench resolves legible inherited text on fixedDSH light surfaces (6.137958ms)
 ✔ embedded workbench resolves legible inherited text on fixedDSH dark surfaces (1.020667ms)
 ✔ standalone workbench resolves legible inherited text on fixedDSH light surfaces (0.973167ms)
@@ -1756,7 +1756,7 @@ test at test/package-contract.test.mjs:57:1
   +   'licenses'
     ]
   
-      at TestContext.<anonymous> (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/package-contract.test.mjs:58:10)
+      at TestContext.<anonymous> (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/package-contract.test.mjs:58:10)
       at Test.runInAsyncScope (node:async_hooks:227:14)
       at Test.run (node:internal/test_runner/test:1402:25)
       at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
@@ -1777,7 +1777,7 @@ test at test/v340-source-mapping-admission.test.mjs:32:1
   
   false !== true
   
-      at TestContext.<anonymous> (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping-admission.test.mjs:34:10)
+      at TestContext.<anonymous> (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping-admission.test.mjs:34:10)
       at async Test.run (node:internal/test_runner/test:1409:7)
       at async startSubtestAfterBootstrap (node:internal/test_runner/harness:387:3) {
     generatedMessage: true,
@@ -1794,7 +1794,7 @@ test at test/v340-source-mapping-admission.test.mjs:44:3
   
   false !== true
   
-      at TestContext.<anonymous> (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping-admission.test.mjs:46:12)
+      at TestContext.<anonymous> (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping-admission.test.mjs:46:12)
       at async Test.run (node:internal/test_runner/test:1409:7)
       at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
     generatedMessage: false,
@@ -1811,7 +1811,7 @@ test at test/v340-source-mapping-admission.test.mjs:44:3
   
   false !== true
   
-      at TestContext.<anonymous> (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping-admission.test.mjs:46:12)
+      at TestContext.<anonymous> (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping-admission.test.mjs:46:12)
       at async Test.run (node:internal/test_runner/test:1409:7)
       at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
     generatedMessage: false,
@@ -1828,7 +1828,7 @@ test at test/v340-source-mapping-admission.test.mjs:44:3
   
   false !== true
   
-      at TestContext.<anonymous> (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping-admission.test.mjs:46:12)
+      at TestContext.<anonymous> (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping-admission.test.mjs:46:12)
       at async Test.run (node:internal/test_runner/test:1409:7)
       at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
     generatedMessage: false,
@@ -1845,7 +1845,7 @@ test at test/v340-source-mapping-admission.test.mjs:44:3
   
   false !== true
   
-      at TestContext.<anonymous> (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping-admission.test.mjs:46:12)
+      at TestContext.<anonymous> (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping-admission.test.mjs:46:12)
       at async Test.run (node:internal/test_runner/test:1409:7)
       at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
     generatedMessage: false,
@@ -1862,7 +1862,7 @@ test at test/v340-source-mapping-admission.test.mjs:44:3
   
   false !== true
   
-      at TestContext.<anonymous> (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping-admission.test.mjs:46:12)
+      at TestContext.<anonymous> (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping-admission.test.mjs:46:12)
       at async Test.run (node:internal/test_runner/test:1409:7)
       at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
     generatedMessage: false,
@@ -1879,7 +1879,7 @@ test at test/v340-source-mapping-admission.test.mjs:44:3
   
   false !== true
   
-      at TestContext.<anonymous> (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping-admission.test.mjs:46:12)
+      at TestContext.<anonymous> (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping-admission.test.mjs:46:12)
       at async Test.run (node:internal/test_runner/test:1409:7)
       at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
     generatedMessage: false,
@@ -1896,7 +1896,7 @@ test at test/v340-source-mapping-admission.test.mjs:44:3
   
   false !== true
   
-      at TestContext.<anonymous> (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping-admission.test.mjs:46:12)
+      at TestContext.<anonymous> (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping-admission.test.mjs:46:12)
       at async Test.run (node:internal/test_runner/test:1409:7)
       at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
     generatedMessage: false,
@@ -3260,7 +3260,7 @@ test at test/v340-source-mapping-admission.test.mjs:55:1
   
   1 !== 0
   
-      at TestContext.<anonymous> (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping-admission.test.mjs:62:10)
+      at TestContext.<anonymous> (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping-admission.test.mjs:62:10)
       at async Test.run (node:internal/test_runner/test:1409:7)
       at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
     generatedMessage: false,
@@ -3277,7 +3277,7 @@ test at test/v340-source-mapping-admission.test.mjs:68:1
   
   false !== true
   
-      at TestContext.<anonymous> (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping-admission.test.mjs:70:10)
+      at TestContext.<anonymous> (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping-admission.test.mjs:70:10)
       at async Test.run (node:internal/test_runner/test:1409:7)
       at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
     generatedMessage: true,
@@ -3291,9 +3291,9 @@ test at test/v340-source-mapping-admission.test.mjs:68:1
 test at test/v340-source-mapping.test.mjs:39:1
 ✖ offline mapping verification is available without enabling a source (14.892583ms)
   Error: MAPPING_RESOURCE_DRIFT
-      at fail (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:30:43)
-      at Module.verifyV340SourceMapping (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:133:37)
-      at async TestContext.<anonymous> (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:41:18)
+      at fail (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:30:43)
+      at Module.verifyV340SourceMapping (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:133:37)
+      at async TestContext.<anonymous> (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:41:18)
       at async Test.run (node:internal/test_runner/test:1409:7)
       at async startSubtestAfterBootstrap (node:internal/test_runner/harness:387:3) {
     code: 'MAPPING_RESOURCE_DRIFT'
@@ -3309,17 +3309,17 @@ test at test/v340-source-mapping.test.mjs:101:41
   -   code: 'MAPPING_INVALID'
     }
   
-      at async rejectVariant (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
+      at async rejectVariant (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
       at async Test.run (node:internal/test_runner/test:1409:7)
       at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
     generatedMessage: true,
     code: 'ERR_ASSERTION',
     actual: Error: MAPPING_RESOURCE_DRIFT
-        at fail (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:30:43)
-        at Module.verifyV340SourceMapping (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:133:37)
+        at fail (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:30:43)
+        at Module.verifyV340SourceMapping (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:133:37)
         at async waitForActual (node:assert:646:5)
         at async strict.rejects (node:assert:769:25)
-        at async rejectVariant (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
+        at async rejectVariant (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
         at async Test.run (node:internal/test_runner/test:1409:7)
         at async Test.processPendingSubtests (node:internal/test_runner/test:974:7),
     expected: { code: 'MAPPING_INVALID' },
@@ -3337,17 +3337,17 @@ test at test/v340-source-mapping.test.mjs:101:41
   -   code: 'MAPPING_INVALID'
     }
   
-      at async rejectVariant (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
+      at async rejectVariant (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
       at async Test.run (node:internal/test_runner/test:1409:7)
       at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
     generatedMessage: true,
     code: 'ERR_ASSERTION',
     actual: Error: MAPPING_RESOURCE_DRIFT
-        at fail (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:30:43)
-        at Module.verifyV340SourceMapping (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:133:37)
+        at fail (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:30:43)
+        at Module.verifyV340SourceMapping (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:133:37)
         at async waitForActual (node:assert:646:5)
         at async strict.rejects (node:assert:769:25)
-        at async rejectVariant (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
+        at async rejectVariant (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
         at async Test.run (node:internal/test_runner/test:1409:7)
         at async Test.processPendingSubtests (node:internal/test_runner/test:974:7),
     expected: { code: 'MAPPING_INVALID' },
@@ -3365,17 +3365,17 @@ test at test/v340-source-mapping.test.mjs:101:41
   -   code: 'MAPPING_INVALID'
     }
   
-      at async rejectVariant (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
+      at async rejectVariant (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
       at async Test.run (node:internal/test_runner/test:1409:7)
       at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
     generatedMessage: true,
     code: 'ERR_ASSERTION',
     actual: Error: MAPPING_RESOURCE_DRIFT
-        at fail (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:30:43)
-        at Module.verifyV340SourceMapping (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:133:37)
+        at fail (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:30:43)
+        at Module.verifyV340SourceMapping (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:133:37)
         at async waitForActual (node:assert:646:5)
         at async strict.rejects (node:assert:769:25)
-        at async rejectVariant (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
+        at async rejectVariant (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
         at async Test.run (node:internal/test_runner/test:1409:7)
         at async Test.processPendingSubtests (node:internal/test_runner/test:974:7),
     expected: { code: 'MAPPING_INVALID' },
@@ -3393,17 +3393,17 @@ test at test/v340-source-mapping.test.mjs:101:41
   -   code: 'MAPPING_INVALID'
     }
   
-      at async rejectVariant (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
+      at async rejectVariant (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
       at async Test.run (node:internal/test_runner/test:1409:7)
       at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
     generatedMessage: true,
     code: 'ERR_ASSERTION',
     actual: Error: MAPPING_RESOURCE_DRIFT
-        at fail (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:30:43)
-        at Module.verifyV340SourceMapping (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:133:37)
+        at fail (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:30:43)
+        at Module.verifyV340SourceMapping (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:133:37)
         at async waitForActual (node:assert:646:5)
         at async strict.rejects (node:assert:769:25)
-        at async rejectVariant (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
+        at async rejectVariant (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
         at async Test.run (node:internal/test_runner/test:1409:7)
         at async Test.processPendingSubtests (node:internal/test_runner/test:974:7),
     expected: { code: 'MAPPING_INVALID' },
@@ -3421,17 +3421,17 @@ test at test/v340-source-mapping.test.mjs:101:41
   -   code: 'MAPPING_INVALID'
     }
   
-      at async rejectVariant (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
+      at async rejectVariant (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
       at async Test.run (node:internal/test_runner/test:1409:7)
       at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
     generatedMessage: true,
     code: 'ERR_ASSERTION',
     actual: Error: MAPPING_RESOURCE_DRIFT
-        at fail (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:30:43)
-        at Module.verifyV340SourceMapping (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:133:37)
+        at fail (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:30:43)
+        at Module.verifyV340SourceMapping (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:133:37)
         at async waitForActual (node:assert:646:5)
         at async strict.rejects (node:assert:769:25)
-        at async rejectVariant (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
+        at async rejectVariant (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
         at async Test.run (node:internal/test_runner/test:1409:7)
         at async Test.processPendingSubtests (node:internal/test_runner/test:974:7),
     expected: { code: 'MAPPING_INVALID' },
@@ -3449,17 +3449,17 @@ test at test/v340-source-mapping.test.mjs:101:41
   -   code: 'MAPPING_INVALID'
     }
   
-      at async rejectVariant (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
+      at async rejectVariant (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
       at async Test.run (node:internal/test_runner/test:1409:7)
       at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
     generatedMessage: true,
     code: 'ERR_ASSERTION',
     actual: Error: MAPPING_RESOURCE_DRIFT
-        at fail (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:30:43)
-        at Module.verifyV340SourceMapping (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:133:37)
+        at fail (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:30:43)
+        at Module.verifyV340SourceMapping (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:133:37)
         at async waitForActual (node:assert:646:5)
         at async strict.rejects (node:assert:769:25)
-        at async rejectVariant (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
+        at async rejectVariant (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
         at async Test.run (node:internal/test_runner/test:1409:7)
         at async Test.processPendingSubtests (node:internal/test_runner/test:974:7),
     expected: { code: 'MAPPING_INVALID' },
@@ -3477,17 +3477,17 @@ test at test/v340-source-mapping.test.mjs:101:41
   -   code: 'MAPPING_INVALID'
     }
   
-      at async rejectVariant (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
+      at async rejectVariant (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
       at async Test.run (node:internal/test_runner/test:1409:7)
       at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
     generatedMessage: true,
     code: 'ERR_ASSERTION',
     actual: Error: MAPPING_RESOURCE_DRIFT
-        at fail (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:30:43)
-        at Module.verifyV340SourceMapping (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:133:37)
+        at fail (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:30:43)
+        at Module.verifyV340SourceMapping (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:133:37)
         at async waitForActual (node:assert:646:5)
         at async strict.rejects (node:assert:769:25)
-        at async rejectVariant (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
+        at async rejectVariant (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
         at async Test.run (node:internal/test_runner/test:1409:7)
         at async Test.processPendingSubtests (node:internal/test_runner/test:974:7),
     expected: { code: 'MAPPING_INVALID' },
@@ -3505,17 +3505,17 @@ test at test/v340-source-mapping.test.mjs:101:41
   -   code: 'MAPPING_INVALID'
     }
   
-      at async rejectVariant (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
+      at async rejectVariant (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
       at async Test.run (node:internal/test_runner/test:1409:7)
       at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
     generatedMessage: true,
     code: 'ERR_ASSERTION',
     actual: Error: MAPPING_RESOURCE_DRIFT
-        at fail (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:30:43)
-        at Module.verifyV340SourceMapping (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:133:37)
+        at fail (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:30:43)
+        at Module.verifyV340SourceMapping (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:133:37)
         at async waitForActual (node:assert:646:5)
         at async strict.rejects (node:assert:769:25)
-        at async rejectVariant (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
+        at async rejectVariant (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
         at async Test.run (node:internal/test_runner/test:1409:7)
         at async Test.processPendingSubtests (node:internal/test_runner/test:974:7),
     expected: { code: 'MAPPING_INVALID' },
@@ -3533,17 +3533,17 @@ test at test/v340-source-mapping.test.mjs:101:41
   -   code: 'MAPPING_INVALID'
     }
   
-      at async rejectVariant (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
+      at async rejectVariant (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
       at async Test.run (node:internal/test_runner/test:1409:7)
       at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
     generatedMessage: true,
     code: 'ERR_ASSERTION',
     actual: Error: MAPPING_RESOURCE_DRIFT
-        at fail (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:30:43)
-        at Module.verifyV340SourceMapping (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:133:37)
+        at fail (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:30:43)
+        at Module.verifyV340SourceMapping (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:133:37)
         at async waitForActual (node:assert:646:5)
         at async strict.rejects (node:assert:769:25)
-        at async rejectVariant (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
+        at async rejectVariant (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
         at async Test.run (node:internal/test_runner/test:1409:7)
         at async Test.processPendingSubtests (node:internal/test_runner/test:974:7),
     expected: { code: 'MAPPING_INVALID' },
@@ -3561,17 +3561,17 @@ test at test/v340-source-mapping.test.mjs:101:41
   -   code: 'MAPPING_INVALID'
     }
   
-      at async rejectVariant (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
+      at async rejectVariant (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
       at async Test.run (node:internal/test_runner/test:1409:7)
       at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
     generatedMessage: true,
     code: 'ERR_ASSERTION',
     actual: Error: MAPPING_RESOURCE_DRIFT
-        at fail (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:30:43)
-        at Module.verifyV340SourceMapping (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:133:37)
+        at fail (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:30:43)
+        at Module.verifyV340SourceMapping (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:133:37)
         at async waitForActual (node:assert:646:5)
         at async strict.rejects (node:assert:769:25)
-        at async rejectVariant (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
+        at async rejectVariant (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
         at async Test.run (node:internal/test_runner/test:1409:7)
         at async Test.processPendingSubtests (node:internal/test_runner/test:974:7),
     expected: { code: 'MAPPING_INVALID' },
@@ -3589,17 +3589,17 @@ test at test/v340-source-mapping.test.mjs:101:41
   -   code: 'MAPPING_INVALID'
     }
   
-      at async rejectVariant (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
+      at async rejectVariant (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
       at async Test.run (node:internal/test_runner/test:1409:7)
       at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
     generatedMessage: true,
     code: 'ERR_ASSERTION',
     actual: Error: MAPPING_RESOURCE_DRIFT
-        at fail (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:30:43)
-        at Module.verifyV340SourceMapping (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:133:37)
+        at fail (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:30:43)
+        at Module.verifyV340SourceMapping (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:133:37)
         at async waitForActual (node:assert:646:5)
         at async strict.rejects (node:assert:769:25)
-        at async rejectVariant (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
+        at async rejectVariant (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
         at async Test.run (node:internal/test_runner/test:1409:7)
         at async Test.processPendingSubtests (node:internal/test_runner/test:974:7),
     expected: { code: 'MAPPING_INVALID' },
@@ -3617,17 +3617,17 @@ test at test/v340-source-mapping.test.mjs:101:41
   -   code: 'MAPPING_INVALID'
     }
   
-      at async rejectVariant (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
+      at async rejectVariant (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
       at async Test.run (node:internal/test_runner/test:1409:7)
       at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
     generatedMessage: true,
     code: 'ERR_ASSERTION',
     actual: Error: MAPPING_RESOURCE_DRIFT
-        at fail (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:30:43)
-        at Module.verifyV340SourceMapping (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:133:37)
+        at fail (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:30:43)
+        at Module.verifyV340SourceMapping (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:133:37)
         at async waitForActual (node:assert:646:5)
         at async strict.rejects (node:assert:769:25)
-        at async rejectVariant (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
+        at async rejectVariant (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
         at async Test.run (node:internal/test_runner/test:1409:7)
         at async Test.processPendingSubtests (node:internal/test_runner/test:974:7),
     expected: { code: 'MAPPING_INVALID' },
@@ -3645,17 +3645,17 @@ test at test/v340-source-mapping.test.mjs:101:41
   -   code: 'MAPPING_INVALID'
     }
   
-      at async rejectVariant (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
+      at async rejectVariant (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
       at async Test.run (node:internal/test_runner/test:1409:7)
       at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
     generatedMessage: true,
     code: 'ERR_ASSERTION',
     actual: Error: MAPPING_RESOURCE_DRIFT
-        at fail (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:30:43)
-        at Module.verifyV340SourceMapping (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:133:37)
+        at fail (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:30:43)
+        at Module.verifyV340SourceMapping (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:133:37)
         at async waitForActual (node:assert:646:5)
         at async strict.rejects (node:assert:769:25)
-        at async rejectVariant (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
+        at async rejectVariant (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
         at async Test.run (node:internal/test_runner/test:1409:7)
         at async Test.processPendingSubtests (node:internal/test_runner/test:974:7),
     expected: { code: 'MAPPING_INVALID' },
@@ -3673,17 +3673,17 @@ test at test/v340-source-mapping.test.mjs:101:41
   -   code: 'MAPPING_INVALID'
     }
   
-      at async rejectVariant (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
+      at async rejectVariant (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
       at async Test.run (node:internal/test_runner/test:1409:7)
       at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
     generatedMessage: true,
     code: 'ERR_ASSERTION',
     actual: Error: MAPPING_RESOURCE_DRIFT
-        at fail (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:30:43)
-        at Module.verifyV340SourceMapping (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:133:37)
+        at fail (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:30:43)
+        at Module.verifyV340SourceMapping (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:133:37)
         at async waitForActual (node:assert:646:5)
         at async strict.rejects (node:assert:769:25)
-        at async rejectVariant (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
+        at async rejectVariant (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
         at async Test.run (node:internal/test_runner/test:1409:7)
         at async Test.processPendingSubtests (node:internal/test_runner/test:974:7),
     expected: { code: 'MAPPING_INVALID' },
@@ -3701,17 +3701,17 @@ test at test/v340-source-mapping.test.mjs:101:41
   -   code: 'MAPPING_INVALID'
     }
   
-      at async rejectVariant (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
+      at async rejectVariant (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
       at async Test.run (node:internal/test_runner/test:1409:7)
       at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
     generatedMessage: true,
     code: 'ERR_ASSERTION',
     actual: Error: MAPPING_RESOURCE_DRIFT
-        at fail (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:30:43)
-        at Module.verifyV340SourceMapping (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:133:37)
+        at fail (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:30:43)
+        at Module.verifyV340SourceMapping (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:133:37)
         at async waitForActual (node:assert:646:5)
         at async strict.rejects (node:assert:769:25)
-        at async rejectVariant (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
+        at async rejectVariant (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
         at async Test.run (node:internal/test_runner/test:1409:7)
         at async Test.processPendingSubtests (node:internal/test_runner/test:974:7),
     expected: { code: 'MAPPING_INVALID' },
@@ -3729,17 +3729,17 @@ test at test/v340-source-mapping.test.mjs:101:41
   -   code: 'MAPPING_INVALID'
     }
   
-      at async rejectVariant (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
+      at async rejectVariant (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
       at async Test.run (node:internal/test_runner/test:1409:7)
       at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
     generatedMessage: true,
     code: 'ERR_ASSERTION',
     actual: Error: MAPPING_RESOURCE_DRIFT
-        at fail (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:30:43)
-        at Module.verifyV340SourceMapping (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:133:37)
+        at fail (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:30:43)
+        at Module.verifyV340SourceMapping (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:133:37)
         at async waitForActual (node:assert:646:5)
         at async strict.rejects (node:assert:769:25)
-        at async rejectVariant (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
+        at async rejectVariant (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
         at async Test.run (node:internal/test_runner/test:1409:7)
         at async Test.processPendingSubtests (node:internal/test_runner/test:974:7),
     expected: { code: 'MAPPING_INVALID' },
@@ -3757,17 +3757,17 @@ test at test/v340-source-mapping.test.mjs:101:41
   -   code: 'MAPPING_INVALID'
     }
   
-      at async rejectVariant (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
+      at async rejectVariant (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
       at async Test.run (node:internal/test_runner/test:1409:7)
       at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
     generatedMessage: true,
     code: 'ERR_ASSERTION',
     actual: Error: MAPPING_RESOURCE_DRIFT
-        at fail (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:30:43)
-        at Module.verifyV340SourceMapping (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:133:37)
+        at fail (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:30:43)
+        at Module.verifyV340SourceMapping (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:133:37)
         at async waitForActual (node:assert:646:5)
         at async strict.rejects (node:assert:769:25)
-        at async rejectVariant (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
+        at async rejectVariant (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
         at async Test.run (node:internal/test_runner/test:1409:7)
         at async Test.processPendingSubtests (node:internal/test_runner/test:974:7),
     expected: { code: 'MAPPING_INVALID' },
@@ -3785,17 +3785,17 @@ test at test/v340-source-mapping.test.mjs:101:41
   -   code: 'MAPPING_INVALID'
     }
   
-      at async rejectVariant (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
+      at async rejectVariant (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
       at async Test.run (node:internal/test_runner/test:1409:7)
       at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
     generatedMessage: true,
     code: 'ERR_ASSERTION',
     actual: Error: MAPPING_RESOURCE_DRIFT
-        at fail (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:30:43)
-        at Module.verifyV340SourceMapping (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:133:37)
+        at fail (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:30:43)
+        at Module.verifyV340SourceMapping (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:133:37)
         at async waitForActual (node:assert:646:5)
         at async strict.rejects (node:assert:769:25)
-        at async rejectVariant (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
+        at async rejectVariant (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
         at async Test.run (node:internal/test_runner/test:1409:7)
         at async Test.processPendingSubtests (node:internal/test_runner/test:974:7),
     expected: { code: 'MAPPING_INVALID' },
@@ -3813,17 +3813,17 @@ test at test/v340-source-mapping.test.mjs:101:41
   -   code: 'MAPPING_INVALID'
     }
   
-      at async rejectVariant (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
+      at async rejectVariant (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
       at async Test.run (node:internal/test_runner/test:1409:7)
       at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
     generatedMessage: true,
     code: 'ERR_ASSERTION',
     actual: Error: MAPPING_RESOURCE_DRIFT
-        at fail (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:30:43)
-        at Module.verifyV340SourceMapping (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:133:37)
+        at fail (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:30:43)
+        at Module.verifyV340SourceMapping (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:133:37)
         at async waitForActual (node:assert:646:5)
         at async strict.rejects (node:assert:769:25)
-        at async rejectVariant (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
+        at async rejectVariant (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
         at async Test.run (node:internal/test_runner/test:1409:7)
         at async Test.processPendingSubtests (node:internal/test_runner/test:974:7),
     expected: { code: 'MAPPING_INVALID' },
@@ -3841,17 +3841,17 @@ test at test/v340-source-mapping.test.mjs:101:41
   -   code: 'MAPPING_INVALID'
     }
   
-      at async rejectVariant (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
+      at async rejectVariant (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
       at async Test.run (node:internal/test_runner/test:1409:7)
       at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
     generatedMessage: true,
     code: 'ERR_ASSERTION',
     actual: Error: MAPPING_RESOURCE_DRIFT
-        at fail (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:30:43)
-        at Module.verifyV340SourceMapping (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:133:37)
+        at fail (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:30:43)
+        at Module.verifyV340SourceMapping (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:133:37)
         at async waitForActual (node:assert:646:5)
         at async strict.rejects (node:assert:769:25)
-        at async rejectVariant (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
+        at async rejectVariant (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
         at async Test.run (node:internal/test_runner/test:1409:7)
         at async Test.processPendingSubtests (node:internal/test_runner/test:974:7),
     expected: { code: 'MAPPING_INVALID' },
@@ -3869,17 +3869,17 @@ test at test/v340-source-mapping.test.mjs:101:41
   -   code: 'MAPPING_INVALID'
     }
   
-      at async rejectVariant (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
+      at async rejectVariant (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
       at async Test.run (node:internal/test_runner/test:1409:7)
       at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
     generatedMessage: true,
     code: 'ERR_ASSERTION',
     actual: Error: MAPPING_RESOURCE_DRIFT
-        at fail (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:30:43)
-        at Module.verifyV340SourceMapping (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:133:37)
+        at fail (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:30:43)
+        at Module.verifyV340SourceMapping (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:133:37)
         at async waitForActual (node:assert:646:5)
         at async strict.rejects (node:assert:769:25)
-        at async rejectVariant (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
+        at async rejectVariant (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
         at async Test.run (node:internal/test_runner/test:1409:7)
         at async Test.processPendingSubtests (node:internal/test_runner/test:974:7),
     expected: { code: 'MAPPING_INVALID' },
@@ -3897,17 +3897,17 @@ test at test/v340-source-mapping.test.mjs:101:41
   -   code: 'MAPPING_INVALID'
     }
   
-      at async rejectVariant (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
+      at async rejectVariant (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
       at async Test.run (node:internal/test_runner/test:1409:7)
       at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
     generatedMessage: true,
     code: 'ERR_ASSERTION',
     actual: Error: MAPPING_RESOURCE_DRIFT
-        at fail (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:30:43)
-        at Module.verifyV340SourceMapping (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:133:37)
+        at fail (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:30:43)
+        at Module.verifyV340SourceMapping (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:133:37)
         at async waitForActual (node:assert:646:5)
         at async strict.rejects (node:assert:769:25)
-        at async rejectVariant (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
+        at async rejectVariant (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
         at async Test.run (node:internal/test_runner/test:1409:7)
         at async Test.processPendingSubtests (node:internal/test_runner/test:974:7),
     expected: { code: 'MAPPING_INVALID' },
@@ -3925,17 +3925,17 @@ test at test/v340-source-mapping.test.mjs:101:41
   -   code: 'MAPPING_INVALID'
     }
   
-      at async rejectVariant (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
+      at async rejectVariant (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
       at async Test.run (node:internal/test_runner/test:1409:7)
       at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
     generatedMessage: true,
     code: 'ERR_ASSERTION',
     actual: Error: MAPPING_RESOURCE_DRIFT
-        at fail (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:30:43)
-        at Module.verifyV340SourceMapping (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:133:37)
+        at fail (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:30:43)
+        at Module.verifyV340SourceMapping (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:133:37)
         at async waitForActual (node:assert:646:5)
         at async strict.rejects (node:assert:769:25)
-        at async rejectVariant (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
+        at async rejectVariant (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
         at async Test.run (node:internal/test_runner/test:1409:7)
         at async Test.processPendingSubtests (node:internal/test_runner/test:974:7),
     expected: { code: 'MAPPING_INVALID' },
@@ -3953,17 +3953,17 @@ test at test/v340-source-mapping.test.mjs:101:41
   -   code: 'MAPPING_INVALID'
     }
   
-      at async rejectVariant (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
+      at async rejectVariant (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
       at async Test.run (node:internal/test_runner/test:1409:7)
       at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
     generatedMessage: true,
     code: 'ERR_ASSERTION',
     actual: Error: MAPPING_RESOURCE_DRIFT
-        at fail (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:30:43)
-        at Module.verifyV340SourceMapping (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:133:37)
+        at fail (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:30:43)
+        at Module.verifyV340SourceMapping (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:133:37)
         at async waitForActual (node:assert:646:5)
         at async strict.rejects (node:assert:769:25)
-        at async rejectVariant (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
+        at async rejectVariant (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
         at async Test.run (node:internal/test_runner/test:1409:7)
         at async Test.processPendingSubtests (node:internal/test_runner/test:974:7),
     expected: { code: 'MAPPING_INVALID' },
@@ -3981,17 +3981,17 @@ test at test/v340-source-mapping.test.mjs:101:41
   -   code: 'MAPPING_INVALID'
     }
   
-      at async rejectVariant (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
+      at async rejectVariant (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
       at async Test.run (node:internal/test_runner/test:1409:7)
       at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
     generatedMessage: true,
     code: 'ERR_ASSERTION',
     actual: Error: MAPPING_RESOURCE_DRIFT
-        at fail (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:30:43)
-        at Module.verifyV340SourceMapping (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:133:37)
+        at fail (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:30:43)
+        at Module.verifyV340SourceMapping (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:133:37)
         at async waitForActual (node:assert:646:5)
         at async strict.rejects (node:assert:769:25)
-        at async rejectVariant (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
+        at async rejectVariant (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
         at async Test.run (node:internal/test_runner/test:1409:7)
         at async Test.processPendingSubtests (node:internal/test_runner/test:974:7),
     expected: { code: 'MAPPING_INVALID' },
@@ -4009,17 +4009,17 @@ test at test/v340-source-mapping.test.mjs:101:41
   -   code: 'MAPPING_INVALID'
     }
   
-      at async rejectVariant (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
+      at async rejectVariant (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
       at async Test.run (node:internal/test_runner/test:1409:7)
       at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
     generatedMessage: true,
     code: 'ERR_ASSERTION',
     actual: Error: MAPPING_RESOURCE_DRIFT
-        at fail (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:30:43)
-        at Module.verifyV340SourceMapping (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:133:37)
+        at fail (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:30:43)
+        at Module.verifyV340SourceMapping (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:133:37)
         at async waitForActual (node:assert:646:5)
         at async strict.rejects (node:assert:769:25)
-        at async rejectVariant (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
+        at async rejectVariant (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
         at async Test.run (node:internal/test_runner/test:1409:7)
         at async Test.processPendingSubtests (node:internal/test_runner/test:974:7),
     expected: { code: 'MAPPING_INVALID' },
@@ -4037,17 +4037,17 @@ test at test/v340-source-mapping.test.mjs:101:41
   -   code: 'MAPPING_INVALID'
     }
   
-      at async rejectVariant (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
+      at async rejectVariant (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
       at async Test.run (node:internal/test_runner/test:1409:7)
       at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
     generatedMessage: true,
     code: 'ERR_ASSERTION',
     actual: Error: MAPPING_RESOURCE_DRIFT
-        at fail (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:30:43)
-        at Module.verifyV340SourceMapping (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:133:37)
+        at fail (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:30:43)
+        at Module.verifyV340SourceMapping (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:133:37)
         at async waitForActual (node:assert:646:5)
         at async strict.rejects (node:assert:769:25)
-        at async rejectVariant (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
+        at async rejectVariant (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
         at async Test.run (node:internal/test_runner/test:1409:7)
         at async Test.processPendingSubtests (node:internal/test_runner/test:974:7),
     expected: { code: 'MAPPING_INVALID' },
@@ -4065,17 +4065,17 @@ test at test/v340-source-mapping.test.mjs:101:41
   -   code: 'MAPPING_INVALID'
     }
   
-      at async rejectVariant (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
+      at async rejectVariant (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
       at async Test.run (node:internal/test_runner/test:1409:7)
       at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
     generatedMessage: true,
     code: 'ERR_ASSERTION',
     actual: Error: MAPPING_RESOURCE_DRIFT
-        at fail (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:30:43)
-        at Module.verifyV340SourceMapping (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:133:37)
+        at fail (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:30:43)
+        at Module.verifyV340SourceMapping (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:133:37)
         at async waitForActual (node:assert:646:5)
         at async strict.rejects (node:assert:769:25)
-        at async rejectVariant (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
+        at async rejectVariant (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
         at async Test.run (node:internal/test_runner/test:1409:7)
         at async Test.processPendingSubtests (node:internal/test_runner/test:974:7),
     expected: { code: 'MAPPING_INVALID' },
@@ -4093,17 +4093,17 @@ test at test/v340-source-mapping.test.mjs:101:41
   -   code: 'MAPPING_INVALID'
     }
   
-      at async rejectVariant (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
+      at async rejectVariant (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
       at async Test.run (node:internal/test_runner/test:1409:7)
       at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
     generatedMessage: true,
     code: 'ERR_ASSERTION',
     actual: Error: MAPPING_RESOURCE_DRIFT
-        at fail (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:30:43)
-        at Module.verifyV340SourceMapping (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:133:37)
+        at fail (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:30:43)
+        at Module.verifyV340SourceMapping (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:133:37)
         at async waitForActual (node:assert:646:5)
         at async strict.rejects (node:assert:769:25)
-        at async rejectVariant (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
+        at async rejectVariant (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
         at async Test.run (node:internal/test_runner/test:1409:7)
         at async Test.processPendingSubtests (node:internal/test_runner/test:974:7),
     expected: { code: 'MAPPING_INVALID' },
@@ -4121,17 +4121,17 @@ test at test/v340-source-mapping.test.mjs:101:41
   -   code: 'MAPPING_INVALID'
     }
   
-      at async rejectVariant (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
+      at async rejectVariant (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
       at async Test.run (node:internal/test_runner/test:1409:7)
       at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
     generatedMessage: true,
     code: 'ERR_ASSERTION',
     actual: Error: MAPPING_RESOURCE_DRIFT
-        at fail (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:30:43)
-        at Module.verifyV340SourceMapping (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:133:37)
+        at fail (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:30:43)
+        at Module.verifyV340SourceMapping (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:133:37)
         at async waitForActual (node:assert:646:5)
         at async strict.rejects (node:assert:769:25)
-        at async rejectVariant (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
+        at async rejectVariant (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
         at async Test.run (node:internal/test_runner/test:1409:7)
         at async Test.processPendingSubtests (node:internal/test_runner/test:974:7),
     expected: { code: 'MAPPING_INVALID' },
@@ -4149,17 +4149,17 @@ test at test/v340-source-mapping.test.mjs:101:41
   -   code: 'MAPPING_INVALID'
     }
   
-      at async rejectVariant (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
+      at async rejectVariant (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
       at async Test.run (node:internal/test_runner/test:1409:7)
       at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
     generatedMessage: true,
     code: 'ERR_ASSERTION',
     actual: Error: MAPPING_RESOURCE_DRIFT
-        at fail (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:30:43)
-        at Module.verifyV340SourceMapping (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:133:37)
+        at fail (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:30:43)
+        at Module.verifyV340SourceMapping (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:133:37)
         at async waitForActual (node:assert:646:5)
         at async strict.rejects (node:assert:769:25)
-        at async rejectVariant (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
+        at async rejectVariant (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
         at async Test.run (node:internal/test_runner/test:1409:7)
         at async Test.processPendingSubtests (node:internal/test_runner/test:974:7),
     expected: { code: 'MAPPING_INVALID' },
@@ -4177,17 +4177,17 @@ test at test/v340-source-mapping.test.mjs:101:41
   -   code: 'MAPPING_INVALID'
     }
   
-      at async rejectVariant (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
+      at async rejectVariant (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
       at async Test.run (node:internal/test_runner/test:1409:7)
       at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
     generatedMessage: true,
     code: 'ERR_ASSERTION',
     actual: Error: MAPPING_RESOURCE_DRIFT
-        at fail (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:30:43)
-        at Module.verifyV340SourceMapping (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:133:37)
+        at fail (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:30:43)
+        at Module.verifyV340SourceMapping (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:133:37)
         at async waitForActual (node:assert:646:5)
         at async strict.rejects (node:assert:769:25)
-        at async rejectVariant (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
+        at async rejectVariant (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
         at async Test.run (node:internal/test_runner/test:1409:7)
         at async Test.processPendingSubtests (node:internal/test_runner/test:974:7),
     expected: { code: 'MAPPING_INVALID' },
@@ -4205,17 +4205,17 @@ test at test/v340-source-mapping.test.mjs:101:41
   -   code: 'MAPPING_INVALID'
     }
   
-      at async rejectVariant (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
+      at async rejectVariant (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
       at async Test.run (node:internal/test_runner/test:1409:7)
       at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
     generatedMessage: true,
     code: 'ERR_ASSERTION',
     actual: Error: MAPPING_RESOURCE_DRIFT
-        at fail (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:30:43)
-        at Module.verifyV340SourceMapping (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:133:37)
+        at fail (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:30:43)
+        at Module.verifyV340SourceMapping (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:133:37)
         at async waitForActual (node:assert:646:5)
         at async strict.rejects (node:assert:769:25)
-        at async rejectVariant (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
+        at async rejectVariant (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
         at async Test.run (node:internal/test_runner/test:1409:7)
         at async Test.processPendingSubtests (node:internal/test_runner/test:974:7),
     expected: { code: 'MAPPING_INVALID' },
@@ -4233,17 +4233,17 @@ test at test/v340-source-mapping.test.mjs:101:41
   -   code: 'MAPPING_INVALID'
     }
   
-      at async rejectVariant (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
+      at async rejectVariant (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
       at async Test.run (node:internal/test_runner/test:1409:7)
       at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
     generatedMessage: true,
     code: 'ERR_ASSERTION',
     actual: Error: MAPPING_RESOURCE_DRIFT
-        at fail (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:30:43)
-        at Module.verifyV340SourceMapping (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:133:37)
+        at fail (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:30:43)
+        at Module.verifyV340SourceMapping (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:133:37)
         at async waitForActual (node:assert:646:5)
         at async strict.rejects (node:assert:769:25)
-        at async rejectVariant (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
+        at async rejectVariant (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:36:3)
         at async Test.run (node:internal/test_runner/test:1409:7)
         at async Test.processPendingSubtests (node:internal/test_runner/test:974:7),
     expected: { code: 'MAPPING_INVALID' },
@@ -4254,9 +4254,9 @@ test at test/v340-source-mapping.test.mjs:101:41
 test at test/v340-source-mapping.test.mjs:103:1
 ✖ offline checker accepts JSON object key reordering without hiding any gaps (11.059917ms)
   Error: MAPPING_RESOURCE_DRIFT
-      at fail (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:30:43)
-      at Module.verifyV340SourceMapping (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:133:37)
-      at async TestContext.<anonymous> (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:106:18)
+      at fail (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:30:43)
+      at Module.verifyV340SourceMapping (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/check-v340-source-mapping.mjs:133:37)
+      at async TestContext.<anonymous> (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:106:18)
       at async Test.run (node:internal/test_runner/test:1409:7)
       at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
     code: 'MAPPING_RESOURCE_DRIFT'
@@ -4269,7 +4269,7 @@ test at test/v340-source-mapping.test.mjs:150:1
   
   1 !== 0
   
-      at TestContext.<anonymous> (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:152:10)
+      at TestContext.<anonymous> (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/v340-source-mapping.test.mjs:152:10)
       at Test.runInAsyncScope (node:async_hooks:227:14)
       at Test.run (node:internal/test_runner/test:1402:25)
       at Test.processPendingSubtests (node:internal/test_runner/test:974:18)

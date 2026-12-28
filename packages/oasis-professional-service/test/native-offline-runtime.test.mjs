@@ -8,7 +8,7 @@ import * as module from '../src/native-offline-runtime.js'
 // Only the approved directory identity is required; no Desktop or Profile is loaded.
 // Prepare an empty isolated Home in a clean test tree; missing input must fail, not skip.
 const isolatedHome = process.platform === 'win32'
-  ? String.raw`D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\isolated-dev-20260913\home`
+  ? fileURLToPath(new URL('../../../.dsh-test/isolated-dev-20260913/home', import.meta.url))
   : fileURLToPath(new URL('../../../.dsh-test/mac-dev/home', import.meta.url))
 
 test('offline composition requires exact isolated Home and explicit flag', () => {

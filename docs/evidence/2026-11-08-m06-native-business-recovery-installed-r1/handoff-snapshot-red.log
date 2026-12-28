@@ -22,15 +22,15 @@
 test at scripts/tests/f-installed-controller-handoff.test.mjs:72:1
 ✖ snapshot read failure releases JSON ownership before propagating the error (53.18975ms)
   Error: Another Host owns this JSON storage root; no storage backend was opened
-      at failure (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/patches/storage-json-single-owner/ownership.mjs:5:57)
-      at acquireJsonRootOwnership (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/patches/storage-json-single-owner/ownership.mjs:30:13)
-      at async TestContext.<anonymous> (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/tests/f-installed-controller-handoff.test.mjs:80:14)
+      at failure (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/patches/storage-json-single-owner/ownership.mjs:5:57)
+      at acquireJsonRootOwnership (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/patches/storage-json-single-owner/ownership.mjs:30:13)
+      at async TestContext.<anonymous> (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/tests/f-installed-controller-handoff.test.mjs:80:14)
       at async Test.run (node:internal/test_runner/test:1409:7)
       at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
     code: 'DSH_STORAGE_ROOT_BUSY',
     [cause]: Error: database is locked
-        at acquireJsonRootOwnership (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/patches/storage-json-single-owner/ownership.mjs:22:8)
-        at async TestContext.<anonymous> (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/tests/f-installed-controller-handoff.test.mjs:80:14)
+        at acquireJsonRootOwnership (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/patches/storage-json-single-owner/ownership.mjs:22:8)
+        at async TestContext.<anonymous> (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/scripts/tests/f-installed-controller-handoff.test.mjs:80:14)
         at async Test.run (node:internal/test_runner/test:1409:7)
         at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
       code: 'ERR_SQLITE_ERROR',

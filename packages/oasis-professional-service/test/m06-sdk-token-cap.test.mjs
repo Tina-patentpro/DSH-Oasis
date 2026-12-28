@@ -1,3 +1,4 @@
+import { homedir as localUserHome } from 'node:os'
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import {mkdtemp,rm,writeFile} from 'node:fs/promises'
@@ -8,7 +9,7 @@ import {existsSync} from 'node:fs'
 import {Context} from '@deepseek-ai/cordis'
 import {LlmRuntime,BlockAssembler,createUserMessage} from '@deepseek-ai/dsh-llm'
 import {createDshV340GenerationAdapter} from '../src/dsh-generation-adapter.js'
-const providerPath='/Users/tinadong7036/Applications/DSH Desktop.app/Contents/Resources/app/node_modules/@deepseek-ai/dsh-llm-deepseek/lib/index.js'
+const providerPath=localUserHome() + '/Applications/DSH Desktop.app/Contents/Resources/app/node_modules/@deepseek-ai/dsh-llm-deepseek/lib/index.js'
 const providerInstalled=existsSync(providerPath)
 const {DeepSeekAdapter,DeepSeekFileStore,resolveAdapterOptions}=providerInstalled?await import(pathToFileURL(providerPath).href):{}
 const sentinel='PUBLIC_SYNTHETIC_CAP_PROBE_NOT_A_REAL_CASE'

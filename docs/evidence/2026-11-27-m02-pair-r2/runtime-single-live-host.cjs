@@ -56,9 +56,9 @@ async function main() {
       const baseline=JSON.parse(readFileSync(binding.proposal.baselineWirePath))
       assert(baseline.conservativeInputTokens<=32000 && baseline.maxOutputTokens===16384)
     }
-    const offline=JSON.parse(readFileSync('/Users/tinadong7036/Documents/开发项目/DSH-Oasis/.local/dsh-next-field-diagnostics-20261112/offline/offline-run.json'))
+    const offline=JSON.parse(readFileSync('$HOME/Documents/开发项目/DSH-Oasis/.local/dsh-next-field-diagnostics-20261112/offline/offline-run.json'))
     assert.deepEqual(offline.filter(x=>x.id==='M02').map(x=>[x.id,x.status,x.reviewedAndSaved]),[['M02','completed',true]])
-    const recovery=JSON.parse(readFileSync('/Users/tinadong7036/Documents/开发项目/DSH-Oasis/.local/dsh-next-field-diagnostics-20261112/offline/observe-run.json'))
+    const recovery=JSON.parse(readFileSync('$HOME/Documents/开发项目/DSH-Oasis/.local/dsh-next-field-diagnostics-20261112/offline/observe-run.json'))
     assert.deepEqual(recovery.filter(x=>x.id==='M02').map(x=>[x.id,x.recovered]),[['M02',true]])
   }
   const child=spawn(join(app,'Contents','MacOS','DSH NEXT'),[

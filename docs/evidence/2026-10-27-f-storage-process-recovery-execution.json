@@ -47,7 +47,7 @@
     "firstWriterLost": false,
     "accepted": true,
     "status": "PASS_PAIRED_SINGLE_OWNER_JSON_BACKEND_ONLY",
-    "rejected": "writer-b: early exit: node:internal/modules/run_main:107\n    triggerUncaughtException(\n    ^\n\nError: Another Host owns this JSON storage root; no storage backend was opened\n    at failure (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/.local/f-process-recovery-20261027/extension-r3/ownership.mjs:5:57)\n    at acquireJsonRootOwnership (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/.local/f-process-recovery-20261027/extension-r3/ownership.mjs:30:13)\n    at async createSingleOwnerJsonBackend (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/.local/f-process-recovery-20261027/extension-r3/index.mjs:8:21)\n    ... 3 lines matching cause stack trace ...\n    at async file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/.local/f-process-recovery-20261027/worker.mjs:19:1 {\n  code: 'DSH_STORAGE_ROOT_BUSY',\n  [cause]: Error: database is locked\n      at acquireJsonRootOwnership (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/.local/f-process-recovery-20261027/extension-r3/ownership.mjs:22:8)\n      at async createSingleOwnerJsonBackend (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/.local/f-process-recovery-20261027/extension-r3/index.mjs:8:21)\n      at async Object.apply [as callback] (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/.local/f-process-recovery-20261027/extension-r3/index.mjs:29:19)\n      at async Fiber._reload (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/.local/oasis-follow-up-20261026/desktop217-recovery/mounted/DSH%20Desktop.app/Contents/Resources/app/node_modules/@deepseek-ai/cordis/lib/index.js:1356:5)\n      at async Fiber.await (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/.local/oasis-follow-up-20261026/desktop217-recovery/mounted/DSH%20Desktop.app/Contents/Resources/app/node_modules/@deepseek-ai/cordis/lib/index.js:1400:24)\n      at async file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/.local/f-process-recovery-20261027/worker.mjs:19:1 {\n    code: 'ERR_SQLITE_ERROR',\n    errcode: 5,\n    errstr: 'database is locked'\n  }\n}\n\nNode.js v24.21.0\n"
+    "rejected": "writer-b: early exit: node:internal/modules/run_main:107\n    triggerUncaughtException(\n    ^\n\nError: Another Host owns this JSON storage root; no storage backend was opened\n    at failure (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/.local/f-process-recovery-20261027/extension-r3/ownership.mjs:5:57)\n    at acquireJsonRootOwnership (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/.local/f-process-recovery-20261027/extension-r3/ownership.mjs:30:13)\n    at async createSingleOwnerJsonBackend (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/.local/f-process-recovery-20261027/extension-r3/index.mjs:8:21)\n    ... 3 lines matching cause stack trace ...\n    at async file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/.local/f-process-recovery-20261027/worker.mjs:19:1 {\n  code: 'DSH_STORAGE_ROOT_BUSY',\n  [cause]: Error: database is locked\n      at acquireJsonRootOwnership (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/.local/f-process-recovery-20261027/extension-r3/ownership.mjs:22:8)\n      at async createSingleOwnerJsonBackend (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/.local/f-process-recovery-20261027/extension-r3/index.mjs:8:21)\n      at async Object.apply [as callback] (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/.local/f-process-recovery-20261027/extension-r3/index.mjs:29:19)\n      at async Fiber._reload (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/.local/oasis-follow-up-20261026/desktop217-recovery/mounted/DSH%20Desktop.app/Contents/Resources/app/node_modules/@deepseek-ai/cordis/lib/index.js:1356:5)\n      at async Fiber.await (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/.local/oasis-follow-up-20261026/desktop217-recovery/mounted/DSH%20Desktop.app/Contents/Resources/app/node_modules/@deepseek-ai/cordis/lib/index.js:1400:24)\n      at async file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/.local/f-process-recovery-20261027/worker.mjs:19:1 {\n    code: 'ERR_SQLITE_ERROR',\n    errcode: 5,\n    errstr: 'database is locked'\n  }\n}\n\nNode.js v24.21.0\n"
   },
   "recovery": [
     {
@@ -1689,8 +1689,8 @@
         "status": "SPAWNED_ACCEPTANCE_PENDING",
         "pid": 47244,
         "launcherPid": 47241,
-        "root": "/Users/tinadong7036/Documents/开发项目/DSH-Oasis/.dsh-test/f-storage-owner-20261027",
-        "exe": "/Users/tinadong7036/Documents/开发项目/DSH-Oasis/.local/oasis-follow-up-20261026/desktop217-recovery/mounted/DSH Desktop.app/Contents/MacOS/DSH Desktop",
+        "root": "$HOME/Documents/开发项目/DSH-Oasis/.dsh-test/f-storage-owner-20261027",
+        "exe": "$HOME/Documents/开发项目/DSH-Oasis/.local/oasis-follow-up-20261026/desktop217-recovery/mounted/DSH Desktop.app/Contents/MacOS/DSH Desktop",
         "mode": "NO_MODEL_FRESH_PROFILE",
         "startedAtUTC": "2026-10-26T23:47:07.005Z"
       },
@@ -1718,8 +1718,8 @@
         "status": "SPAWNED_ACCEPTANCE_PENDING",
         "pid": 47913,
         "launcherPid": 47910,
-        "root": "/Users/tinadong7036/Documents/开发项目/DSH-Oasis/.dsh-test/f-storage-owner-20261027",
-        "exe": "/Users/tinadong7036/Documents/开发项目/DSH-Oasis/.local/oasis-follow-up-20261026/desktop217-recovery/mounted/DSH Desktop.app/Contents/MacOS/DSH Desktop",
+        "root": "$HOME/Documents/开发项目/DSH-Oasis/.dsh-test/f-storage-owner-20261027",
+        "exe": "$HOME/Documents/开发项目/DSH-Oasis/.local/oasis-follow-up-20261026/desktop217-recovery/mounted/DSH Desktop.app/Contents/MacOS/DSH Desktop",
         "mode": "NO_MODEL_FRESH_PROFILE",
         "startedAtUTC": "2026-10-26T23:50:38.736Z"
       },
@@ -1747,8 +1747,8 @@
         "status": "SPAWNED_ACCEPTANCE_PENDING",
         "pid": 48880,
         "launcherPid": 48877,
-        "root": "/Users/tinadong7036/Documents/开发项目/DSH-Oasis/.dsh-test/f-storage-owner-20261027",
-        "exe": "/Users/tinadong7036/Documents/开发项目/DSH-Oasis/.local/oasis-follow-up-20261026/desktop217-recovery/mounted/DSH Desktop.app/Contents/MacOS/DSH Desktop",
+        "root": "$HOME/Documents/开发项目/DSH-Oasis/.dsh-test/f-storage-owner-20261027",
+        "exe": "$HOME/Documents/开发项目/DSH-Oasis/.local/oasis-follow-up-20261026/desktop217-recovery/mounted/DSH Desktop.app/Contents/MacOS/DSH Desktop",
         "mode": "NO_MODEL_FRESH_PROFILE",
         "startedAtUTC": "2026-10-26T23:55:02.039Z"
       },
@@ -1776,8 +1776,8 @@
         "status": "SPAWNED_ACCEPTANCE_PENDING",
         "pid": 49077,
         "launcherPid": 49074,
-        "root": "/Users/tinadong7036/Documents/开发项目/DSH-Oasis/.dsh-test/f-storage-owner-20261027",
-        "exe": "/Users/tinadong7036/Documents/开发项目/DSH-Oasis/.local/oasis-follow-up-20261026/desktop217-recovery/mounted/DSH Desktop.app/Contents/MacOS/DSH Desktop",
+        "root": "$HOME/Documents/开发项目/DSH-Oasis/.dsh-test/f-storage-owner-20261027",
+        "exe": "$HOME/Documents/开发项目/DSH-Oasis/.local/oasis-follow-up-20261026/desktop217-recovery/mounted/DSH Desktop.app/Contents/MacOS/DSH Desktop",
         "mode": "NO_MODEL_FRESH_PROFILE",
         "startedAtUTC": "2026-10-26T23:55:55.597Z"
       },
@@ -1808,37 +1808,37 @@
   },
   "upstreamNamedDeliveries": [
     {
-      "path": "/Users/tinadong7036/Documents/开发项目/专利知识库/patent-distillery/docs/delivery/project-completion-execution-20261026/m06-portable-consumer-intake-audit-R31.md",
+      "path": "$HOME/Documents/开发项目/专利知识库/patent-distillery/docs/delivery/project-completion-execution-20261026/m06-portable-consumer-intake-audit-R31.md",
       "bytes": 4362,
       "sha256": "9eae1bcb2129eb26e9264d36107e55d263ef9d33970aa1757cd487dabb913f8d"
     },
     {
-      "path": "/Users/tinadong7036/Documents/开发项目/专利知识库/patent-distillery/docs/delivery/project-completion-execution-20261026/m06-controlled-primary-intake-audit-R37.md",
+      "path": "$HOME/Documents/开发项目/专利知识库/patent-distillery/docs/delivery/project-completion-execution-20261026/m06-controlled-primary-intake-audit-R37.md",
       "bytes": 3210,
       "sha256": "f417081c8901d34843c4c6ab301f42c14597e0bd359718308bf4f073ac7cfcec"
     },
     {
-      "path": "/Users/tinadong7036/Documents/开发项目/专利知识库/patent-distillery/docs/delivery/project-completion-execution-20261026/m06-no-model-host-runtime-audit-R44.md",
+      "path": "$HOME/Documents/开发项目/专利知识库/patent-distillery/docs/delivery/project-completion-execution-20261026/m06-no-model-host-runtime-audit-R44.md",
       "bytes": 4186,
       "sha256": "eb2d5fbe00ecb373c3a33920c2fbf7ebbe1d8f42f9b9d6207ddca399941bdc60"
     },
     {
-      "path": "/Users/tinadong7036/Documents/开发项目/专利知识库/patent-distillery/docs/delivery/project-completion-execution-20261026/m06-readability-correction-audit-R46.md",
+      "path": "$HOME/Documents/开发项目/专利知识库/patent-distillery/docs/delivery/project-completion-execution-20261026/m06-readability-correction-audit-R46.md",
       "bytes": 5247,
       "sha256": "82aaaedf45e66e4242170424c855fac67f46f947b18becf5afa2de946fc7a1f3"
     },
     {
-      "path": "/Users/tinadong7036/Documents/开发项目/专利知识库/patent-distillery/docs/delivery/project-completion-execution-20261026/m06-readability-primary-intake-R47/source-adoption-R01.json",
+      "path": "$HOME/Documents/开发项目/专利知识库/patent-distillery/docs/delivery/project-completion-execution-20261026/m06-readability-primary-intake-R47/source-adoption-R01.json",
       "bytes": 4668,
       "sha256": "75e31ce17c3cd7e2fbcedb941d2af9fa2955ed5a4f91514c1835ececb6331e4b"
     },
     {
-      "path": "/Users/tinadong7036/Documents/开发项目/专利知识库/patent-distillery/docs/delivery/project-completion-execution-20261026/m06-readability-primary-intake-R47/final-verification-R01.json",
+      "path": "$HOME/Documents/开发项目/专利知识库/patent-distillery/docs/delivery/project-completion-execution-20261026/m06-readability-primary-intake-R47/final-verification-R01.json",
       "bytes": 474,
       "sha256": "306eefb909d3b2df5f42b17360c0734133ea015bf4e03d1d0cbfdf5ad15c4e93"
     },
     {
-      "path": "/Users/tinadong7036/Documents/开发项目/专利知识库/patent-distillery/docs/delivery/project-completion-execution-20261026/IC-SKILL-M06-0.1.3-candidate/provider-delivery.json",
+      "path": "$HOME/Documents/开发项目/专利知识库/patent-distillery/docs/delivery/project-completion-execution-20261026/IC-SKILL-M06-0.1.3-candidate/provider-delivery.json",
       "bytes": 19270,
       "sha256": "39a153e5516efe73ef552ad47f6391d8fe9b77fb9e14ca01af05b0b6537df27a"
     }

@@ -1,5 +1,5 @@
---- /Users/tinadong7036/Documents/开发项目/DSH-Oasis/docs/evidence/2026-11-06-m06-native-zero-generation-r1/before/scripts/macos-development-launch.mjs	2026-11-06 11:36:53
-+++ /Users/tinadong7036/Documents/开发项目/DSH-Oasis/scripts/macos-development-launch.mjs	2026-11-06 11:39:20
+--- $HOME/Documents/开发项目/DSH-Oasis/docs/evidence/2026-11-06-m06-native-zero-generation-r1/before/scripts/macos-development-launch.mjs	2026-11-06 11:36:53
++++ $HOME/Documents/开发项目/DSH-Oasis/scripts/macos-development-launch.mjs	2026-11-06 11:39:20
 @@ -18,7 +18,8 @@
   if(realpathSync(target)!==target) throw Error('Noncanonical confined path');
   return target;
@@ -90,8 +90,8 @@
    writeFileSync(base+'.json',JSON.stringify(record,null,2),{flag:'wx',mode:0o600});
    console.log(JSON.stringify(record));
    const result=await new Promise(ok=>child.once('close',(code,signal)=>ok({code,signal})));
---- /Users/tinadong7036/Documents/开发项目/DSH-Oasis/docs/evidence/2026-11-06-m06-native-zero-generation-r1/before/packages/oasis-professional-service/src/index.js	2026-11-06 11:36:53
-+++ /Users/tinadong7036/Documents/开发项目/DSH-Oasis/packages/oasis-professional-service/src/index.js	2026-11-06 11:39:20
+--- $HOME/Documents/开发项目/DSH-Oasis/docs/evidence/2026-11-06-m06-native-zero-generation-r1/before/packages/oasis-professional-service/src/index.js	2026-11-06 11:36:53
++++ $HOME/Documents/开发项目/DSH-Oasis/packages/oasis-professional-service/src/index.js	2026-11-06 11:39:20
 @@ -73,6 +73,8 @@
  export async function applyM06WorkareaCandidate013(ctx, config) { return applyWorkbench(ctx,config,true,true) }
  
@@ -110,8 +110,8 @@
        {m06Candidate013:controlledM06},
      )
    } catch (error) {
---- /Users/tinadong7036/Documents/开发项目/DSH-Oasis/docs/evidence/2026-11-06-m06-native-zero-generation-r1/before/packages/oasis-professional-service/src/workbench-rpc.js	2026-11-06 11:36:53
-+++ /Users/tinadong7036/Documents/开发项目/DSH-Oasis/packages/oasis-professional-service/src/workbench-rpc.js	2026-11-06 11:39:20
+--- $HOME/Documents/开发项目/DSH-Oasis/docs/evidence/2026-11-06-m06-native-zero-generation-r1/before/packages/oasis-professional-service/src/workbench-rpc.js	2026-11-06 11:36:53
++++ $HOME/Documents/开发项目/DSH-Oasis/packages/oasis-professional-service/src/workbench-rpc.js	2026-11-06 11:39:20
 @@ -174,8 +174,11 @@
    }
  }

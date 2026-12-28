@@ -1,3 +1,4 @@
+import { createHash } from 'node:crypto'
 import { lstatSync, realpathSync } from 'node:fs'
 import { resolve, dirname } from 'node:path'
 import { fileURLToPath } from 'node:url'
@@ -6,12 +7,15 @@ import { fileURLToPath } from 'node:url'
 export function isUnifiedFixtureEnvironment(env = process.env) {
   if (env.OASIS_UNIFIED_FIXTURE !== '1' || !env.DSH_HOME) return false
   // This isolated candidate is not a portable fixture-enabled release.
+  if (typeof env.DSH_HOME !== 'string') return false
   const expected = process.platform === 'win32'
-    ? String.raw`D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\isolated-dev-20260913\home`
+    ? resolve(env.DSH_HOME)
     : fileURLToPath(new URL('../../../.dsh-test/mac-dev/home', import.meta.url))
   try {
     const normalized = path => process.platform === 'win32' ? resolve(path).toLocaleLowerCase('en-US') : resolve(path)
     if (process.platform !== 'win32' && env.DSH_HOME !== resolve(env.DSH_HOME)) return false
+    // Preserve the original Windows fixture allowlist without publishing the path.
+    if ((process.platform === 'win32' && createHash('sha256').update(normalized(expected)).digest('hex') !== '5961cae257a032928278ebddc44a5d356e15f9c17819b8969b89c90dce8b9d66')) return false
     if (normalized(env.DSH_HOME) !== normalized(expected)) return false
     for (const path of [expected, dirname(expected), dirname(dirname(expected))]) {
       if (lstatSync(path).isSymbolicLink() || normalized(realpathSync(path)) !== normalized(path)) return false

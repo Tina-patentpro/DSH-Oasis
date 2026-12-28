@@ -40,7 +40,7 @@ test at packages/oasis-professional-service/test/m06-fast39-result.test.mjs:254:
   -   code: 'FAST39_NO_SUPPORTED_CLAIM'
     }
   
-      at TestContext.<anonymous> (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/m06-fast39-result.test.mjs:256:10)
+      at TestContext.<anonymous> (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/m06-fast39-result.test.mjs:256:10)
       at Test.runInAsyncScope (node:async_hooks:227:14)
       at Test.run (node:internal/test_runner/test:1402:25)
       at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
@@ -50,15 +50,15 @@ test at packages/oasis-professional-service/test/m06-fast39-result.test.mjs:254:
     generatedMessage: true,
     code: 'ERR_ASSERTION',
     actual: Error: Fast39结果不符合冻结合同；未截断、补造或重新派发。
-        at fail (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/src/m06-fast39-result.js:11:23)
-        at need (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/src/m06-fast39-result.js:13:42)
-        at shape (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/src/m06-fast39-result.js:104:43)
-        at Module.validateM06Fast39Outputs (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/src/m06-fast39-result.js:254:19)
-        at validate (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/m06-fast39-result.test.mjs:23:14)
-        at assert.throws.code (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/m06-fast39-result.test.mjs:256:23)
+        at fail (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/src/m06-fast39-result.js:11:23)
+        at need (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/src/m06-fast39-result.js:13:42)
+        at shape (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/src/m06-fast39-result.js:104:43)
+        at Module.validateM06Fast39Outputs (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/src/m06-fast39-result.js:254:19)
+        at validate (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/m06-fast39-result.test.mjs:23:14)
+        at assert.throws.code (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/m06-fast39-result.test.mjs:256:23)
         at getActual (node:assert:611:5)
         at strict.throws (node:assert:759:24)
-        at TestContext.<anonymous> (file:///Users/tinadong7036/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/m06-fast39-result.test.mjs:256:10)
+        at TestContext.<anonymous> (file:///USER_HOME/Documents/%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE/DSH-Oasis/packages/oasis-professional-service/test/m06-fast39-result.test.mjs:256:10)
         at Test.runInAsyncScope (node:async_hooks:227:14),
     expected: { code: 'FAST39_NO_SUPPORTED_CLAIM' },
     operator: 'throws',
